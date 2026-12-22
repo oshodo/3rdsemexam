@@ -1,0 +1,610 @@
+1. [tf] 2019-12-17#A1: Your listeners will lose interest if your presentation is too basic or too sophisticated.
+2. [tf] 2019-12-17#A2: Organizing ideas for presentation in a speech is an important aspect of critical thinking.
+3. [tf] 2019-12-17#A3: Ethnocentrism means showing respect for the cultures of the people speakers address.
+4. [tf] 2019-12-17#A4: It is ethical to cut and paste sections of the page into your speech without citing your source.
+5. [tf] 2019-12-17#A5: Active listening means focusing on the speaker's appearance and delivery rather than on her or his message.
+6. [tf] 2019-12-17#A6: Reviewing mentally what a speaker has said is a good way to avoid becoming distracted in a speech.
+7. [tf] 2019-12-17#A7: One of the advantages of the extemporaneous method of delivery is that it requires you to know the content of your speech well.
+8. [tf] 2019-12-17#A8: Taking a moment to look at your audience and smiling before you begin to speak can help you establish rapport with them.
+9. [tf] 2019-12-17#A9: "To inform my audience about ways to prepare for an examination" is an example of an effective specific purpose statement for a speech.
+10. [tf] 2019-12-17#A10: The following is an example of a well-worded central idea for a speech: "Humans are enslaved by technology and it has major advantages as well."
+11. [tf] 2019-12-17#A11: Being audience-centered means a speaker must only say what the audience wants to hear in order to get a favorable response from the audience.
+12. [tf] 2019-12-17#A12: Testimonial is the least effective type of supporting material because it is easy to manipulate or distort.
+13. [tf] 2019-12-17#A13: Your most important task before conducting a research interview is to work out the questions you will ask during the interview.
+14. [tf] 2019-12-17#A14: Statistics is the most effective type of supporting material because it is difficult to manipulate or distort.
+15. [tf] 2019-12-17#A15: A number of studies have confirmed that personal appearance plays an important role in speech making.
+16. [tf] 2019-12-17#A16: The time given to each main point in the body of a speech should be exactly the same.
+17. [tf] 2019-12-17#A17: Transitions are words or a phrase that indicate when a speaker has just completed one thought and is moving on to the other.
+18. [tf] 2019-12-17#A18: In order to gain the attention of your audience, a lengthy quotation in your opening speech is required.
+19. [tf] 2019-12-17#A19: A speech conclusion that builds in power and intensity as it moves toward the closing line is known as a dissolve ending.
+20. [tf] 2019-12-17#A20: In a preparation outline, the specific purpose is usually stated before the introduction.
+21. [tf] 2019-12-17#A21: It is best to use abstract words in a speech than concrete words.
+22. [tf] 2019-12-17#A22: Since most people are nervous about public speaking, it is perfectly acceptable to finish a speech by declaring, "Am I glad that's over!"
+23. [tf] 2019-12-17#A23: When answering questions after a speech, you should try to make your answers as long as possible to use up the time allotted.
+24. [tf] 2019-12-17#A24: A model or an object can be used as a visual aid during your speech.
+25. [tf] 2019-12-17#A25: "To inform my audience how to create their own blog," is an example of a general purpose for a speech.
+26. [tf] 2019-12-17#A26: An extemporaneous speech means a speech that has been well rehearsed yet sounds spontaneous to the audience.
+27. [tf] 2019-12-17#A27: By doing a demonstration during your speech, it can reduce nervousness as it provides an outlet for extra adrenaline.
+28. [tf] 2019-12-17#A28: Handouts to the audience should usually be distributed before the speech.
+29. [tf] 2019-12-17#A29: One reason to use clear and straightforward language even when talking about complex ideas is that listeners must understand your message in the time it takes you to say it.
+30. [tf] 2019-12-17#A30: Persuasive speakers should aim to construct speeches that are both convincing and ethically sound.
+31. [mcq] 2019-12-17#B1: A person's ______ is based on his or her own knowledge, experience, and values. This is why the meaning of a message can never be exactly the same to a listener. || A) personal screen / B) attitudinal core / C) frame of reference / D) feedback mechanism
+32. [mcq] 2019-12-17#B2: What element in the speech communication process does this example display: Someone coughing in the audience or walking in late during a presentation? || A) Channel / B) Message / C) Feedback / D) Interference
+33. [mcq] 2019-12-17#B3: What are the guidelines for ethical speechmaking? || A) Explain your motives for speaking. / B) Cite your sources in the introduction. / C) Make sure your goals are ethically sound. / D) All of the above
+34. [mcq] 2019-12-17#B4: Global plagiarism occurs when a person ______. || A) bases his or her speech completely on foreign sources / B) fails to cite sources throughout the body of the speech / C) takes a speech entirely from one source and passes it off as his or her own / D) uses two or three sources and blends the information into a unified whole
+35. [mcq] 2019-12-17#B5: As Lucy listened to her classmate's speech explaining the differences between collision insurance and comprehensive insurance, she remembered that she needed to pay her insurance bill before the end of the day. Then, rather than listening to the speaker, she started thinking about all the other things she had to do that day. The primary cause of Lucy's poor listening is ______. || A) not concentrating / B) personalizing the topic / C) focusing on the speaker's topic / D) being distracted by external interference
+36. [mcq] 2019-12-17#B6: What is the first step to improving your listening skills? || A) Take listening seriously. / B) Focus on the speaker's message. / C) Resist distractions during a speech. / D) Suspend judgment until the end of the speech.
+37. [mcq] 2019-12-17#B7: "Now that you know about Julie's interest in photography, let's look at her other passion; snowboarding." is an example of a ______. || A) bridge / B) summary / C) transition / D) conclusion
+38. [mcq] 2019-12-17#B8: In her first speech, Kayla introduced her classmate Sean to the class. Each of her main points dealt with one of Sean's hobbies. Based on your textbook, Kayla's speech was arranged in ______ order. || A) spatial / B) topical / C) personal / D) chronological
+39. [mcq] 2019-12-17#B9: Brainstorming is especially helpful when you are having trouble ______. || A) analyzing the audience / B) choosing a speech topic / C) phrasing the central idea / D) determining the specific purpose
+40. [mcq] 2019-12-17#B10: As a specific purpose statement, "To inform my audience about computer technology" is too ______. || A) broad / B) trivial / C) detailed / D) technical
+41. [mcq] 2019-12-17#B11: The fact that audiences are egocentric means that ______. || A) listeners believe their cultural group is superior compared to others / B) listeners are concerned above all with how a speech will affect them / C) listeners interpret the speech through the speaker's frame of reference / D) All of the above
+42. [mcq] 2019-12-17#B12: When making up an audience analysis questionnaire, you should use ______ questions to get at the strength of a respondent's attitudes or feelings. || A) scale / B) leading / C) open-ended / D) fixed-alternative
+43. [mcq] 2019-12-17#B13: Virtual libraries are considered valuable for speech research because they ______. || A) focus attention on factual material such as statistics / B) contain higher quality information than do regular search engines / C) allow a researcher to locate more sources than do regular search engines / D) all of the above
+44. [mcq] 2019-12-17#B14: The preliminary bibliography ______. || A) lists each source that looks as if it might be helpful in speech / B) is based on the speaker's personal knowledge about the topic / C) identifies sources that the speaker is sure will be used in the speech / D) should be prepared after the speaker has finished researching the speech
+45. [mcq] 2019-12-17#B15: Alisha began the introduction of her speech by saying:
+
+"Have you ever been knocked down so hard by life that you didn't feel you'd ever get back up? This has happened to me many times. The first time it happened was when I tried to ride a bicycle when I was very young. Today I want to discuss with you some basic strategies for coping with life's challenges."
+
+What kind of supporting material did Alisha use in her introduction? || A) Metaphor / B) Brief example / C) Expert testimony / D) Hypothetical example
+46. [mcq] 2019-12-17#B16: To say that the median salary of a football player is $800,000 is to say that ______. || A) no football player makes less than $800,000 / B) more football players earn $800,000 than any other salary / C) when you list all the players' salaries in order, $800,000 is the middle salary / D) when you average all the salaries paid to major leaguers, the result is $800,000
+47. [mcq] 2019-12-17#B17: The ______ is the longest and most important part of the speech. || A) body / B) blueprint / C) conclusion / D) introduction
+48. [mcq] 2019-12-17#B18: Which objective of a good speech introduction is fulfilled by the following statement?
+
+"Today I will explore the three important forms of intellectual property protection— Firstly, copyrights, next trademarks, and finally patents." || A) Preview the body / B) Relate to the audience / C) Establish the speaker's goodwill / D) State the importance of the topic
+49. [mcq] 2019-12-17#B19: The use "uh," "er," "um," and similar expressions in a public speech are referred to as ______. || A) signposts / B) vocal fillers / C) intonations / D) vocalized pauses
+50. [mcq] 2019-12-17#B20: It is important to note that when selecting fonts for a visual aid you should usually use ______. || A) italicized fonts / B) decorative fonts / C) no more than two fonts / D) a different font for each line
+51. [mcq] 2023-05-17#A1: "The group I will be speaking to comprises of mostly Afro-Americans, middle-class females who are married and with children. Most are middle-aged and college educated."
+
+The statement above is from Bhupal before he conducts a speech on how to gain financial freedom. This statement is called ______. || A) a specific purpose / B) a general purpose / C) an audience analysis / D) an audience hypothesis
+52. [mcq] 2023-05-17#A2: Laksmi included some statistical figures in her speech on "Online Activities by Internet Users". What is the main benefit of including statistics in a speech? || A) To provide quotes by authorities. / B) To provide specific testimonial illustrations. / C) To give weight and authority to generalisations. / D) To provide greater description and numerical details.
+53. [mcq] 2023-05-17#A3: Which of the following would make a good thesis statement for an informative speech? || A) Examinations should be abolished by universities. / B) You can reduce your weight by using three easy techniques. / C) Addressing Mental Health Among Padmashree College Students. / D) Extinct Birds in European Continents: Will they survive the harsh global warming?
+54. [mcq] 2023-05-17#A4: Which of the following are effective forms of supporting materials?
+
+I. Statistics
+II. Random claims
+III. Expert testimony
+IV. List of specific examples || A) I, II and III / B) II, III and IV / C) I, III and IV / D) All of the above
+55. [mcq] 2023-05-17#A5: When a point you wish to present is highly controversial, the audience may reject it. As a speaker, it would be effective to use ______ as supporting materials. || A) hypothetical examples / B) expert, prestige, and lay testimony / C) facts, statistics, and expert testimony / D) opinions, inferences, and adjudications
+56. [mcq] 2023-05-17#A6: Januka plans to give a speech about the interesting architectural features of an Inca Citadel of Machu Picchu in Peru. She will be talking about its three primary structures which are the Intihuatana, the Temple of the Sun, and the Room of the Three Windows.
+
+The organisation of the main ideas would mostly be ______. || A) spatial / B) sequential / C) hierarchical / D) chronological
+57. [mcq] 2023-05-17#A7: The main purpose of an informative speech is to ______. || A) clear up disputed issues / B) share knowledge and ideas / C) provide solutions to real problems / D) exhort audiences to pursue an ethical lifestyle
+58. [mcq] 2023-05-17#A8: Which of the following is a function of a conclusion? || A) To provide a list of readings. / B) To provide a sense of inertia. / C) To establish the speaker's credibility. / D) To summarize the speaker's message.
+59. [mcq] 2023-05-17#A9: "The knowledge, experience, goals, values, and attitudes through which each listener filters a message will affect his understanding. Therefore, the meaning of a message will never be exactly the same to a listener as to a speaker."
+
+The phenomenon in the statement above is related to ______. || A) glossophobia / B) frame of reference / C) psychological negotiation / D) anxiety and emotional crisis
+60. [mcq] 2023-05-17#A10: Below are some examples of persuasive speaking goals except ______. || A) a lecturer giving a talk about the phases of cybersecurity system development / B) an activist urging the audience to check their HIV-AIDS status as soon as possible / C) an environmentalist asking for audience commitment to ban the use of plastic bags / D) a promoter from a pharmacy persuading audience to buy neem body care products
+61. [mcq] 2023-05-17#A11: At a café on campus, Anupama listened to her friend Ishwar expressing his sadness about his father's recent brain tumour diagnosis.
+
+In this situation, Anupama was engaging in what type of listening? || A) Empathic listening / B) Appreciative listening / C) Melodramatic listening / D) Listening for entertainment
+62. [mcq] 2023-05-17#A12: Which of the following speakers have effectively combined audience analysis with ethics? || A) Jeevan finds that the audience strongly disagrees with him on his topic, so he creates story to make it appear that they all are on the same side. / B) Ms. Suhana decides to tell the audience that they are wrong about their views on the topic, because she finds out that her audience strongly disagrees with her. / C) Neeta finds the audience knows very little about her topic, so she changes her approach to include more basic information. / D) In his speech Sangeetha decides to talk only about the benefits of vitamin C and avoids addressing the danger of overdosing it, as he wants to sell her vitamin C supplement.
+63. [mcq] 2023-05-17#A13: Audience analysis is important for a speaker as it assists in ______.
+
+I. visual aid selections
+II. selecting a presentation topic
+III. choosing the supporting material
+IV. avoiding inappropriate sensitive remarks || A) I, II and III / B) II, III and IV / C) I, III and IV / D) All of the above
+64. [mcq] 2023-05-17#A14: Saraswathi began the introduction of her speech by saying: Have you ever been knocked down so hard by life that you didn't feel you'd ever get back up?
+
+What type of attention getter did Saraswathi use? || A) Metaphor / B) Anecdotes / C) Expert testimony / D) Rhetorical question
+65. [mcq] 2023-05-17#A15: All of the following are instances of an informative speech. Which of the followings is NOT an example of an informative speech? || A) A librarian explaining how to use the catalogue index. / B) A banker talking about current trends in the stock market. / C) A club president urging members to donate to the building fund. / D) A teacher demonstrating methods of organising your final speech.
+66. [mcq] 2023-05-17#A16: The following outline structure reflects which basic design strategy?
+
+I. Before you can fix a flat tire, you must jack up the car.
+II. The next step is to replace the damaged tire with your spare tire.
+III. Before driving off, make sure the bolts are tight. || A) Topical / B) Sequential / C) Categorical / D) Problem-solution
+67. [mcq] 2023-05-17#A17: Which objective of a good speech introduction is fulfilled by the following statement?
+
+'The information I am going to share with you today comes mostly from my Chemistry class and my father who is a Chemical Engineering lecturer and researcher in the world-renowned Bio-TRAN Technology Corporation.' || A) Preview the body / B) Relate to the audience / C) Establish the speaker's credibility / D) State the importance of the topic
+68. [mcq] 2023-05-17#A18: "To inform my audience about health."
+
+As a specific purpose of an informative speech, the statement above is too ______. || A) broad / B) trivial / C) detailed / D) technical
+69. [mcq] 2023-05-17#A19: Every person has a unique ______ based on his or her own knowledge, experience, and values. The meaning of a message can never be exactly the same to a listener as to a speaker. || A) attitudinal core / B) personal screen / C) frame of reference / D) feedback mechanism
+70. [mcq] 2023-05-17#A20: Which organizational pattern would be most effective for arranging a speech with this central idea:
+
+"The problem of adult illiteracy can be solved by a combination of individual and government action." || A) Spatial order / B) Topical order / C) Chronological order / D) Problem – solution order
+71. [mcq] 2023-05-17#A21: If the following statement occurred in the body of a speech, it would be an example of what kind of connective?
+
+"As I shall explain next, solving the problem of groundwater contamination involves two steps: The first one is limiting new development and the next one is requiring builders to use more efficient septic systems." || A) Summary / B) Paraphrase / C) Internal preview / D) Rhetorical question
+72. [mcq] 2023-05-17#A22: While listening to a speech about animal cruelty, Aabishkar thought back about his experiences as a volunteer in a national wildlife park and decided that the speaker was knowledgeable about the subject. Aabishkar was ______. || A) sending feedback about the message to the speaker / B) filtering the message through his frame of reference / C) missing the message due to the error of ethnocentrism / D) empowering the speaker to make a change in the world
+73. [mcq] 2023-05-17#A24: Stealing ideas or language from two or three sources and passing them off as one's own in a speech is called ______. || A) global plagiarism / B) patchwork plagiarism / C) admissible plagiarism / D) incremental plagiarism
+74. [mcq] 2023-05-17#A25: All of the following are ways that speakers can get feedback EXCEPT ______. || A) asking the audience to videotape the presentation / B) asking friends or colleagues for a critique of the speech / C) asking listeners to fill out evaluation forms after the speech / D) asking listeners to raise their hands whenever they spot a mistake
+75. [mcq] 2023-05-17#A26: Pathos is one of the components in methods of persuasion. What is the function of Pathos in persuasive speech? || A) Credibility / B) Aesthetic content / C) Logical explanation / D) Appealing to emotion
+76. [mcq] 2023-05-17#A27: Which of the statements below are related to Logos in methods of persuasion?
+
+I. Establishing credibility.
+II. Getting your audience to trust you.
+III. Arguing based on reasons and facts.
+IV. Getting your audience to think logically. || A) I and II / B) II and III / C) III and IV / D) All of the above
+77. [mcq] 2023-05-17#A28: FACT 1: All sweet food can cause diabetes.
+FACT 2: A ripe mango is sweet.
+CONCLUSION: A ripe mango can cause diabetes.
+
+The example above shows a/an ______ type of reasoning. || A) Causal / B) Principle / C) Analogical / D) Specific instance
+78. [mcq] 2023-05-17#A29: What kind of reasoning is used in the following statement?
+
+Because the crime-reduction policy I propose has worked successfully in New York, Houston, and New Orleans, we can be confident that it will work here as well. || A) Colloquial reasoning / B) Analogical reasoning / C) Reasoning from principle / D) Reasoning from generalization
+79. [mcq] 2023-05-17#A30: What error in reasoning is exemplified in the following statement?
+
+I usually eat laddu for dinner the day before an exam, but I ran out of laddu the night before the Statistics final. That's why I failed the exam. || A) False cause / B) Slippery slope / C) Invalid analogy / D) Appeal to tradition
+80. [mcq] 2023-09-25#A1: James conducted a demographic analysis a week before his speech on the benefits of open distance learning. Which of the following is the least important information gathered during his audience demographic analysis? || A) Favorite color of the audience / B) Education level of the audience / C) Age distribution of the audience / D) Gender distribution of the audience
+81. [mcq] 2023-09-25#A2: Amir included some statistical figures in his speech entitled ""The Advantages of Embracing Online Banking for a More Convenient and Secure Financial Future"".
+
+What is the main benefit of including statistics in a speech? || A) To provide quotes by authorities. / B) To make the speech more entertaining. / C) To provide description and numerical evidence. / D) To enhance emotional appeal and engagement
+82. [mcq] 2023-09-25#A3: "The group I will be speaking to comprises of predominantly middle-aged (35-55) males, ranging from high school to college education, middle-income earners, and a mix of farmers, agricultural students, and eco-conscious consumers. The content of my speech should address practicality and environmental benefits."
+
+The statement above is from Vasanthi before she conducts a speech on how to start permaculture farming. This statement is called ______. || A) a specific purpose / B) a general purpose / C) an audience analysis / D) an audience hypothesis
+83. [mcq] 2023-09-25#A4: Which of the following would make a good thesis statement for an informative speech? || A) We love spending time travelling around Europe. / B) The Platypus: Will they survive the harsh impacts of global warming? / C) The presence of pets in a child's life offers numerous developmental benefits. / D) Analysing the economic implications of globalization on developing countries.
+84. [mcq] 2023-09-25#A5: Which of the following are effective forms of supporting materials for a speech about childhood obesity?
+
+i. Expert testimony about families affected by obesity.
+ii. List of specific practical tips from doctors to prevent obesity.
+iii. Random claims from teenagers about suitable diet for children.
+iv. Statistical data on the prevalence of childhood obesity and related health issues. || A) i, ii and iii / B) i, ii and iv / C) ii, iii and iv / D) All of the above
+85. [mcq] 2023-09-25#A7: Malika plans to give a speech about the interesting lifecycle of a star. She will be talking about main stages of a star's life which are the Formation stage, Red Giant stage, Supernova stage and Black Hole stage.
+
+The organisation of the main ideas would mostly be ______. || A) sequential / B) hierarchical / C) chronological / D) cause and effect
+86. [mcq] 2023-09-25#A8: Which of the following speech topics is most likely to evoke gender bias? || A) Traditional Roles of Men and Women in Society / B) The Artistic Journey of Renaissance Songwriters / C) Exploring Permaculture and Sustainable Farming Solutions / D) The Cultural Heritage of Indigenous Peoples of Southeast Asia
+87. [mcq] 2023-09-25#A9: Identify the speech topic that may not be ethical. || A) Effective Strategies for Long Term Investment / B) The Benefits of Recycling in a Suburban Community / C) The Art of Persuasion: Techniques for Manipulating Others / D) Unethical Business Practices: Case Studies of Fraudulent Companies
+88. [mcq] 2023-09-25#A10: The idea that one's own ethnic or cultural group is superior to all others is known as ______. Both speakers and listeners should refrain from using it during speeches || A) Plagiarism / B) Egocentrism / C) Ethnocentrism / D) Authoritarianism
+89. [mcq] 2023-09-25#A11: Geraldine wishes to present a highly controversial point in her speech. The audience may reject it. As a speaker, it would be effective for her to use ______ as supporting materials. || A) hypothetical examples / B) expert, prestige, and lay testimony / C) facts, statistics, and expert testimony / D) opinions, inferences, and adjudications
+90. [mcq] 2023-09-25#A12: Which of the situations below involves comprehensive listening? || A) Engaging in a conversation with a close friend who is going through a tough time, providing emotional support and empathy. / B) Listening to a podcast episode on a complex concept of computer science and taking notes to understand the key facts and details. / C) Attending a live music concert and enjoying the performance without paying much attention to the lyrics or musical intricacies. / D) Participating in a brainstorming session where everyone shares their opinions, but you only focus on expressing your viewpoint.
+91. [mcq] 2023-09-25#A13: While having their lunch at the cafeteria, Jason confided to Rani about his struggles and emotional challenges. Jason expressed his feelings of anxiety, and uncertainty about the future. As Rani listened, she tried to understand him and refrained from judging Jason's feelings.
+
+What type of listening was practiced by Rani in this situation? || A) Active listening / B) Empathic listening / C) Appreciative listening / D) Collaborative listening
+92. [mcq] 2023-09-25#A14: Audience analysis is important for a speaker as it assists in ______. || A) developing advanced rhetorical questions / B) identifying potential sources for further research / C) crafting compelling visual aids for the presentation / D) adapting the message to the audience's needs, attitudes, and values.
+93. [mcq] 2023-09-25#A15: Which of the following elements are typically found in the conclusion of a speech?
+
+i. Call to action.
+ii. Summary of main points.
+iii. Introduction of new ideas.
+iv. Restate the thesis or main idea. || A) i, ii and iii / B) i, ii and iv / C) ii, iii and iv / D) All of the above
+94. [mcq] 2023-09-25#A16: "Each listener filters messages through his or her knowledge, experience, goals, values, and attitudes, which have an impact on how well they understand information. As a result, a message's meaning will never be exactly the same for both speaker and listener."
+
+The phenomenon in the statement above is related to ______. || A) ethnocentrism / B) emotional crisis / C) frame of reference / D) psychological negotiation
+95. [mcq] 2023-09-25#A17: Which of the following is not a persuasive speech goal? || A) An activist urging the audience to support gender equality in workplace. / B) An conservationist asking for audience commitment to ban deforestation. / C) A philanthropist encouraging the audience to donate resources to a local food bank. / D) A lecturer giving a talk about the concept of artificial intelligence and machine learning.
+96. [mcq] 2023-09-25#A18: Which of the following speakers have effectively combined audience analysis with ethics? || A) Marianne tells the audience that their opinions are wrong because she finds out that her audience strongly disagrees with her. / B) Nancy decides to include basic information in her speech, because she discovers the audience has little understanding about her topic. / C) Nick finds that the audience strongly disagrees with him on his topic, so he creates a story to make it appear that they all are on the same side. / D) In his health talk Lester decides to include only about the benefits of collagen and avoids addressing the danger of overdosing, as he wants the audience to buy the supplement.
+97. [mcq] 2023-09-25#A19: Which of the followings are related with situational analysis in public speaking?
+
+i. Physical setting
+ii. The size of the audience
+iii. Disposition towards topic
+iv. Disposition towards speaker || A) i, ii and iii / B) i, iii and iv / C) ii, iii and iv / D) All of the above
+98. [mcq] 2023-09-25#A20: Taylor began the introduction of his speech by saying:
+Think about your loved ones and closest friends. Would you want them to become victims of online scams?
+What type of attention getter did Taylor use? || A) Anecdotes / B) Expert testimony / C) Rhetorical question / D) Shocking statement
+99. [mcq] 2023-09-25#A21: All of the following are instances of an informative speech. Which of the following is NOT an example of an informative speech? || A) A banker talking about current trends in online banking and scam alerts. / B) A club president urging members to join a campaign on fighting animal cruelty. / C) A lecturer explaining the applications of quantum mechanics in modern technology. / D) An expert explains the history, impact, and future possibilities of artificial intelligence.
+100. [mcq] 2023-09-25#A22: The following outline structure reflects which basic design strategy?
+
+BODY
+Main Idea 1: ChatGPT can assist in language-related tasks.
+Main Idea 2: ChatGPT is an efficient information retrieval tool.
+Main Idea 3: ChatGPT can generate creative solutions to various problems. || A) Topical / B) Sequential / C) Categorical / D) Problem-solution
+101. [mcq] 2023-09-25#A34: Which of the following is the correct sequence of steps in the Monroe Motivated Sequence, a persuasive speech organizational pattern? || A) Need, Attention, Satisfaction, Visualization, Action / B) Attention, Need, Visualization, Satisfaction, Action / C) Attention, Need, Satisfaction, Visualization, Action / D) Attention, Need, Visualization, Action, Satisfaction
+102. [mcq] 2023-09-25#A35: Logos is one of the components in methods of persuasion. What is the function of Ethos in persuasive speech? || A) Credibility / B) Aesthetic content / C) Logical explanation / D) Appealing to emotion
+103. [mcq] 2023-09-25#A36: Which of the statements below are related to Ethos in methods of persuasion?
+
+i. Establishing credibility.
+ii. Getting your audience to trust you.
+iii. Arguing based on reasons and facts.
+iv. Getting your audience to think logically. || A) i and ii / B) ii and iii / C) iii and iv / D) All of the above
+104. [mcq] 2023-09-25#A37: Consider the following reasoning:
+
+Premise 1: All cats are mammals.
+Premise 2: My pet Tabby is a cat.
+Conclusion: Therefore, Tabby is a mammal.
+
+Based on the above statement, which type of reasoning is being demonstrated? || A) Deductive reasoning / B) Inductive reasoning / C) Allegorical reasoning / D) Analogical reasoning
+105. [mcq] 2023-09-25#A38: What kind of reasoning is used in the following statement?
+
+Because the crime-reduction policy I proposed has worked successfully in New York, Houston, and New Orleans, we can be confident that it will work here as well. || A) Colloquial reasoning / B) Analogical reasoning / C) Reasoning from principle / D) Reasoning from generalization
+106. [mcq] 2023-09-25#A39: Which of the examples below represents an ad hominem fallacy? || A) I don't think we should consider Marissa's suggestion for the agriculture development project because she dresses provocatively. / B) The study concludes that climate change is real, but the researcher is known to support liberal causes, so we can't trust the findings. / C) Farid claims that we should reduce military spending, but he is not an expert in the national military defence. So, I doubt his words on this matter. / D) The CEO proposed a new strategy for cost-cutting, but everyone knows he had a failed business venture in the past, so we should ignore his ideas.
+107. [mcq] 2023-09-25#A40: What error in reasoning is exemplified in the following statement?
+
+I usually drink coffee the night before a competition, but I ran out of coffee the night before the competition. That's why I didn't win any medal. || A) False cause / B) Slippery slope / C) Invalid analogy / D) Appeal to tradition
+108. [mcq] 2024-01-11#A1: The main purpose of an informative speech is to ______ || A) share ideas and knowledge / B) to argue about debatable issues / C) provide resolutions to authentic problems / D) exhort audiences to pursue an ethical lifestyle
+109. [mcq] 2024-01-11#A2: Which of the following would make a good thesis statement for an informative speech? || A) Deforestation: To cut or not to cut? / B) You can save your money by using three easy strategies. / C) Comprehensive sex education should be introduced in the education syllabus. / D) I strongly feel that Japan anime and manga are the major cause of violence among children.
+110. [mcq] 2024-01-11#A3: Below are strategies to overcome the fear of public speaking EXCEPT: || A) Visualize a positive outcome. / B) Never make eye contact with the audience. / C) Rehearse your speech multiple times to build confidence. / D) Establish a connection with your audience to create a supportive atmosphere.
+111. [mcq] 2024-01-11#A4: "I'll be talking to mostly Asian mothers who work from home and run their own businesses. These women have successfully built their businesses while taking care of their families. Most are in their 30s and 40s, juggling both home responsibilities and their own businesses. They come from different backgrounds and chose to start their own businesses to have a flexible balance between work and family."
+
+The statement above is from Suma before she conducts a speech. This statement is called ______. || A) a specific purpose / B) a general purpose / C) an audience analysis / D) an audience hypothesis
+112. [mcq] 2024-01-11#A5: When an idea you wish to present is highly controversial, the audience may not accept it. As a speaker, it would be effective to use ______ to support your points in a speech. || A) hypothetical examples / B) facts, statistics, and expert testimony / C) expert, prestige, and recommendations / D) opinions, inferences, and adjudications
+113. [mcq] 2024-01-11#A6: Which of the following are effective forms of supporting materials?
+
+I. Random claims
+II. Statistics and data
+III. List of specific examples
+IV. Testimony gathered from experts || A) I, II and III / B) I, III and IV / C) II, III and IV / D) All of the above
+114. [mcq] 2024-01-11#A7: James is preparing for his speech on the fascinating architectural features of a famous structure, the Sydney Opera House in Australia. He is going to talk about its unique roof dome, the concert hall and drama theatre.
+The organisation of the main ideas would mostly be ______. || A) spatial / B) historical / C) sequential / D) chronological
+115. [mcq] 2024-01-11#A8: Choose the correct function of a conclusion in a speech. || A) To attract the attention of audience. / B) To establish the speaker's credibility. / C) To summarize the speaker's message. / D) To provide thesis statements and preview.
+116. [mcq] 2024-01-11#A9: In his speech, Gaston laughed at an ethnic group's unique culture, calling it strange. He also remarked that his own culture is much better. This makes it hard for him to appreciate and understand different ways of life. The phenomenon in the above statement is related to ______. || A) glossophobia / B) ethnocentrism / C) frame of reference / D) attention deficit disorder
+117. [mcq] 2024-01-11#A10: Which of the examples below is not of persuasive speaking goals? || A) An activist urging the audience to check their health status as soon as possible. / B) An environmentalist asking for audience commitment to join a beach cleaning project. / C) A promoter from a boutique persuading the audience to buy the latest jacket collection. / D) A lecturer teaching students the process of creating a secure password for online banking.
+118. [mcq] 2024-01-11#A11: During a road trip, Sarah shared her favorite music playlist with Alex. As Alex listened, he genuinely loved the beats of the songs and enjoyed the opportunity to discover new artists without any judgment.
+
+What type of listening was practiced by Alex in this situation? || A) Critical listening / B) Sympathetic listening / C) Appreciative listening / D) Rapport-building listening
+119. [mcq] 2024-01-11#A12: Which of the following speakers have effectively combined audience analysis with Ethics? || A) Finding the audience strongly disagrees with him on his topic, Lester creates a sad story to make it appear that they all share the same problem. / B) Kelvin decides to tell the audience that they are wrong about their views on the topic, because he finds out that his audience strongly disagrees with his explanation. / C) Monica notices that the audience has limited knowledge about her topic. She adjusts her approach by incorporating more basic information so that they can understand better. / D) Marcus chooses to focus solely on the advantages of Carnitine while intentionally avoiding any discussion about the risks of taking too much because he wants to promote and sell his Carnitine supplement.
+120. [mcq] 2024-01-11#A13: Rahul began the introduction of his speech by saying:
+
+"As we stand at the crossroads of progress, can we afford to ignore the pressing need for change? Should we continue down the familiar path of complacency, or is it time to embrace the challenges that lie ahead and forge a new, innovative future?"
+
+What type of attention getter did Rahul use? || A) Anecdotes / B) Expert testimony / C) Rhetorical question / D) Interrogative question
+121. [mcq] 2024-01-11#A14: "To inform my audience about the use of nuclear fusion as a clean energy solution."
+Belinda was given 6 minutes to give her speech to a group of kindergarten students. However, her specific purpose is too ______ for this group of audience. || A) easy / B) broad / C) detailed / D) technical
+122. [mcq] 2024-01-11#A15: Audience analysis is important for a speaker as it assists in ______.
+
+I. relevant visual aid selections
+II. selecting suitable supporting material
+III. avoiding inappropriate sensitive remarks
+IV. choosing appropriate language to be used || A) I, II and III / B) II, III and IV / C) I, III and IV / D) All of the above
+123. [mcq] 2024-01-11#A16: All of the following are instances of an informative speech. Which of the followings is NOT an example of an informative speech? || A) An economist talking about current financial trends. / B) A teacher demonstrating methods of organising your final speech. / C) A lab assistant explaining how to use the apparatus for an experiment. / D) A club president urging members to donate to an environmental campaign.
+124. [mcq] 2024-01-11#A17: The following outline structure reflects which basic design strategy?
+
+TOPIC: Evolution of Cloud Computing: From Concept to Global Infrastructure.
+
+BODY:
+I. First Stage: Exploring the beginnings of cloud computing
+II. Second Stage: The increase of cloud services, the rise of major providers, and the adoption of Infrastructure.
+III. Third Stage: the maturation of cloud computing, the integration of advanced technologies like artificial intelligence and edge computing. || A) Sequential / B) Categorical / C) Cause - effect / D) Problem - solution
+125. [mcq] 2024-01-11#A19: Which objective of a good speech introduction is fulfilled by the following statement?
+
+"The insights I'll be presenting today come mostly from my 10-year experience in the Environmental Science program and discussions with my mother, who is an environmental scientist and a prominent researcher at EcoSolutions Innovations, a leading company in sustainable technologies." || A) Preview the body / B) State the importance of the topic / C) Establish the speaker's credibility / D) Relate to the audience experience
+126. [mcq] 2024-01-11#A20: The speaker and the listener will never interpret a message in exactly the same way because each person has a unique ______ formed from their knowledge, experiences, and values. || A) attitudinal core / B) personal screen / C) frame of reference / D) feedback mechanism
+127. [mcq] 2024-01-11#A21: Which organizational pattern would be most effective for arranging a speech with this central idea:
+
+"Reducing air pollution requires both individuals and the government to work together and take steps to improve the quality of the air we breathe." || A) Spatial order / B) Topical order / C) Chronological order / D) Problem – solution order
+128. [mcq] 2024-01-11#A22: If the following statement occurred in the body of a speech, it would be an example of what kind of connective?
+
+"As I shall explain next, there are two types of online scamming: The first one is Phishing Scam, and the next one is Advanced Fee Fraud." || A) Summary / B) Paraphrase / C) Internal preview / D) Rhetorical question
+129. [mcq] 2024-01-11#A23: While listening to a presentation on recycling methods, Emily reflected on her time volunteering for a local environmental organization. She concluded that the speaker was well-informed about sustainable waste management practices. Emily was ______. || A) filtering the message through his frame of reference / B) sending feedback about the message to the speaker / C) missing the message due to the error of ethnocentrism / D) empowering the speaker to make a change in the world
+130. [mcq] 2024-01-11#A24: Which objective of a good speech introduction is fulfilled by the following statement?
+"Today, let's explore three important aspects in gardening. First, we'll discuss the art of crossbreeding plants to create new and improved varieties. Next, we'll look at how soil testing helps us enhance plant growth. Finally, we'll talk about the importance of protecting gardening techniques with patents." || A) Preview the body. / B) Relate to the audience. / C) Establish the speaker's goodwill. / D) State the importance of the topic.
+131. [mcq] 2024-01-11#A25: All of the following are ways that speakers can get feedback, EXCEPT ______. || A) asking colleagues for a critique of the speech / B) asking the audience to videotape the presentation / C) asking listeners to fill out evaluation forms after the speech / D) asking listeners to raise their hands whenever they spot a mistake
+132. [mcq] 2024-01-11#A26: Logos is one of the components in methods of persuasion. Which one is the function of Logos in persuasive speech? || A) Credibility / B) Aesthetic content / C) Logical explanation / D) Appealing to emotion
+133. [mcq] 2024-01-11#A27: Which of the statements below are related to Ethos in methods of persuasion?
+
+I. Establishing credibility.
+II. Getting your audience to trust you.
+III. Arguing based on reasons and facts.
+IV. Getting your audience to think logically. || A) I and II / B) II and III / C) I, III and IV / D) All of the above
+134. [mcq] 2024-01-11#A28: Consider the following reasoning:
+
+Premise 1: All cats are mammals.
+Premise 2: My pet Gundu is a cat.
+Conclusion: Therefore, Gundu is a mammal.
+
+Based on the above statement, which type of reasoning is being demonstrated? || A) Deductive reasoning / B) Inductive reasoning / C) Allegorical reasoning / D) Analogical reasoning
+135. [mcq] 2024-01-11#A29: What kind of reasoning is used in the following statement?
+
+"Working together in an office is similar to rowing a boat with a team. Just as each rower needs to paddle in sync and communicate effectively to reach their destination smoothly, office colleagues must collaborate and communicate to achieve common goals efficiently." || A) Colloquial reasoning / B) Analogical reasoning / C) Reasoning from principle / D) Reasoning from generalization
+136. [mcq] 2024-01-11#A30: What error in reasoning is exemplified in the following statement?
+
+"We should continue the routine of assigning homework every night because that's the way it's always been done in our school since 15 years ago. It worked for generations, so it must be the best way to teach." || A) False cause / B) Slippery slope / C) Invalid analogy / D) Appeal to tradition
+137. [mcq] 2024-09-27#A1: What is the primary difference between public speaking and a conversation? || A) Public speaking involves a smaller audience. / B) Public speaking is more spontaneous and casual. / C) Public speaking requires more formal language and structure. / D) Public speaking has fluid and interactive roles for the listeners.
+138. [mcq] 2024-09-27#A2: Which of the following is a characteristic of positive nervousness in public speaking? || A) It leads to perfection in speech delivery. / B) It causes a speaker to avoid preparation. / C) It increases the likelihood of making mistakes. / D) It energizes the speaker and heightens awareness.
+139. [mcq] 2024-09-27#A3: If you are preparing a speech and want to avoid ethnocentrism, which of the following actions should you take? || A) Use examples and references only from your culture. / B) Assume your audience shares the same cultural values as you. / C) Focus on your own perspective without considering audience feedback. / D) Adapt your message to consider the cultural backgrounds of your audience.
+140. [mcq] 2024-09-27#A4: During a speech, you notice that the audience seems confused by your use of a technical term. How should you apply your understanding of the frame of reference? || A) Repeat the term louder for emphasis. / B) Provide a clear definition and relatable context for the term. / C) Change the speech topic entirely to avoid further confusion. / D) Give notes and handouts to the audience after the presentation.
+141. [mcq] 2024-09-27#A5: How can critical thinking be applied to enhance the effectiveness of your public speaking? || A) By memorizing your speech word for word. / B) By concentrating information in a one-sided manner. / C) By rejecting audience feedback to maintain your original message. / D) By evaluating different perspectives and anticipating counterarguments.
+142. [mcq] 2024-09-27#A6: What is the primary focus of ethics in public speaking? || A) Addressing issues of right and wrong in human affairs. / B) Determining the most accurate and persuasive argument. / C) Balancing the length of the speech with audience's attention span. / D) Ensuring the use of complex concepts and theories to impress the audience.
+143. [mcq] 2024-09-27#A7: Which of the following best describes 'incremental plagiarism'? || A) Copying an entire speech from one source. / B) Forgetting to cite a few borrowed phrases or ideas. / C) Presenting your own ideas as someone else's ideas. / D) Taking parts of a speech from multiple sources without giving credit.
+144. [mcq] 2024-09-27#A8: During a presentation, a speaker uses a derogatory term to describe a group of people. According to ethical public speaking practices, what is this an example of? || A) Name-calling. / B) Ethical debate. / C) Effective persuasion. / D) Ethical communication.
+145. [mcq] 2024-09-27#A9: During a company's global diversity training session, the trainer emphasizes the superiority of their own culture, often comparing it to other cultures in a way that portrays them as inferior or less advanced. What ethical issue is the trainer demonstrating in their approach? || A) Pluralism / B) Chauvinism / C) Ethnocentrism / D) Cultural relativism
+146. [mcq] 2024-09-27#A10: Which of the following speech topics is most likely to lead to gender bias? || A) The Benefits of Remote Work / B) The Impact of Social Media on Youth / C) The Influence of Technology on Education / D) The Reasons Why Women Are Better Leaders
+147. [mcq] 2024-09-27#A11: Which of the following is a technique to grab the audience's attention at the beginning of a speech? || A) Using a startling fact or anecdote. / B) Starting with an extensive introduction. / C) Using sophisticated technical language. / D) Conclude the points earlier for better understanding.
+148. [mcq] 2024-09-27#A12: As a teacher, Ms. Farida speaks about academic matters to many groups such as students, parents and management teams. How should she tailor her message for different audiences? || A) By relying on visual aids only to minimise confusion. / B) By including extensive statistical data to strengthen her points. / C) By using the same script for every audience to standardise the content. / D) By adjusting the content and presentation style to match the audience's needs.
+149. [mcq] 2024-09-27#A13: Which specific purpose statement is most appropriate for a persuasive speech about school uniforms? || A) To brainstorm on various types of school uniforms. / B) To discuss ways to implement school uniforms in learning institutions. / C) To inform my audience about the advantages and disadvantages school uniforms. / D) To persuade my audience that school uniforms should be mandatory in all schools.
+150. [mcq] 2024-09-27#A14: If your speech topic is "The Negative Effects of Video Game Addiction on Teenagers," what would you include in the conclusion of your speech?
+
+i. Provide a brief summary.
+ii. Introduce new point on the history of video game.
+iii. Restate the negatives effects of video game addiction.
+iv. Suggest ways to balance video gaming and other activities. || A) i, ii and iii / B) i, iii and iv / C) ii, iii and iv / D) All of the above
+151. [mcq] 2024-09-27#A15: During audience analysis, which factors should be considered when preparing a speech? || A) Time and weather conditions / B) The venue and logistic details / C) The speaker's personal preference / D) Age, gender, culture, and field of work
+152. [mcq] 2024-09-27#A16: Analyse the following introduction and identify the most effective element for grabbing audience attention:
+
+"Have you ever wondered what happens when the boundaries between our real lives and the digital world start to fade away?" || A) Personal anecdote / B) Rhetorical question / C) Startling statistical data / D) Vivid and imaginative language
+153. [mcq] 2024-09-27#A17: Luis Rivera is a veteran police officer with over 20 years of experience in the local police department, specializing in anti-crime initiatives. He frequently gives presentations to various community groups, aiming to promote safety and awareness. When Luis Rivera presents to neighborhood watch groups, he thanks them for their service and gives pointers on spotting suspicious activities. Which audience analysis principle is he applying? || A) Concentrating on the gender. / B) Using humour to create credibility. / C) Presenting out of context information. / D) Focusing on the audience's role and interests.
+154. [mcq] 2024-09-27#A18: Which of the following is not relevant for a persuasive speech? || A) To urge cities to make recycling mandatory. / B) To explain the history of the Roman Empire. / C) To persuade people to adopt a plant-based diet. / D) To ask schools to implement mental health programs.
+155. [mcq] 2024-09-27#A19: A speaker claims that "Aromatherapy cures all stress-related illnesses," but provides no evidence or credible sources. What should the speaker do to strengthen the argument? || A) Use personal anecdotes to support the claim / B) Use emotional language to persuade the audience / C) Repeat the claim multiple times to make it more convincing / D) Include statistics, research, and expert testimony to back up the claim
+156. [mcq] 2024-09-27#A20: These main ideas are arranged according to which organisation?
+
+Topic: "The Evolution of the Automobile: From Invention to Innovation"
+
+Main Idea 1: Invention of the First Automobile (Late 1800s)
+Main Idea 2: Introduction of Mass Production Techniques (Early 1900s)
+Main Idea 3: Development of Modern Electric Vehicles (21st Century) || A) Spatial / B) Topical / C) Cause-effect / D) Chronological
+157. [mcq] 2024-09-27#A21: These main ideas are arranged according to which organisation?
+
+Topic: "Exploring the Historic Treasures of Kathmandu Durbar Square"
+
+Main Idea 1: The Main Entrance and Hanuman Dhoka Palace
+Main Idea 2: The Taleju Temple and Kumari Ghar (Living Goddess' House)
+Main Idea 3: The Kasthamandap and Nearby Shrines || A) Spatial / B) Topical / C) Cause-effect / D) Chronological
+158. [mcq] 2024-09-27#A22: Which of the following ideas requires statistical supporting details? || A) The aesthetic design of vintage cars / B) The emotional impact of a favourite car model / C) The historical significance of the first automobile / D) The decrease in car accidents due to new technology
+159. [mcq] 2024-09-27#A23: Which type of listening involves evaluating the content of the message to decide if the information is valid? || A) Critical Listening / B) Empathic Listening / C) Appreciative Listening / D) Comprehensive Listening
+160. [mcq] 2024-09-27#A24: Jenna feels overwhelmed by her workload and shares her feelings with Lakhsmi. Lakhsmi listens carefully, offers understanding, and shows support without interrupting or giving advice. || A) Critical Listening / B) Empathic Listening / C) Appreciative Listening / D) Comprehensive Listening
+161. [mcq] 2024-09-27#A25: Which of the following is the correct arrangement of Monroe's Motivated Sequence for a persuasive speech? || A) Need, Attention, Satisfaction, Action, Visualization / B) Attention, Need, Satisfaction, Visualization, Action / C) Attention, Satisfaction, Visualization, Need, Action / D) Visualization, Need, Attention, Action, Satisfaction
+162. [mcq] 2024-09-27#A26: Ali is preparing a speech to persuade his friend to donate blood. Choose the correct example of the Satisfaction stage of Monroe's Motivated Sequence. || A) "Imagine how many lives you could save by donating blood." / B) "Each time you donate blood, you can help save up to three lives." / C) "Every day, thousands of people need blood transfusions to survive." / D) "Please go to the nearest blood donation centre today to make a difference."
+163. [mcq] 2024-09-27#A27: Sarah wants to prepare an outline for her upcoming speech for a group of kindergarten children. The specific purpose of her speech is: "To inform my audience about nuclear technology."
+Unfortunately, Sarah doesn't realise that there is a problem with the topic. Why is her topic flawed? || A) Very broad and general / B) Too complex and advanced / C) Not suitable for an informative speech / D) Difficult to support with statistical data
+164. [mcq] 2024-09-27#A28: Identify the speech topic that may not be ethical. || A) Deforestation and Its Impact on Ecosystems / B) The Benefits of Composting in a Suburban Community / C) Unethical Business Practices: Case Studies of Fraudulent Companies / D) The Art of Persuasion: Practical Techniques for Manipulating People's Mind
+165. [mcq] 2024-09-27#A29: Which of the following are effective forms of supporting materials for a speech about pollution?
+
+i. Random claims from social media about causes of pollutions.
+ii. Expert testimony about economic activities affected by pollution.
+iii. Statistical data on the prevalence of pollution in developed countries.
+iv. List of specific strategies from environmentalist on how to curb pollution. || A) i, ii and iii / B) i, ii and iv / C) ii, iii and iv / D) All of the above
+166. [mcq] 2024-09-27#A30: What is the main benefit of including statistics in a speech? || A) To provide quotes by authorities. / B) To make the speech more entertaining. / C) To provide description and numerical evidence. / D) To enhance emotional appeal and engagement.
+167. [mcq] 2024-09-27#A31: The concept of ______ is the belief that one's own ethnic or cultural group is superior to all others. It is not appropriate for listeners or speakers to use this during speeches. || A) Plagiarism / B) Egocentrism / C) Ethnocentrism / D) Authoritarianism
+168. [mcq] 2024-09-27#A32: Which of the following is an example of a 'Hasty Generalization' fallacy? || A) Dismissing an argument by attacking the speaker's character. / B) Believing that a new diet must be effective because it's the latest trend. / C) Arguing that a proposal should be accepted because it's what everyone is doing. / D) Assuming all politicians are corrupt because a few have been involved in scandals.
+169. [mcq] 2024-09-27#A33: What does 'Pathos' refer to in methods of persuasion? || A) The use of humour to engage the audience. / B) The logical appeal through facts and statistics. / C) The ethical appeal to the speaker's credibility. / D) The emotional appeal to the audience's feelings.
+170. [mcq] 2024-09-27#A34: If you say, "Everyone is doing it, so it must be good," which fallacy are you committing? || A) False Cause / B) Bandwagon / C) Red Herring / D) Appeal to Novelty
+171. [mcq] 2024-09-27#A35: Identify the fallacy:
+
+"Our family has always celebrated holidays this way, so we shouldn't change." || A) False Cause / B) Ad Hominem / C) Slippery Slope / D) Appeal to Tradition
+172. [mcq] 2024-09-27#A36: Which of the examples below represents an ad hominem fallacy? || A) I don't think we should consider Selma's suggestion for the agriculture development project because she is obese and clumsy. / B) The CEO proposed a new strategy for cost-cutting, but everyone knows he is bad with preparing budgets, so we should ignore his ideas. / C) Benjamin claims that we should reduce military spending, but he is not an expert in national military defense. So, I doubt his words on this matter. / D) The research concludes that climate change is real, but the researcher is known to support heavy industry and factory activities, so we can't trust the findings.
+173. [mcq] 2024-09-27#A37: Navin includes this information in his speech about diabetes:
+"According to the National Institute of Health, regular exercise can reduce the risk of heart disease by 40%. Additionally, a study from Harvard University showed that individuals who engage in at least 30 minutes of physical activity daily have a 25% lower risk of developing Type 2 diabetes. Therefore, maintaining a regular exercise routine is crucial for long-term health."
+What is the method of persuasion used in the example provided? || A) Ethos / B) Logos / C) Pathos / D) Kronos
+174. [mcq] 2024-09-27#A38: What error in reasoning is exemplified in the following statement?
+"If we allow citizens to own firearms for self-defense, it will cause a society full of violence, chaos, and anarchy. Children will use guns! In the end, everybody dies!" || A) False Cause / B) Slippery Slope / C) Appeal To Tradition / D) Hasty Generalization
+175. [mcq] 2024-09-27#A39: What does 'Ethos' in persuasion speech focus on? || A) The appeal to novelty or modernity / B) Emotional engagement of the audience / C) The logical consistency of the argument / D) The credibility and trustworthiness of the speaker
+176. [mcq] 2024-09-27#A40: Major Premise: All students must submit their assignments on time.
+Minor Premise: Emily is a student.
+Conclusion: Therefore, Emily must submit her assignments on time.
+What type of reasoning is used in the example provided? || A) Inductive / B) Deductive / C) Abductive / D) Argumentative
+177. [mcq] 2025-01-06#A1: A speaker begins their speech with:
+
+"Imagine waking up in a world without internet access for a week."
+
+What type of attention-getting device is being used? || A) Anecdote / B) Visualization / C) Rhetorical question / D) Interrogative question
+178. [mcq] 2025-01-06#A2: The statement below is most suitable for which type of speech?
+
+"There are three impacts of global food waste on the persistence of world hunger." || A) Persuasive / B) Informative / C) Demonstrative / D) Inductive - Deductive
+179. [mcq] 2025-01-06#A3: Which of the following is the LEAST reliable source of supporting material? || A) Journal articles / B) Expert interviews / C) Official government publications / D) Opinions from social media influencers
+180. [mcq] 2025-01-06#A4: Audience analysis is critical in public speaking because it helps the speaker ______. || A) memorize their speech / B) select relevant supporting materials / C) determine the duration of the speech / D) avoid practicing their speech over and over again
+181. [mcq] 2025-01-06#A5: Which is NOT a function of a good speech introduction? || A) To summarize the speech / B) To preview the main points / C) To gain the audience's attention / D) To establish the speaker's credibility
+182. [mcq] 2025-01-06#A6: Which organizational pattern would be most suitable for a speech with this central idea?
+
+"The steps to successfully start a small business." || A) Sequential / B) Cause-effect / C) Chronological / D) Problem-solution
+183. [mcq] 2025-01-06#A7: When presenting a controversial topic, it is most effective to use ______. || A) facts, statistics, and expert testimonies / B) rhetorical questions and strong language / C) public claims and hypothetical examples / D) personal anecdotes and figurative language
+184. [mcq] 2025-01-06#A8: A speaker says, "In this speech, I will discuss three aspects of social media use: its impact on relationships, mental health, and productivity." Which part of speech can this be in? || A) Transition / B) Call to action / C) Thesis statement / D) Preview of main ideas
+185. [mcq] 2025-01-06#A9: Which of the following is NOT an element of a strong conclusion in a speech? || A) Restating the central idea / B) Summarizing the main points / C) Introducing a new supporting idea / D) Ending with a memorable closing statement
+186. [mcq] 2025-01-06#A10: Morgana wants to talk about the Evangelista Cruise Ship. She organizes her speech by describing the layout of a cruise ship, starting with the deck, then moving to the cabins, and finally the dining areas.
+
+Which organizational strategy does Morgana use? || A) Spatial / B) Topical / C) Sequential / D) Cause-effect
+187. [mcq] 2025-01-06#A11: An audience member interprets the speaker's words differently because of their personal experiences and cultural background. This phenomenon is referred to as ______. || A) feedback / B) egocentrism / C) ethnocentrism / D) frame of reference
+188. [mcq] 2025-01-06#A12: "To inform my audience about the cultural significance of the Silk Road"
+
+The above statement is an example of ______. || A) a call to action / B) a thesis statement / C) a general purpose / D) a specific purpose
+189. [mcq] 2025-01-06#A13: When preparing a speech on "The Ethical Approach of Using ChatGPT", Amaraseka copied information from three journals without acknowledging the authors. This offence is known as ______. || A) patchwork plagiarism / B) admissible plagiarism / C) permittable plagiarism / D) incremental plagiarism
+190. [mcq] 2025-01-06#A14: Which of the following would make a correct thesis statement for an informative speech? || A) There are three benefits of yoga. / B) The historical shrines in Southeast Asia. / C) You must join the blood donation campaign. / D) Korean Pop Culture: Are you interested in it?
+191. [mcq] 2025-01-06#A15: The best way to reduce nervousness before a speech is to ______. || A) avoid practicing to prevent overthinking / B) prepare thoroughly and practice multiple times / C) use sophisticated language to appear more credible / D) focus on memorizing the entire speech word-for-word
+192. [mcq] 2025-01-06#A16: A speech on "the development of ancient writing systems through centuries" would best follow which organizational pattern? || A) Spatial / B) Categorical / C) Chronological / D) Problem-solution
+193. [mcq] 2025-01-06#A17: When preparing an audience analysis, which of the following factors is least important? || A) Hobbies / B) Education level / C) Cultural backgrounds / D) Prior knowledge of the topic
+194. [mcq] 2025-01-06#A18: A speaker says, "Next, we will explore the causes of climate change". This is known as a ______. || A) summary / B) transition / C) discussion / D) supporting detail
+195. [mcq] 2025-01-06#A19: In public speaking, what is the reason for a speaker to establish credibility? || A) To show the speaker's knowledge. / B) To entertain the audience with anecdotes. / C) To form a sense of authority and expertise. / D) To make the speech longer and more informative.
+196. [mcq] 2025-01-06#A20: A speech with the central idea "The influence of climate change on global migration patterns" would best be organized using ______ order. || A) spatial / B) topical / C) sequential / D) cause-effect
+197. [mcq] 2025-01-06#A21: What is the term for a speaker's use of credibility and expertise to persuade an audience? || A) Ethos / B) Logos / C) Pathos / D) Kairos
+198. [mcq] 2025-01-06#A22: The persuasive appeal that relies on emotional impact is called ______. || A) Ethos / B) Logos / C) Pathos / D) Kairos
+199. [mcq] 2025-01-06#A23: Which of the following would be considered a persuasive speaking goal? || A) Demonstrating how to use a 3D printer. / B) Explaining the health benefits of green tea. / C) Informing the audience about the history of comic books. / D) Encouraging the audience to volunteer for a community project.
+200. [mcq] 2025-01-06#A24: "We have discussed the rise of plastic pollution, its environmental impact, and possible solutions. Let us work together for a sustainable future."
+This statement serves as a ______. || A) transition / B) call to action / C) attention getter / D) internal preview
+201. [mcq] 2025-01-06#A25: Benjamin wants to prepare an outline for his upcoming speech for a group of kindergarten children. The specific purpose of his speech is: "To inform my audience about software development methodologies".
+
+Unfortunately, Benjamin doesn't realise that there is a problem with the topic. What is the problem of the topic? || A) Too complex and advanced. / B) Very broad with general concepts. / C) Not suitable for an informative speech. / D) Difficult to support with statistical data.
+202. [mcq] 2025-01-06#A26: In Monroe's Motivated Sequence, the "Need" step is designed to ______. || A) highlight the urgency of the issue / B) explain the solution to the problem / C) introduce the main topic of the speech / D) help the audience understand the outcome
+203. [mcq] 2025-01-06#A27: In a persuasive speech, which of the following is NOT a function of the "Satisfaction" step in Monroe's Motivated Sequence? || A) Explaining how the solution works / B) Addressing ways to solve problems / C) Outlining the steps to implement the solution / D) Emphasizing the benefits of implementing the solution
+204. [mcq] 2025-01-06#A28: Which of the following does not serve as proper tools to achieve Logos in a speech? || A) Quoting a credible source. / B) Stating real-life examples. / C) Providing personal stories. / D) Including relevant statistics.
+205. [mcq] 2025-01-06#A29: The use of statistics in a speech is primarily aimed at ______. || A) appealing to emotions / B) entertaining the audience / C) simplifying complex ideas / D) adding credibility and evidence
+206. [mcq] 2025-01-06#A30: Which of the following is the correct arrangement of Monroe Motivated Sequence, in a persuasive speech organizational pattern? || A) Need, Attention, Satisfaction, Visualization, Action / B) Attention, Need, Visualization, Satisfaction, Action / C) Attention, Need, Visualization, Action, Satisfaction / D) Attention, Need, Satisfaction, Visualization, Action
+207. [mcq] 2025-01-06#A31: Which of the following is NOT the purpose of a persuasive speech? || A) To influence the audience's beliefs or attitudes / B) To motivate the audience to take action on an issue / C) To present unbiased facts for the audience to consider / D) To convince the audience to adopt a specific viewpoint
+208. [mcq] 2025-01-06#A32: The use of vivid imagery, inspiring stories, shared values and emotional anecdotes in a speech is most likely to enhance which persuasive appeal? || A) Ethos / B) Logos / C) Pathos / D) Kairos
+209. [mcq] 2025-01-06#A33: Below are some examples of persuasive speaking goals except ______. || A) an activist urging the audience to check their HIV-AIDS status / B) a lecturer giving a lecture about the precautions during COVID-19 pandemic / C) an environmentalist asking for audience commitment to ban the use of plastic bag / D) a promoter from a pharmacy persuading audience to buy Neem body care products
+210. [mcq] 2025-01-06#A34: What kind of reasoning is used in the following statement?
+
+Observation 1: My brother said Web Development is an easy subject.
+Observation 2: My friend Ranee also said Web Development is an easy subject.
+Observation 3: My dad said during his study, Web Development was easy too.
+Conclusion: Based on these observations, we can infer that Web Development is an easy subject. || A) Analogical / B) Inductive reasoning / C) Deductive reasoning / D) Allegorical reasoning
+211. [mcq] 2025-01-06#A35: Logos is one of the components in methods of persuasion. What is the function of Logos in a persuasive speech? || A) To appeal to emotion. / B) To enhance credibility. / C) To create aesthetic content. / D) To provide logical explanation.
+212. [mcq] 2025-01-06#A36: What error in reasoning is exemplified in the following statement?
+"If we allow children to watch violent movies, it will create a society full of violence, chaos, and anarchy. Children will be able to use guns! In the end, everybody dies!" || A) False cause / B) Slippery slope / C) Invalid analogy / D) Hasty generalisation
+213. [mcq] 2025-01-06#A37: Choose the suitable form of reasoning based on the example given.
+
+Premise 1: All smartphones are mobile devices.
+Premise 2: The iPhone is a smartphone.
+Conclusion: Therefore, the iPhone is a mobile device. || A) Allegorical reasoning / B) Analogical reasoning / C) Reasoning from principle / D) Reasoning from generalisation
+214. [mcq] 2025-01-06#A38: Which of the examples below represents an Ad Hominem fallacy? || A) I don't think we should consider Linda's suggestion for the agriculture development project because she is too fat and clumsy. / B) The CEO proposed a new strategy for cost-cutting, but everyone knows he is bad with preparing budgets, so we should ignore his ideas. / C) Sean claims that we should reduce military spending, but he is not an expert in national military defense. So, I doubt his words on this matter. / D) The research concludes that climate change is real, but the researcher is known to support heavy industry and factory activities, so we can't trust the findings.
+215. [mcq] 2025-01-06#A39: What type of reasoning error is present in this argument?
+Argument:
+"I met three students from France, and they were all excellent at Operating Systems. Therefore, all students from France must be excellent at Operating Systems." || A) False cause / B) Slippery slope / C) Invalid analogy / D) Hasty generalisation
+216. [mcq] 2025-01-06#A40: In Monroe's Motivated Sequence, the function of the Visualization stage is to ______. || A) highlight the problem and the need for change / B) help the audience imagine the benefits of taking action / C) provide a solution to the problem and explain how it works / D) ask the audience to take specific steps in response to a message
+217. [mcq] 2025-05-27#A1: Below are the main reason of an informative speech EXCEPT ______. || A) to explain how something works / B) to influence the audience to take action / C) to share new or interesting information / D) to educate the audience on a specific topic
+218. [mcq] 2025-05-27#A2: A speaker begins their speech with:
+"Imagine being rushed to a hospital only to find there are no available doctors or nurses to treat you."
+What type of attention-getting device is being used? || A) Anecdote / B) Visualization / C) Rhetorical question / D) Interrogative question
+219. [mcq] 2025-05-27#A3: The statement below is most suitable for which type of speech?
+"Please join our campaign to reduce global food waste to help end world hunger." || A) Persuasive / B) Informative / C) Demonstrative / D) Inductive - Deductive
+220. [mcq] 2025-05-27#A4: The main benefit of including statistics in a speech is to ______. || A) provide specific illustrations / B) provide quotes by authorities / C) provide numerical evidence and details / D) give weight and authority to generalisations
+221. [mcq] 2025-05-27#A5: Which of the following would make a good thesis statement for an informative speech? || A) Overcoming social anxiety in college life. / B) Melting Ice: A Threat to Marine Biodiversity. / C) Social media platforms should be regulated by the government. / D) We can improve our presentation skills with three simple steps.
+222. [mcq] 2025-05-27#A7: "The group I will be speaking to comprises of mostly middle-class females who are unemployed. Most are middle-aged and college educated."
+The statement above is from Sheela before she conducts a speech. This statement is called ______. || A) a general purpose / B) a specific purpose / C) an audience analysis / D) an audience hypothesis
+223. [mcq] 2025-05-27#A8: Which of the following is not a function of a conclusion? || A) To restate the thesis. / B) To provide recommendation. / C) To summarize the main points. / D) To grab the audience's attention.
+224. [mcq] 2025-05-27#A9: The audience may reject highly controversial points in a speech. This issue can be addressed by including ______ as supporting materials. || A) facts, statistics, and expert testimony / B) hypothetical examples and arguments / C) opinions, inferences, and adjudications / D) experience, prestige, and random testimony
+225. [mcq] 2025-05-27#A10: In her assignment, Sangeetha plans to give a speech about the layers of the earth, from crust to core. The organisation of the main ideas would mostly be ______. || A) Spatial / B) Sequential / C) Hierarchical / D) Chronological
+226. [mcq] 2025-05-27#A11: A speech on "The development of Artificial Intelligence through centuries" would best follow which organizational pattern? || A) Spatial / B) Categorical / C) Chronological / D) Problem-solution
+227. [mcq] 2025-05-27#A12: Below are some examples of persuasive speaking goals except ______. || A) a career counsellor teaching students on how to write an effective resume / B) a fitness coach encouraging the audience to start a daily workout routine / C) a health officer urging the public to get vaccinated before influenza season / D) a tech-entrepreneur convincing students to invest in a new productivity app
+228. [mcq] 2025-05-27#A13: Stealing ideas or language from two or three sources and passing them off as one's own in a speech is known as ______. || A) global plagiarism / B) patchwork plagiarism / C) admissible plagiarism / D) incremental plagiarism
+229. [mcq] 2025-05-27#A14: Each listener understands a message differently because of their own knowledge, experience, goals, and values. So, the meaning a speaker intends is never exactly the same as what the listener hears. The phenomenon in the statement above is related to ______. || A) glossophobia / B) ethnocentrism / C) frame of reference / D) attitudinal perspective
+230. [mcq] 2025-05-27#A16: At a restaurant on campus, Raymond listened to his friend Cathy expressing her sadness about her mother's recent breast cancer diagnosis. In this situation, Raymond was engaging in what type of listening? || A) Empathic listening / B) Appreciative listening / C) Melodramatic listening / D) Listening for entertainment
+231. [mcq] 2025-05-27#A18: Ali wants to talk about healthy food to a group of kindergarten students. Which of the following are suitable visual aids for the speech?
+
+I. A cartoon video about eating healthy
+II. Real fruits and vegetables to show and touch
+III. Colourful picture cards of fruits and vegetables
+IV. A detailed nutrition chart with percentages and calorie || A) I, II and III / B) I, III and IV / C) II, III and IV / D) All of the above
+232. [mcq] 2025-05-27#A20: "To inform my audience about technology."
+As a specific purpose of an informative speech, the statement above is too ______. || A) broad / B) trivial / C) detailed / D) technical
+233. [mcq] 2025-05-27#A21: A speech with the central idea "The impact of Artificial Intelligence on education" would best be organized using ______ order. || A) spatial / B) topical / C) sequential / D) cause-effect
+234. [mcq] 2025-05-27#A22: Which of the following is NOT the purpose of a persuasive speech? || A) To influence the audience's beliefs or attitudes. / B) To motivate the audience to take action on an issue. / C) To present neutral facts for the audience to consider. / D) To convince the audience to adopt a specific viewpoint.
+235. [mcq] 2025-05-27#A24: Jenny began the introduction of her speech by saying:
+"If we have the choice to eat tasty meals that make us feel great, give us energy to play, and help us grow big and strong, why wouldn't we choose a healthy meal every single day?"
+What type of attention getter did Jenny use? || A) Metaphor / B) Anecdotes / C) Expert testimony / D) Rhetorical question
+236. [mcq] 2025-05-27#A25: In public speaking, the audience naturally focuses on their own interests and wants to know how the topic is relevant or beneficial to them. This tendency to think from their own point of view is called ______. || A) sympathy / B) egocentrism / C) perfectionism / D) ethnocentrism
+237. [mcq] 2025-05-27#A26: Pathos is one of the components in methods of persuasion. What is the function of Pathos in persuasive speech? || A) Appeal to emotion / B) Creating credibility / C) Logical explanation / D) Aesthetic visual aids
+238. [mcq] 2025-05-27#A27: Which of the statements below are related to ethos in the methods of persuasion?
+
+I. Establishing credibility.
+II. Getting your audience to trust you.
+III. Showing that you are knowledgeable.
+IV. Presenting arguments based on reasons and facts. || A) I, II and III / B) I, III and IV / C) II, III and IV / D) All of the above
+239. [mcq] 2025-05-27#A28: What error in reasoning is exemplified in the following statement?
+"If we allow children to watch violent movies, it will create a society full of violence, chaos, and anarchy. Children will be able to use guns! In the end, everybody dies!" || A) False cause / B) Slippery slope / C) Invalid analogy / D) Hasty generalization
+240. [mcq] 2025-05-27#A29: What error in reasoning is exemplified in the following statement?
+"I usually drink coffee before a test, but I ran out of coffee the night before the Calculus test. That's why I failed the test. || A) False cause / B) Slippery slope / C) Invalid analogy / D) Appeal to tradition
+241. [mcq] 2025-05-27#A30: FACT 1: All sweet food can cause diabetes.
+FACT 2: A ripe mango is sweet.
+CONCLUSION: A ripe mango can cause diabetes.
+
+The example above shows ______ type of reasoning. || A) Causal / B) Principle / C) Analogical / D) Specific instance
+242. [mcq] 2025-11-27#A1: Which of the following would make a good thesis statement for an informative speech? || A) Overcoming social anxiety in university life. / B) ChatGPT should not be used in the classroom. / C) Microplastic: A Threat to Marine Biodiversity. / D) We can improve our health by following a few simple steps.
+243. [mcq] 2025-11-27#A2: "The group I will be speaking to comprises of mostly middle-class women who are unemployed housewives. Most are middle-aged and live in the urban areas."
+The statement above is from Jessica before she conducts a speech. This statement is called ______. || A) a general purpose / B) a specific purpose / C) an audience analysis / D) an audience hypothesis
+244. [mcq] 2025-11-27#A3: Below are the main reasons of an informative speech EXCEPT ______. || A) to explain how something works / B) to influence the audience to take action / C) to share new or interesting information / D) to educate the audience on a specific topic
+245. [mcq] 2025-11-27#A4: Which of the following is the weakest form of supporting material? || A) Statistics / B) Personal opinion / C) Research finding / D) Expert testimonial
+246. [mcq] 2025-11-27#A6: What is meant by "spare brain time" when an audience listens to a speech? || A) The time when the audience is not paying attention to the speech. / B) The time when the audience's brain is idle and not processing any information. / C) The time when the audience is multitasking and engaging in unrelated mental activities during the speech. / D) The time interval between the completion of one thought and the start of another thought while listening to the information.
+247. [mcq] 2025-11-27#A7: Which of the following is an example of ethnocentrism in public speaking? || A) The speaker expresses a belief that his own culture is superior to all others. / B) The speaker promotes intercultural understanding and respect among the audience. / C) The speaker evaluates different cultural practices objectively without imposing judgment. / D) The speaker acknowledges and appreciates the cultural contributions of various ethnic groups.
+248. [mcq] 2025-11-27#A8: The main benefit of including statistics in a speech is to ______. || A) provide numerical evidence / B) provide colorful illustrations / C) provide quotes by authorities / D) give weight and authority to generalisations
+249. [mcq] 2025-11-27#A9: Leslie begins his speech with:
+"Imagine being rushed to a hospital only to find there are no available doctors or nurses to treat you."
+What type of attention-getting device is being used? || A) Anecdote / B) Visualization / C) Rhetorical question / D) Interrogative question
+250. [mcq] 2025-11-27#A10: Which of the following represents a situation of empathic listening? || A) Listening to a song by a Korean pop girl group. / B) Attending a lecture and taking notes to ensure comprehension. / C) Engaging in a debate and critically analyzing arguments and counterarguments. / D) Listening to a friend sharing about a challenging situation by providing emotional support.
+251. [mcq] 2025-11-27#A12: Each listener understands a message differently because of their own knowledge, experience, goals, and values. So, the meaning a speaker intends is never exactly the same as what the listener hears. The phenomenon in this statement is related to ______. || A) glossophobia / B) ethnocentrism / C) frame of reference / D) attitudinal perspective
+252. [mcq] 2025-11-27#A13: Which of the following is not a function of a conclusion? || A) To restate the thesis. / B) To provide recommendations. / C) To summarize the main points. / D) To grab the audience's attention.
+253. [mcq] 2025-11-27#A14: When interviewing people for your speech materials, which of the following do you need to do?
+
+I. Prepare a list of relevant and specific questions to guide the interview.
+II. Record the interview session to capture accurate information and quotes.
+III. Actively listen and engage with the interviewees, showing genuine interest.
+IV. Make assumptions and create information to fill in gaps in the interviewee's responses. || A) I, II and III / B) I, II and IV / C) II, III and IV / D) All of the above
+254. [mcq] 2025-11-27#A15: Jonathan did a mini survey to analyse his audience before a speech. One of the items in his survey is as below:
+
+Have you used ChatGPT to prepare the assignment?
+(Please tick your answer).
+☐ YES
+☐ NO
+
+This item falls under which type of method to collect data in a questionnaire? || A) Likert scale / B) Structured question / C) Open ended question / D) Fixed-alternative question
+255. [mcq] 2025-11-27#A17: In her assignment, Kumari plans to give a speech entitled "From Brick Phones to Smart Devices: The Evolution of Smartphones Through Decades". The organisation of the main ideas would mostly be ______. || A) Spatial / B) Sequential / C) Hierarchical / D) Chronological
+256. [mcq] 2025-11-27#A18: Which of the following speech topics is most likely to create gender bias in a speech? || A) Men are Financially Better than Women / B) The Artistic Journey of Southeast Asian Painters / C) Exploring Renewable and Stable Energy Alternatives / D) The Cultural Heritage of the Indigenous Peoples of Sri Lanka
+257. [mcq] 2025-11-27#A19: A speech on famous landmarks in Paris, moving from the northern to the southern parts of the city would best follow which organizational pattern? || A) Spatial / B) Categorical / C) Chronological / D) Problem-solution
+258. [mcq] 2025-11-27#A23: At a restaurant on campus, Martin listened to his friend Faridah expressing her sadness about her mother's recent breast cancer diagnosis. In this situation, Martin was engaging in what type of listening? || A) Empathic listening / B) Appreciative listening / C) Melodramatic listening / D) Listening for entertainment
+259. [mcq] 2025-11-27#A24: A speaker says, "Next, we will explore the causes of depression among educators". This is known as a ______. || A) summary / B) transition / C) discussion / D) supporting detail
+260. [mcq] 2025-11-27#A25: Margaret is preparing for a presentation on the negative impact of social media among teenagers. Which of these main ideas is NOT relevant to her speech topic? || A) The effects of cyberbullying and online harassment on teenagers' well-being. / B) How to choose the best photo to get a large number of viewers in social media. / C) Mental health deterioration among teenagers due to excessive use of social media. / D) Examples of online predators targeting vulnerable teenagers through social media platforms.
+261. [mcq] 2025-11-27#A26: Kevin wants to talk about healthy food to a group of kindergarten students. Which of the following are suitable visual aids for the speech?
+
+I. A cartoon video about eating healthy
+II. Real fruits and vegetables to show and touch
+III. Colourful picture cards of fruits and vegetables
+IV. A detailed nutrition chart with percentage of calories || A) I, II and III / B) I, III and IV / C) II, III and IV / D) All of the above
+262. [mcq] 2025-11-27#A27: In public speaking, what is the reason for a speaker to establish credibility? || A) To show the speaker's personality. / B) To entertain the audience with anecdotes. / C) To form a sense of authority and expertise. / D) To make the speech longer and more informative.
+263. [mcq] 2025-11-27#A28: "To inform my audience about animals."
+As a specific purpose of an informative speech, the statement above is too ______. || A) broad / B) trivial / C) detailed / D) technical
+264. [mcq] 2025-11-27#A31: Logos is one of the components in methods of persuasion. What is the function of Logos in a persuasive speech? || A) Credibility / B) Aesthetic content / C) Logical explanation / D) Appealing to emotion
+265. [mcq] 2025-11-27#A32: Which of the statements below are related to ethos in the method of persuasion?
+
+I. Establishing credibility.
+II. Getting your audience to trust you.
+III. Showing that you are knowledgeable.
+IV. Presenting arguments based on reasons and facts. || A) I, II and III / B) I, III and IV / C) II, III and IV / D) All of the above
+266. [mcq] 2025-11-27#A34: Which of the following is the correct arrangement of the Monroe Motivated Sequence, in a persuasive speech organizational pattern? || A) Need, Attention, Satisfaction, Visualization, Action / B) Attention, Need, Visualization, Satisfaction, Action / C) Attention, Need, Visualization, Action, Satisfaction / D) Attention, Need, Satisfaction, Visualization, Action
+267. [mcq] 2025-11-27#A36: Harvinder began the introduction of his speech by saying:
+"If we have the choice to eat tasty meals that make us feel great, give us energy to play, and help us grow big and strong, why wouldn't we choose a healthy meal every single day?"
+What type of attention getter did Harvinder use? || A) Metaphor / B) Anecdotes / C) Expert testimony / D) Rhetorical question
+268. [mcq] 2025-11-27#A37: Pathos is one of the components in methods of persuasion. What is the function of Pathos in a persuasive speech? || A) Appeal to emotion / B) Creating credibility / C) Logical explanation / D) Aesthetic visual aids
+269. [mcq] 2025-11-27#A39: What error in reasoning is exemplified in the following statement?
+"We should not listen to Dr. Hassan's suggestion on how to solve the problem. He's too fat and not fashionable." || A) False cause / B) Ad Hominem / C) Invalid analogy / D) Appeal to tradition
+270. [mcq] 2025-11-27#A40: FACT 1: All expensive cars can be a target for theft.
+FACT 2: This car is expensive.
+CONCLUSION: This car can be a target for theft.
+
+The example above shows ______ type of reasoning. || A) Causal / B) Principle / C) Analogical / D) Specific instance
+271. [mcq] 2026-02-27#A1: The main purpose of an informative speech is to ______. || A) clear up disputed issues / B) share knowledge and ideas / C) encourage audiences to join campaigns / D) persuade audience to agree with suggestions
+272. [mcq] 2026-02-27#A2: Which of the following would make a good thesis statement for an informative speech? || A) AI Culture in the Tertiary Education / B) Parks in Nepal: Will they survive? / C) You can lose weight by following three basic techniques. / D) Do you know that we can improve our health by following a few simple steps?
+273. [mcq] 2026-02-27#A3: Every listener interprets a message in their own way, shaped by their personal knowledge, experiences, goals, and values. As a result, the meaning intended by the speaker is never received in exactly the same way by the listener. The phenomenon in this statement is related to ______. || A) egocentrism / B) glossophobia / C) ethnocentrism / D) frame of reference
+274. [mcq] 2026-02-27#A4: "The audience I will be addressing consists mainly of undergraduate students aged between 18 and 22. They come from urban backgrounds, represent multiple races, and are currently pursuing studies in business-related programmes."
+The statement above is from Amit before he conducts a speech. This statement is called ______. || A) a general purpose / B) a specific purpose / C) an audience analysis / D) an audience hypothesis
+275. [mcq] 2026-02-27#A5: Audience analysis is important for a speaker as it assists in ______.
+
+I. visual aid selections
+II. selecting a presentation topic
+III. choosing suitable supporting materials
+IV. avoiding inappropriate sensitive remarks || A) I, II and III / B) I, III and IV / C) II, III and IV / D) I, II, III and IV
+276. [mcq] 2026-02-27#A7: If you were giving an informative speech about personal experiences during pregnancy and how to cope with physical and emotional changes, the most important factor to consider would be ______.
+
+I. age
+II. gender
+III. hobbies
+IV. cultural background || A) I, II and III / B) I, III and IV / C) II, III and IV / D) I, II, III and IV
+277. [mcq] 2026-02-27#A9: Kamala plans to give a speech about the interesting architectural features of a famous structure, the Great Wall of China.
+The organisation of the main ideas would mostly be ______. || A) spatial / B) sequential / C) hierarchical / D) chronological
+278. [mcq] 2026-02-27#A10: The following outline structure reflects which basic design strategy?
+
+Step 1: Before you can fix a flat tire, you must jack up the car.
+Step 2: The next step is to replace the damaged tire with your spare tire.
+Step 3: Before driving off, make sure the bolts are tight. || A) Topical / B) Sequential / C) Categorical / D) Problem - Solution
+279. [mcq] 2026-02-27#A12: Which of the following are effective forms of supporting materials?
+
+I. Statistics
+II. Random claims
+III. Expert testimony
+IV. List of specific examples || A) I, II and III / B) I, III and IV / C) II, III and IV / D) I, II, III and IV
+280. [mcq] 2026-02-27#A15: Amirah begins her speech with:
+"Picture waking up one morning to discover that clean water is no longer available in your home."
+What type of attention-getting device is being used? || A) Quotation / B) Visualization / C) Rhetorical question / D) Interrogative question
+281. [mcq] 2026-02-27#A16: Daniel begins his speech with:
+"Nelson Mandela once said, 'Education is the most powerful weapon which you can use to change the world.'"
+What type of attention-getting device is being used? || A) Quotation / B) Visualization / C) Rhetorical question / D) Interrogative question
+282. [mcq] 2026-02-27#A17: Which of the following represents a situation of empathic listening? || A) Listening to a song at a concert. / B) Attending a lecture and taking notes to ensure comprehension. / C) Listening to a friend sharing about a problem by providing emotional support. / D) Engaging in a debate and critically analysing arguments and counterarguments.
+283. [mcq] 2026-02-27#A20: In his assignment, Arif plans to give a speech entitled "The History of Electric Cars: From Early Experiments to Modern Innovation".
+The organisation of the main ideas would mostly be ______. || A) Spatial / B) Sequential / C) Hierarchical / D) Chronological
+284. [mcq] 2026-02-27#A21: The statement below is most suitable for which type of speech?
+"Please support our initiative to plant more trees in urban areas to combat climate change and improve air quality." || A) Persuasive / B) Informative / C) Demonstrative / D) Inductive - Deductive
+285. [mcq] 2026-02-27#A22: What steps should you take when interviewing people to gather material for your speech?
+
+I. Prepare a list of relevant and specific questions to guide the interview.
+II. Record the interview session to capture accurate information and quotes.
+III. Actively listen and engage with the interviewees, showing genuine interest.
+IV. Fill in missing details based on assumptions from the interviewee's answers. || A) I, II and III / B) I, II and IV / C) II, III and IV / D) I, II, III and IV
+286. [mcq] 2026-02-27#A23: Kevin did a mini survey to analyse his audience before a speech. One of the items in his survey is as below:
+
+I used ChatGPT to help me prepare my assignment.
+(Please indicate your level of agreement).
+Strongly disagree  1 — 2 — 3 — 4 — 5  Strongly agree
+
+This item falls under which type of method to collect data in a questionnaire? || A) Likert scale / B) Structured question / C) Open ended question / D) Fixed-alternative question
+287. [mcq] 2026-02-27#A25: Which of the following speech topics is most likely to create gender bias in a speech? || A) Are Men Smarter than Women? / B) The Artistic Journey of Southeast Asian Painters / C) Exploring Renewable and Stable Energy Alternatives / D) The Cultural Heritage of the Indigenous Peoples of Nepal
+288. [mcq] 2026-02-27#A26: A speech on famous landmarks in Japan, moving from the northern to the southern parts of the country would best follow which organizational pattern? || A) Spatial / B) Categorical / C) Chronological / D) Problem-solution
+289. [mcq] 2026-02-27#A28: At a restaurant on campus, Malina listened to her friend Ahmad expressing his sadness about his mother's recent breast cancer diagnosis. In this situation, Malina was engaging in what type of listening? || A) Empathic listening / B) Appreciative listening / C) Melodramatic listening / D) Listening for entertainment
+290. [mcq] 2026-02-27#A31: Kabita wants to give a talk on dental hygiene to a group of kindergarten students. Which of the following are suitable visual aids for the speech?
+
+I. A short cartoon showing proper tooth-brushing.
+II. A real toothbrush and toothpaste for demonstration.
+III. Colourful picture cards of healthy and unhealthy foods for teeth.
+IV. A comprehensive schematic of enamel microstructure of a tooth. || A) I, II and III / B) I, III and IV / C) II, III and IV / D) I, II, III and IV
+291. [mcq] 2026-02-27#A33: Jagjit began the introduction of his speech by saying:
+"According to Dr. Maya Shrestha, a clinical psychologist with over 15 years of experience, practicing daily mindfulness exercises can significantly reduce stress and improve overall mental health in both children and adults."
+What type of attention getter did Jagjit use? || A) Metaphor / B) Anecdotes / C) Expert statement / D) Rhetorical question
+292. [mcq] 2026-02-27#A36: Which of the statements below are related to ethos in the method of persuasion?
+
+I. Establishing credibility.
+II. Getting your audience to trust you.
+III. Showing that you are knowledgeable.
+IV. Presenting arguments based on reasons and facts. || A) I, II and III / B) I, III and IV / C) II, III and IV / D) I, II, III and IV
+293. [mcq] 2026-02-27#A38: In Monroe's Motivated Sequence, the "Satisfaction" step is designed to ______. || A) highlight the urgency of the issue / B) explain the solution to the problem / C) introduce the main topic of the speech / D) help the audience understand the outcome
+294. [mcq] 2026-02-27#A39: What error in reasoning is exemplified in the following statement?
+"If we let students skip homework just once, soon they will stop studying entirely, fail all their exams, and never get a good job. Society will collapse because no one will be educated!" || A) False cause / B) Slippery slope / C) Invalid analogy / D) Hasty generalization
+295. [mcq] 2026-02-27#A40: What error in reasoning is exemplified in the following statement?
+"We should continue teaching students with chalkboards instead of tablets because schools have been doing it this way for hundreds of years. If it worked before, it must be the best way to teach now." || A) False cause / B) Ad Hominem / C) Invalid analogy / D) Appeal to tradition

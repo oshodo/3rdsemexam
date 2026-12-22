@@ -1,0 +1,260 @@
+### ec3114-c001 [5m] x1 (ec3114-2019-12-15 A1)
+List FIVE (5) methods for fact finding in requirements engineering.
+### ec3114-c002 [4m] x1 (ec3114-2019-12-15 A2)
+Explain TWO (2) System Analyst's tasks during project initiation and analysis stage.
+### ec3114-c003 [12m] x2 (ec3114-2019-12-15 A3)
+Explain THREE (3) different types of stakeholders who might be interested in new system development and could help in providing requirements.
+### ec3114-c004 [6m] x1 (ec3114-2019-12-15 A4)
+Give any TWO (2) examples of the following non-functional requirements categories:
+  - Non-functional – performance
+  - Non-functional – design
+  - Non-functional – commercial, legal
+### ec3114-c005 [10m] x1 (ec3114-2019-12-15 A5)
+Identify which of the following statements are functional or non-functional requirement:
+  - a) The software automatically validates customers against the ABC Contact Management System.
+  - b) Users must change the initially assigned login password immediately after the first successful login. Moreover, the initial should never be reused.
+  - c) The Sales system should allow users to record customers sales
+  - d) Employees never allowed to update their salary information. Such attempt should be reported to the security administrator.
+  - e) The background color for all windows in the application will be blue and have a hexadecimal RGB color value of 0x0000FF.
+  - f) Every unsuccessful attempt by a user to access an item of data shall be recorded on an audit trail.
+  - g) The software system should be integrated with banking API
+  - h) Only Managerial level employees have the right to view revenue data.
+  - i) The software should be portable. So, moving from one OS to other OS does not create any problem.
+  - j) Privacy of information, the export of restricted technologies, intellectual property rights, etc. should be audited.
+### ec3114-c006 [11m] x1 (ec3114-2019-12-15 A6)
+The customers of Just a Line are required to fill up an order form (Figure 1) in order to place the items to order from the company. Write the data dictionary notations describing the form.
+FIGURE: Figure 1: Form — 'Just a Line ORDER FORM' with fields Mr/Mrs/Miss/Ms, Address, Delivery Address, Date Required, Telephone; a table with columns Description, Packet Size, No. Packets, Price, £, p; and footer rows Total Cost, Delivery Charge, Amount Owing.
+### ec3114-c007 [8m] x1 (ec3114-2019-12-15 A7)
+Explain the data elements in data dictionary.
+### ec3114-c008 [14m] x1 (ec3114-2019-12-15 B1)
+Draw a use case diagram for e-commerce website for Beautiful Bags.
+### ec3114-c009 [11m] x1 (ec3114-2019-12-15 B2)
+Draw a generic sequence diagram illustrating the sequence of ordering an item.
+### ec3114-c010 [15m] x1 (ec3114-2019-12-15 B3)
+Draw an activity diagram when a customer is online-shopping with a swim lane between the user, the system, and the database. The term online-shopping is in this context includes making an order and making a payment.
+### ec3114-c011 [10m] x1 (ec3114-2019-12-15 B4)
+Draw a class diagram that supports the description for question (2), showing the following notation between classes: association, aggregation, composition and generalization.
+### ec3114-c012 [4m] x2 (ec3114-2023-01-05 1(a))
+List FOUR (4) purposes of requirement engineering analysis.
+### ec3114-c013 [5m] x2 (ec3114-2023-01-05 1(b))
+State any FIVE (5) sections commonly found in software requirement specifications (SRS).
+### ec3114-c014 [6m] x2 (ec3114-2023-01-05 1(c))
+Explain THREE (3) phases of requirement engineering.
+### ec3114-c015 [10m] x2 (ec3114-2023-01-05 1(d))
+Discuss the interview fact finding method in requirement engineering. Include the criteria during the interview and types of information uncovered in interview session.
+### ec3114-c016 [4m] x1 (ec3114-2023-01-05 2(a))
+Define the concept of data dictionary in software modeling and analysis.
+### ec3114-c017 [4m] x1 (ec3114-2023-01-05 2(b))
+Explain data structures in data dictionary.
+### ec3114-c018 [8m] x1 (ec3114-2023-01-05 2(c))
+Discuss the following object-orientation concepts:
+  - i. Encapsulation and Methods
+  - ii. Classes.
+### ec3114-c019 [9m] x1 (ec3114-2023-01-05 2(d))
+Model a diagram to illustrate the difference between functional, structural, and behavioural models. Provide at least THREE (3) examples of types of diagrams for each model.
+### ec3114-c020 [8m] x1 (ec3114-2023-01-05 3(a))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+List EIGHT (8) stakeholders of the new XYZ International Gastronomy Festival Tickets Selling System.
+### ec3114-c021 [10m] x1 (ec3114-2023-01-05 3(b))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+Draw a context diagram of the new XYZ International Gastronomy Festival Tickets Selling System. Make sure you label the actors, the relationships between them as well as their relationships to the system.
+### ec3114-c022 [1m] x1 (ec3114-2023-01-05 3(c)(i))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+According to the case study, identify: ONE (1) goal.
+### ec3114-c023 [3m] x2 (ec3114-2023-01-05 3(c)(ii))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+According to the case study, identify: TWO (2) functional requirements.
+### ec3114-c024 [6m] x1 (ec3114-2023-01-05 4(a))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+List any SIX (6) methods how you can gather further requirements that help you build the XYZ International Gastronomy Festival new tickets selling system.
+### ec3114-c025 [12m] x1 (ec3114-2023-01-05 4(b))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+Refer to the methods that you have listed in Q4(a), choose any FOUR (4) and state:
+  - i. the reason for suggesting the method,
+  - ii. who are the stakeholders, and
+  - iii. how you would implement the method in practice for XYZ International Gastronomy Festival.
+### ec3114-c026 [7m] x1 (ec3114-2023-01-05 4(c))
+CASE xyz: Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)
+
+XYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length ...
+Identify all the use cases in the XYZ International Gastronomy Festival case study and represent them in a UML use case diagram.
+### ec3114-c027 [4m] x1 (ec3114-2023-05-18 1(a))
+What is a requirement engineering? Explain your answer.
+### ec3114-c028 [3m] x1 (ec3114-2023-05-18 1(b))
+List THREE (3) methods of gathering requirements.
+### ec3114-c029 [8m] x1 (ec3114-2023-05-18 1(c))
+With suitable examples, explain TWO (2) Functional Requirements and TWO (2) Non-Functional Requirements.
+### ec3114-c030 [5m] x1 (ec3114-2023-05-18 1(d))
+Describe feasibility study in requirement engineering.
+### ec3114-c031 [5m] x1 (ec3114-2023-05-18 1(e))
+What is risk analysis in requirement engineering? Give TWO (2) examples of risk factors.
+### ec3114-c032 [4m] x1 (ec3114-2023-05-18 2(a))
+Describe the process of server delivering services to clients in client-server architecture.
+### ec3114-c033 [9m] x1 (ec3114-2023-05-18 2(b))
+Explain THREE (3) benefits of Unified Modeling Language (UML) in modeling.
+### ec3114-c034 [12m] x1 (ec3114-2023-05-18 2(c))
+Draw a collaboration diagram for the following scenario:
+
+System ABC prompts the username and password when the user clicks on a login button to check that the user has authorization and logs the user in. If there is a problem with the name or password, the user is given one more chance to enter a valid name and password, otherwise the login program goes into a 5-minute time-out, then returns to idle mode. While the user is logged in, the user is allowed to execute different applications by clicking on appropriate buttons. The session terminates when the user clicks the log out button.
+### ec3114-c035 [10m] x1 (ec3114-2023-05-18 3(a))
+CASE exam: To take an exam, an instructor first notifies the students of the exam date and the material to be covered. She then prepares the exam paper (with sample solutions), gets it copied to produce enough copies for the class, and hands it out to students at the designated time and location. The students ...
+Draw a sequence diagram representing this process.
+### ec3114-c036 [5m] x1 (ec3114-2023-05-18 3(b))
+CASE exam: To take an exam, an instructor first notifies the students of the exam date and the material to be covered. She then prepares the exam paper (with sample solutions), gets it copied to produce enough copies for the class, and hands it out to students at the designated time and location. The students ...
+Draw a use case diagram for the above scenario.
+### ec3114-c037 [10m] x1 (ec3114-2023-05-18 3(c))
+CASE exam: To take an exam, an instructor first notifies the students of the exam date and the material to be covered. She then prepares the exam paper (with sample solutions), gets it copied to produce enough copies for the class, and hands it out to students at the designated time and location. The students ...
+Draw a state machine diagram to show the following processes:
+  - To pass the course, the student must attend two lectures, present to the class a paper she read, and complete a course project, due on the last day of the term.
+  - To give a presentation, the student is given a date by the instructor, prepares the presentation, and gives it on the assigned day. At any time, the student can drop the course.
+### ec3114-c038 [15m] x1 (ec3114-2023-05-18 4(a))
+CASE library: Consider the world of libraries. A library has books, videos, and CDs that it loans to its users. All library material has an id# and a title. In addition, books have one or more authors, videos have one producer and one or more actors, while CDs have one or more entertainers. The library maintains ...
+Draw a class diagram for the description above. Make sure to show attributes, multiplicities and aggregations or compositions where appropriate.
+### ec3114-c039 [10m] x1 (ec3114-2023-05-18 4(b))
+CASE library: Consider the world of libraries. A library has books, videos, and CDs that it loans to its users. All library material has an id# and a title. In addition, books have one or more authors, videos have one producer and one or more actors, while CDs have one or more entertainers. The library maintains ...
+Identify FIVE (5) functional requirements from the above case study.
+### ec3114-c040 [8m] x1 (ec3114-2023-10-06 2(a))
+Explain the advantages of the following techniques for establishing user requirements:
+  - i. Interviews.
+  - ii. Questionnaires.
+  - iii. Workshops.
+  - iv. Document Sampling.
+### ec3114-c041 [9m] x1 (ec3114-2023-10-06 2(b))
+Explain the following terms used in Stakeholder Analysis:
+  - i. Primary stakeholders.
+  - ii. Secondary stakeholders.
+  - iii. Tertiary stakeholders.
+### ec3114-c042 [5m] x1 (ec3114-2023-10-06 2(c))
+What does it mean to say that most modern development methods are iterative and incremental?
+### ec3114-c043 [3m] x1 (ec3114-2023-10-06 2(d))
+Discuss the difference between structural and behavioural diagrams as used in the Unified Modelling Language (UML).
+### ec3114-c044 [10m] x1 (ec3114-2023-10-06 3(a))
+CASE polo: Polo Travel Agency System (for Question 3 and Question 4)
+
+Polo is a small travel agency based in England. They specialize in organizing and booking air trips to various remote and exotic destinations. They have access to a worldwide database of airlines and the corresponding flights. The main activ...
+List the processes, data stores and external entities that you would include on a top-level Data Flow Diagram (DFD) of the Polo Travel Agency. You do not need to draw the DFD.
+### ec3114-c045 [10m] x1 (ec3114-2023-10-06 3(b))
+CASE polo: Polo Travel Agency System (for Question 3 and Question 4)
+
+Polo is a small travel agency based in England. They specialize in organizing and booking air trips to various remote and exotic destinations. They have access to a worldwide database of airlines and the corresponding flights. The main activ...
+Explain the different roles that Data Flow Diagrams (DFDs) and Entity Relationship Diagrams (ERDs) play in Structured Systems Development.
+### ec3114-c046 [5m] x1 (ec3114-2023-10-06 3(c))
+CASE polo: Polo Travel Agency System (for Question 3 and Question 4)
+
+Polo is a small travel agency based in England. They specialize in organizing and booking air trips to various remote and exotic destinations. They have access to a worldwide database of airlines and the corresponding flights. The main activ...
+Explain why DFDs are not normally used in Object Oriented Systems Development.
+### ec3114-c047 [10m] x1 (ec3114-2023-10-06 4(a))
+CASE polo: Polo Travel Agency System (for Question 3 and Question 4)
+
+Polo is a small travel agency based in England. They specialize in organizing and booking air trips to various remote and exotic destinations. They have access to a worldwide database of airlines and the corresponding flights. The main activ...
+Consider the following extra information about the Polo system described above:
+
+"The management of Polo wants to expand the system by introducing group trips in addition to individual trips. The following data should be stored about every individual trip: Trip No., Start date, End date, and Total cost. Group trips should also have two additional attributes: No of people, Discount."
+
+Explain the following relationships between classes, using examples from the Polo system to illustrate your answers:
+  - i. Association.
+  - ii. Generalisation/Inheritance.
+### ec3114-c048 [15m] x1 (ec3114-2023-10-06 4(b))
+CASE polo: Polo Travel Agency System (for Question 3 and Question 4)
+
+Polo is a small travel agency based in England. They specialize in organizing and booking air trips to various remote and exotic destinations. They have access to a worldwide database of airlines and the corresponding flights. The main activ...
+Produce a sequence diagram for the use case 'Cancel a trip' in the Polo system described above. A brief description of this use case is given below.
+
+"The trip's number is entered by an agent. The system searches the trip's details and relevant customer's details and displays both sets of details. Next, the details of all constituent flights are displayed. Finally, the system asks the user to confirm cancellation and the given trip is cancelled".
+### ec3114-c049 [15m] x1 (ec3114-2024-05-24 1(a))
+Draw a state diagram that describes the lifetime of a DVD in a DVD rental store. You can assume that a DVD is purchased, packaged properly (plastic case with identification information on the outside), put in the DVD store database, and is then put up for rental. Customers, who choose to rent it, check it out and return it in 3 days. If a customer fails to return it, the store calls him/her the next day. The call is repeated a second time after 2 more days, and if the DVD is not returned within 2 more days, the store delegates the matter to a collection agency and removes the DVD from its collection. If the DVD is damaged on return, it is removed from the collection database also. Finally, if the DVD is missing during the annual store inventory, it is removed from the collection database as well.
+
+Make sure to define events, conditions, and actions for transitions in your diagram, where appropriate
+### ec3114-c050 [10m] x1 (ec3114-2024-05-24 1(b))
+To buy a book electronically from chapters.com, a customer needs to select the book from a list provided by Chapters' ecommerce system, provide credit card information to the system, and then the system gets authorization from the bank for the payment, and if positive confirms the sale. The order is then sent to the orders department and when the book becomes available, it is shipped to the customer. Also, the order department charges the customer's credit card by informing the bank of the amount.
+
+Draw a sequence diagram that models this process. Make sure to model all relevant actors and the interactions between them. Do show explicitly the time intervals when different actors actively participate in the process you are modeling.
+### ec3114-c051 [10m] x1 (ec3114-2024-05-24 2(a))
+Listed below are some investigation techniques that can be used when analyzing a system. For each, give a scenario situation, or circumstance where that technique may not be suitable or effective even if information is available and you have access to users.
+  - I. Document review
+  - II. Interview
+  - III. Observation
+  - IV. Document sampling
+  - V. Questionnaire
+### ec3114-c052 [3m] x1 (ec3114-2024-05-24 2(b))
+Explain the difference between structural modelling, functional modelling and behavioural modelling.
+### ec3114-c053 [12m] x1 (ec3114-2024-05-24 2(c))
+IT projects may fail for one or more reasons. Give THREE (3) reasons for failure in product quality and THREE (3) reasons for failure in IT team productivity.
+### ec3114-c054 [8m] x1 (ec3114-2024-05-24 3(b))
+Differentiate between functional and non-functional requirements. Write TWO (2) examples of each requirement.
+### ec3114-c055 [5m] x1 (ec3114-2024-05-24 3(c))
+List any FIVE (5) Object Oriented Modelling.
+### ec3114-c056 [12m] x1 (ec3114-2024-05-24 4(a))
+Discuss any SIX (6) roles of members of the software development team who are involved in a new system
+### ec3114-c057 [9m] x1 (ec3114-2024-05-24 4(b))
+Discuss THREE (3) types of scenarios in use case analysis
+### ec3114-c058 [4m] x1 (ec3114-2024-05-24 4(c))
+Explain FOUR (4) objectives of requirement analysis.
+### ec3114-c059 [8m] x2 (ec3114-2024-10-01 1(a))
+Analyse the techniques used for requirements elicitation. Which technique would be most effective for a system that interacts with a wide range of users? Justify your answer.
+### ec3114-c060 [5m] x2 (ec3114-2024-10-01 1(b))
+Discuss the differences between functional requirements, non-functional requirements, and constraints. Provide examples of each from a hospital management system.
+### ec3114-c061 [12m] x2 (ec3114-2024-10-01 1(c))
+Discuss the deliverables of each phase of the Software Development Life Cycle (SDLC). Which phase do you consider most critical for success and why?
+### ec3114-c062 [5m] x1 (ec3114-2024-10-01 2(a))
+Explain how Use Case Diagrams support functional requirement analysis.
+### ec3114-c063 [5m] x1 (ec3114-2024-10-01 2(b))
+Define the concept of a Data Dictionary and explain its importance in system design.
+### ec3114-c064 [10m] x2 (ec3114-2024-10-01 2(c))
+Explain the concept of Object-Oriented Analysis and Design (OOAD). Discuss how OOAD principles can be applied to develop a robust software architecture.
+### ec3114-c065 [5m] x2 (ec3114-2024-10-01 2(d))
+Discuss the role of screen prototypes in validating system design with stakeholders.
+### ec3114-c066 [25m] x2 (ec3114-2024-10-01 3)
+You are tasked with designing a class diagram for a simple online shopping system. The system should include functionalities for managing products, customers, and orders. Your class diagram should include at least three classes, with attributes, methods, and relationships clearly defined. Provide explanations for your design choices and any assumptions you make.
+### ec3114-c067 [25m] x2 (ec3114-2024-10-01 4)
+Create an activity diagram to model the process of online food ordering on a restaurant platform. The process should include activities such as browsing the menu, selecting items, adding them to the cart, placing an order, payment processing, and order confirmation. Clearly label all activities, decision points, and control flows. Additionally, explain how this activity diagram can help in optimizing the platform's efficiency and user satisfaction.
+### ec3114-c068 [4m] x1 (ec3114-2025-05-20 1(a))
+What is the purpose of using software modeling, and how does it improve the software development process?
+### ec3114-c069 [4m] x1 (ec3114-2025-05-20 1(b))
+Explain what functional and non-functional requirements are in software engineering, and highlight how they differ from each other.
+### ec3114-c070 [5m] x1 (ec3114-2025-05-20 1(c))
+Why is a use case diagram important in software modeling? Provide an example to support your explanation.
+### ec3114-c071 [12m] x1 (ec3114-2025-05-20 1(d))
+Describe the various types of UML diagrams used in software modeling. For each diagram, explain its purpose and give an example of how it could be applied in a real-world situation.
+### ec3114-c072 [10m] x2 (ec3114-2025-05-20 2(a))
+Explain the steps in the requirements gathering process and discuss why collecting accurate requirements early in software development is essential.
+### ec3114-c073 [8m] x1 (ec3114-2025-05-20 2(b))
+Define a sequence diagram and explain how it differs from a collaboration diagram. Use an example scenario to support your explanation.
+### ec3114-c074 [10m] x1 (ec3114-2025-05-20 2(c))
+What is Object-Oriented Analysis and Design (OOAD)? Describe how its principles can be used to create a strong and effective software architecture.
+### ec3114-c075 [25m] x1 (ec3114-2025-05-20 3)
+You are tasked with designing a class diagram for a simple Online Food Ordering System. The system should include functionalities for managing menus, customers, and orders. Your class diagram should include at least three classes, each with clearly defined attributes, methods, and relationships such as associations and generalizations. Provide explanations for your design choices and any assumptions you make.
+### ec3114-c076 [25m] x1 (ec3114-2025-05-20 4)
+Create an activity diagram to model the process of online food ordering through a food delivery application. The process should include activities such as browsing the menu, selecting items, placing an order, payment processing, and receiving an order confirmation. Clearly label all activities, decision points, and control flows. Additionally, explain how this activity diagram can assist in evaluating and enhancing the application's workflow.
+### ec3114-c077 [4m] x1 (ec3114-2025-11-17 1(a))
+Explain the benefits of using software modeling in a software development project.
+### ec3114-c078 [4m] x1 (ec3114-2025-11-17 1(b))
+Define and differentiate between functional and constraints in software engineering.
+### ec3114-c079 [5m] x1 (ec3114-2025-11-17 1(c))
+What is the significance of using a class diagram in software modeling? Illustrate with an example.
+### ec3114-c080 [12m] x1 (ec3114-2025-11-17 1(d))
+Discuss the different types of diagrams used in software modeling specifically in Structured Oriented Analysis. For each type, provide a brief explanation of its purpose and an example of when it might be used in a real-world scenario.
+### ec3114-c081 [7m] x1 (ec3114-2025-11-17 2(a))
+Describe the steps involved in the requirement gathering process. Why is it crucial to accurately gather requirements in the early stages of software development?
+### ec3114-c082 [8m] x1 (ec3114-2025-11-17 2(b))
+What is a use case, and how does it differ from an entity relationship diagram? Use a scenario to illustrate your explanation.
+### ec3114-c083 [25m] x1 (ec3114-2025-11-17 3)
+You are tasked with designing a class diagram for a simple Library Management System. The system should include functionalities for managing books, members, and transactions (borrowing and returning books). Your class diagram should include at least three classes, with attributes, methods, and relationships (e.g., associations, generalizations) clearly defined. Provide explanations for your design choices and any assumptions you make.
+### ec3114-c084 [25m] x1 (ec3114-2025-11-17 4)
+Create an activity diagram to model the process of online shopping on an e-commerce platform. The process should include activities such as searching for products, adding items to the cart, checkout, payment processing, and order confirmation. Clearly label all activities, decision points, and control flows. Additionally, explain how this activity diagram can help in analyzing and improving the e-commerce platform's user experience.
+### ec3114-c085 [5m] x1 (ec3114-2026-02-18 2(a))
+One of the tools to support modelling in functional requirements is Use Case Diagram. Explain how Use Case Diagrams support functional requirement analysis.
+### ec3114-c086 [5m] x1 (ec3114-2026-02-18 2(b))
+Define a sequence diagram and explain how it differs from a collaboration diagram.

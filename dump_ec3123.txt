@@ -1,0 +1,314 @@
+### ec3123-c001 [6m] x1 (ec3123-2019-12-16 1(a))
+Explain the responsibilities of following operating system managers:
+  - Device manager
+  - Processor manager
+### ec3123-c002 [4m] x1 (ec3123-2019-12-16 1(b))
+Describe the following types of operating system:
+  - Real-time systems
+  - Embedded systems
+### ec3123-c003 [4m] x1 (ec3123-2019-12-16 1(c))
+Explain the shared memory model in inter-process communication.
+### ec3123-c004 [5m] x1 (ec3123-2019-12-16 1(d)(i))
+Consider the information in Table 1: Show the Gantt chart to illustrate the execution of the processes in Table 1 using Round Robin Scheduling algorithm with the time quantum = 10.
+TABLE: {"caption": "Table 1", "headers": ["Process Name", "Burst Time"], "rows": [["P1", "12"], ["P2", "15"], ["P3", "22"], ["P4", "12"]]}
+### ec3123-c005 [2m] x1 (ec3123-2019-12-16 1(d)(ii))
+Write the turnaround time of the processes in Table 1 using Round Robin scheduling algorithm.
+TABLE: {"caption": "Table 1", "headers": ["Process Name", "Burst Time"], "rows": [["P1", "12"], ["P2", "15"], ["P3", "22"], ["P4", "12"]]}
+### ec3123-c006 [4m] x1 (ec3123-2019-12-16 1(e))
+Explain the deadlocks situation in dedicated device allocation.
+### ec3123-c007 [6m] x1 (ec3123-2019-12-16 2(a))
+Explain fix memory partition and variable memory partition.
+### ec3123-c008 [6m] x1 (ec3123-2019-12-16 2(b))
+Assume that the main memory has the following five fixed partitions with the following sizes: 50KB, 250KB, 150KB, 450KB and 750KB (in order). Show how the First-fit algorithm would place the processes 210KB, 400KB, 140KB and 650KB (in order).
+### ec3123-c009 [8m] x1 (ec3123-2019-12-16 2(c))
+Describe file system in operating system. Include file concept, file attributes and file operations in your description.
+### ec3123-c010 [5m] x1 (ec3123-2019-12-16 2(d))
+Explain the central processing unit issue in operating system.
+### ec3123-c011 [10m] x1 (ec3123-2019-12-16 3(a))
+Model the relationship of non-network operating system with its resources category.
+### ec3123-c012 [6m] x1 (ec3123-2019-12-16 3(b))
+The distributed systems work in Wide Area Network (WAN) that involved more communication between nodes as compared to computation. The users have an impression that they are working on single machine. Explain the communication in distributed systems.
+### ec3123-c013 [9m] x1 (ec3123-2019-12-16 3(c))
+Differentiate THREE (3) issues in distributed operating systems.
+### ec3123-c014 [5m] x1 (ec3123-2019-12-16 4(a))
+Consider the following file structure (Figure 1): Write an appropriate Linux command for the following statements:
+  - i) View all files in directory timetable from directory /etc.
+  - ii) Change directory from directory /etc to directory /FRun2019.
+  - iii) Change directory from directory /FRun2019 to directory activity.
+  - iv) View content of file default from directory activity
+  - v) Change directory from /etc to directory zulin.
+FIGURE: Figure 1 (directory tree): / contains /home and /etc. /home contains simon, rita and zulin. /etc contains default. simon contains activity; activity contains FRun2019. rita contains timetable; timetable contains Jan2019 and May2019. zulin contains club.
+### ec3123-c015 [12m] x1 (ec3123-2019-12-16 4(b))
+Write an appropriate Linux command for the following statements:
+  - i) Adira has a file called /home/adira/exercise and she wants to copy it to /tmp with the file name, class_exercise.
+  - ii) Nabilla wants to move a file named resource.txt from syura's home directory to the next lower directory, my_agenda.
+  - iii) Naveen wants to remove a file called EC3239_NameList.
+  - iv) Misbun wants to create the directories Sport, Healthy_info and Fans in the home directory.
+  - v) You have a file called member.conf and you want to create a hard link called hardlinkmember.conf.
+  - vi) You would like to add a new group called RecreationClub.
+  - vii) Jasmine wants to a new user called Mawar from system.
+  - viii) Jessica wants to modify a user ID of user Brown from 1223 to 1443.
+  - ix) Marvin wants to switch account to Farid's user account.
+  - x) You want to display all files in directory /sbin from your current working directory, EC2301.
+  - xi) Juita wants to move file ingredients from directory /home/juita to directory /tmp.
+### ec3123-c016 [8m] x1 (ec3123-2019-12-16 4(c))
+Consider the information given in Figure 1: Write a single Linux command you would use to accomplish each of the following goals, in a minimal fashion. There should be no other rights granted. Assume the commands will be entered in the current working directory whose contents are shown above:
+  - i) Allow the owner to execute the file assignment1.txt.
+  - ii) Prevent all users except the owner from view and modify file quiz.
+  - iii) Allow all members of group 1201 to modify the contents of file convertNumber.c.
+  - iv) Base on permission in (iii), allow other members to modify and execute the file converNumber.c.
+  - v) Allow the owner to execute, group and others to read the file conf.
+  - vi) Base on permission in (v), allow the group members to modify the group and other users have no access to file conf.
+  - vii) Change ownership of file classwork.sh from firdaus to janna.
+  - viii) Allow all members of group 1201 to view the contents of file classwork.sh.
+CODE:
+[SuSE tmp 1298]$ ls -l
+total 32
+-rw-rw----  1 firdaus 1201  1523 2019-04-11 11:56 assignment1.txt
+-rwxrw----  1 firdaus 1201  2121 2019-03-12 11:56 quiz
+-rw-r--r--  1 firdaus 1201  2345 2019-03-10 11:56 convertNumber.c
+-rw-------  1 firdaus 1201 10760 2019-03-01 11:50 conf.
+-rw------   1 firdaus 1201  1020 2019-03-01 10:50 classwork.sh
+### ec3123-c017 [6m] x1 (ec3123-2023-01-11 1(a))
+What is operating system?
+### ec3123-c018 [6m] x1 (ec3123-2023-01-11 1(b))
+Discuss THREE (3) aims of operating system in providing supports for the system components.
+### ec3123-c019 [4m] x1 (ec3123-2023-01-11 1(c))
+Describe any TWO (2) tasks that the subsystem manager must perform in operating system.
+### ec3123-c020 [4m] x1 (ec3123-2023-01-11 1(d))
+Network manager provides a convenient way for users to share resources while controlling users' access to it. Explain with examples TWO (2) categories of network manager resources.
+### ec3123-c021 [6m] x1 (ec3123-2023-01-11 2(a))
+Explain TWO (2) communication models in operating system.
+### ec3123-c022 [1m] x1 (ec3123-2023-01-11 2(b)(i))
+Table 1 contains the process ID, arrival time, CPU time and priority. Based on the information in Table 1, draw the Gantt Chart for the following process scheduling: Priority Scheduling.
+TABLE: {"caption": "Table 1", "headers": ["Process ID", "Arrival Time", "CPU Time", "Priority"], "rows": [["P1", "0", "20", "3"], ["P2", "1", "15", "2"], ["P3", "2", "25", "1"], ["P4", "3", "10", "4"], ["P5", "4", "5", "5"]]}
+### ec3123-c023 [2m] x1 (ec3123-2023-01-11 2(b)(ii))
+Based on the information in Table 1, draw the Gantt Chart for the following process scheduling: Round Robin Scheduling with Time Quantum = 20 ms.
+TABLE: {"caption": "Table 1", "headers": ["Process ID", "Arrival Time", "CPU Time", "Priority"], "rows": [["P1", "0", "20", "3"], ["P2", "1", "15", "2"], ["P3", "2", "25", "1"], ["P4", "3", "10", "4"], ["P5", "4", "5", "5"]]}
+### ec3123-c024 [5m] x1 (ec3123-2023-01-11 2(b)(iii))
+Based on the information in Table 1 and Gantt Chart in Question 2b(i) and 2b(ii), write the Waiting Time for Priority Scheduling and Round Robin Scheduling.
+TABLE: {"caption": "Table 1", "headers": ["Process ID", "Arrival Time", "CPU Time", "Priority"], "rows": [["P1", "0", "20", "3"], ["P2", "1", "15", "2"], ["P3", "2", "25", "1"], ["P4", "3", "10", "4"], ["P5", "4", "5", "5"]]}
+### ec3123-c025 [6m] x1 (ec3123-2023-01-11 2(c))
+Explain any THREE (3) conditions of deadlocks in operating system.
+### ec3123-c026 [2m] x1 (ec3123-2023-01-11 3(a))
+Describe the concept of swapping in memory.
+### ec3123-c027 [8m] x1 (ec3123-2023-01-11 3(b))
+Explain TWO (2) types of fragmentations in memory with example of figure.
+### ec3123-c028 [10m] x1 (ec3123-2023-01-11 3(c))
+Discuss TWO (2) problems in memory paging and TWO (2) solutions for each problem.
+### ec3123-c029 [8m] x1 (ec3123-2023-01-11 4(a))
+Explain the following types of file access in operating system:
+  - i. Sequential File
+  - ii. Indexed Sequential File
+### ec3123-c030 [6m] x1 (ec3123-2023-01-11 4(b))
+Describe with an example, the character-oriented device and block-oriented device.
+### ec3123-c031 [6m] x1 (ec3123-2023-01-11 4(c))
+Discuss SIX (6) typical duties of a clock driver in in device management.
+### ec3123-c032 [4m] x1 (ec3123-2023-01-11 5(a))
+List any FOUR (4) system files in Ubuntu Linux operating system.
+### ec3123-c033 [10m] x1 (ec3123-2023-01-11 5(b))
+Assume that the current working directory is /home/ricky. Write an appropriate Linux commands for the following statements:
+  - i. Ricky wants to create two empty directories called EC3123_Exercise and EC3123_Assignment.
+  - ii. Ricky changes to directory EC3123_Exercise and wants to create two files called Exercise1 and Exercise 2.
+  - iii. Ricky wants to remove file Exercise 1 from the system.
+  - iv. Ricky wants to remove directory EC3123_Exercise and any files and subdirectories it contains.
+  - v. Ricky wants to view the list of files and file permissions in directory EC3123_Assignment.
+  - vi. Ricky wants to add a new user with user's home directory called Yusma in the system.
+  - vii. Ricky wants to set a password for user Yusma.
+  - viii. Ricky wants to add a new group called SeniorGroup with primary group ID 5100.
+  - ix. Ricky wants to create a text file called Reports.txt and insert some texts in the file.
+  - x. Ricky wants to view the list of files in directory /etc from home directory.
+### ec3123-c034 [6m] x1 (ec3123-2023-01-11 5(c))
+Write a single Ubuntu Linux command in octal form to set the following permissions for the file name assignment:
+  - i. rwxrwxrwx :
+  - ii. r-xr-xr-x :
+  - iii. r—r—r— : [r--r--r--]
+  - iv. rwx—— : [rwx------]
+  - v. rw-r—— : [rw-r-----]
+  - vi. rwxrw-rw- :
+### ec3123-c035 [6m] x1 (ec3123-2023-09-26 1(a))
+Define how the operating system works.
+### ec3123-c036 [5m] x1 (ec3123-2023-09-26 1(b))
+List any FIVE (5) resources of networked operating system.
+### ec3123-c037 [6m] x1 (ec3123-2023-09-26 1(c))
+Explain THREE (3) tasks that performed by the operating system to support the system components.
+### ec3123-c038 [8m] x1 (ec3123-2023-09-26 1(d))
+Given the model of non-networks operating system in Figure 1: Describe FOUR (4) tasks that each of the sub-system has to perform.
+FIGURE: Figure 1: A pyramid model with 'User Command Interface' at the apex, connected to Processor Manager, Memory Manager, Device Manager and File Manager at the base, with the four managers also interconnected (dashed lines).
+### ec3123-c039 [9m] x1 (ec3123-2023-09-26 2(a))
+Explain THREE (3) types of scheduler in operating system.
+### ec3123-c040 [2m] x1 (ec3123-2023-09-26 2(b)(i))
+Given the following processes and burst time in Table 1. Draw a Gantt Chart for Priority scheduling algorithm.
+TABLE: {"caption": "Table 1", "headers": ["Process", "Burst Time", "Priority"], "rows": [["P1", "10", "2"], ["P2", "15", "1"], ["P3", "20", "3"], ["P4", "25", "4"]]}
+### ec3123-c041 [2m] x1 (ec3123-2023-09-26 2(b)(ii))
+Draw a Gantt Chart for Round Robin scheduling algorithm with the Time Quantum = 8.
+TABLE: {"caption": "Table 1", "headers": ["Process", "Burst Time", "Priority"], "rows": [["P1", "10", "2"], ["P2", "15", "1"], ["P3", "20", "3"], ["P4", "25", "4"]]}
+### ec3123-c042 [4m] x1 (ec3123-2023-09-26 2(c))
+Write the Turnaround Time of the scheduling algorithms in Question 2(b)(i) and Question 2(b)(ii).
+### ec3123-c043 [4m] x1 (ec3123-2023-09-26 2(d))
+Discuss any TWO (2) benefits of multithreading in operating system.
+### ec3123-c044 [4m] x1 (ec3123-2023-09-26 2(e))
+Discuss the Starvation Philosophy shown in Figure 2.
+FIGURE: Figure 2: Five philosophers (P1–P5) seated around a bowl of spaghetti with five forks (F1–F5) between them; P2 is labelled 'Waiting for F1'.
+### ec3123-c045 [6m] x1 (ec3123-2023-09-26 3(a))
+Write about the concept of paging and it's implementation in the memory.
+### ec3123-c046 [7m] x1 (ec3123-2023-09-26 3(b))
+Illustrate a figure that show the shared pages for three processes; P1, P2 and P3 in memory management.
+### ec3123-c047 [12m] x1 (ec3123-2023-09-26 3(c))
+Given the following information on users, files and permission modes in Table 1: The user's home directory as follows: /home/Sonia, /home/Jaya, /home/Nisa. Based on the information given Table 1, draw the hierarchical/ tress structure including the user's home directories, directories and files.
+TABLE: {"caption": "Table 1", "headers": ["User", "Directory Name", "File_1", "File_2", "File_3", "File_4", "File_5"], "rows": [["Sonia", "EC3122", "Read", "Read Write", "Read Write", "Owner Read Write Execute", "Read Write"], ["Jaya", "EC3127", "Read Write", "Owner Read Write Execute", "Read Write", "Read", "Read Write"], ["Nisa", "EC3120", "Owner Read Write Execute", "Read", "Owner Read Write Execute", "Read", "Read Write"]]}
+### ec3123-c048 [5m] x1 (ec3123-2023-09-26 4(a))
+Define the function of following commands of Ubuntu Linux operating system:
+  - pwd
+  - whoami
+  - man login
+  - sudo su –
+  - rm -r
+### ec3123-c049 [8m] x1 (ec3123-2023-09-26 4(b))
+Write a single Ubuntu Linux command in octal form to set the following permissions for the file name assignment:
+  - rwx rwx rwx
+  - rwx r—r— [rwx r-- r--]
+  - rw- rw- rw-
+  - rw- --- ---
+  - rwx r-w ---
+  - rwx --- ---
+  - rwx rw—r— [rwx rw- r--]
+  - rw- rw- r--
+### ec3123-c050 [12m] x1 (ec3123-2023-09-26 4(c))
+Assume that the current working directory is /home/wanashekin. Write a single Linux commands for the following statements:
+  - i. User Wanashekin wants to remove two empty directories called EC2339_Final Examination and EC3123_Lab. (1 mark)
+  - ii. User Wanashekin wants to create a directory called MyDiary. (1 mark)
+  - iii. User Wanashekin wants to create a file called Monthly_Activity in directory MyDiary. (1 mark)
+  - iv. User Wanashekin wants to create a file called My_Assignment with some data in directory /home/wanashekin. (1 mark)
+  - v. User Wanashekin wants to view the list of files and file permissions in directory /home/wanashekin. (1 mark)
+  - vi. User Wanashekin wants to add a new user with user's home directory called Maria in the system. (1 mark)
+  - vii. User Wanashekin wants to remove user Maria from the system. (1 mark)
+  - viii. User Wanashekin wants to add a new group called Junior with primary group ID 2100. (1 mark)
+  - ix. User Wanashekin wants to create a text file called Event.txt. (1 mark)
+  - x. User Wanashekin wants to view the list of files in directory /tmp from home directory. (1 mark)
+  - xi. User Wanashekin wants to move house3 and house4 to the $HOME/projects/houses/doors directory. (1 mark)
+  - xii. User Wanashekin want to create nine empty files (house1 to house9) in directory projects (1 mark)
+### ec3123-c051 [6m] x2 (ec3123-2024-05-13 1(a))
+Identify THREE (3) types of Dynamic Memory Allocation.
+### ec3123-c052 [10m] x2 (ec3123-2024-05-13 1(b))
+Illustrates a single and multiple partitions in memory for contiguous memory allocation.
+### ec3123-c053 [9m] x2 (ec3123-2024-05-13 1(c))
+Illustrates a Memory Compaction in a block diagram
+### ec3123-c054 [8m] x2 (ec3123-2024-05-13 2(a))
+Identify the steps involved in SRTF (Shortest Remaining Time First) scheduling.
+### ec3123-c055 [11m] x2 (ec3123-2024-05-13 2(b)(i))
+Based on Table 1, answers the following questions: Draw the Gantt chart for P1, P2 and P3.
+TABLE: {"caption": "Table 1", "headers": ["Process", "Arrival Time", "Burst Time"], "rows": [["P1", "0", "3"], ["P2", "1", "5"], ["P3", "2", "2"]]}
+### ec3123-c056 [6m] x2 (ec3123-2024-05-13 2(b)(ii))
+Based on the Gantt chart from question 2b(i), write the average turnaround time and average waiting time.
+TABLE: {"caption": "Table 1", "headers": ["Process", "Arrival Time", "Burst Time"], "rows": [["P1", "0", "3"], ["P2", "1", "5"], ["P3", "2", "2"]]}
+### ec3123-c057 [4m] x2 (ec3123-2024-05-13 3(a))
+Explain deadlock in computer systems and how it happen's.
+### ec3123-c058 [12m] x2 (ec3123-2024-05-13 3(b))
+Describe the FOUR (4) necessary conditions for a deadlock to occur in a system.
+### ec3123-c059 [9m] x2 (ec3123-2024-05-13 3(c))
+Describe the THREE (3) strategies to handle the deadlock.
+### ec3123-c060 [2m] x6 (ec3123-2024-05-13 4(a)(i))
+Write a Linux command based on the instructions below: Create a folder named "University."
+### ec3123-c061 [8m] x3 (ec3123-2024-05-13 4(b)(i))
+Based on Table 2, answer the following questions: Show Linux commands for creating all the groups.
+TABLE: {"caption": "Table 2", "headers": ["No.", "Group Name", "Group ID", "Username", "User ID"], "rows": [["1", "UIUX", "3000", "David", "3001"], ["2", "Programmer", "4000", "Lim", "4001"], ["3", "Marketing", "5000", "Husin", "5001"], ["4", "Marketing", "5000", "Edry", "5002"]]}
+### ec3123-c062 [12m] x3 (ec3123-2024-05-13 4(b)(ii))
+Based on Table 2: Show Linux commands for creating all the usernames.
+TABLE: {"caption": "Table 2", "headers": ["No.", "Group Name", "Group ID", "Username", "User ID"], "rows": [["1", "UIUX", "3000", "David", "3001"], ["2", "Programmer", "4000", "Lim", "4001"], ["3", "Marketing", "5000", "Husin", "5001"], ["4", "Marketing", "5000", "Edry", "5002"]]}
+### ec3123-c063 [1m] x2 (ec3123-2024-05-13 4(c)(i))
+Figure 1 shows the permission of a file named "library". Provide the command based on the instructions given: Identify the permission for the file named "library".
+CODE:
+drwxr-xr-x 2 root root   96 Mar 18 15:44 NU
+-rwxrwxrwx 1 root root    0 Mar 18 15:31 afternoon
+drwxr-xr-x 2 root root   48 Jun 16  2006 bin
+-rw-r--r-- 1 root root    0 Apr  7 09:29 library
+linux-w2dk:~ #
+FIGURE: Figure 1: a terminal (Shell - Konsole) screenshot of a directory listing.
+### ec3123-c064 [3m] x2 (ec3123-2024-05-13 4(c)(ii))
+Modify the file permissions so that all users and groups can read and write.
+### ec3123-c065 [3m] x2 (ec3123-2024-05-13 4(c)(iii))
+Modify the owner of the file to John.
+### ec3123-c066 [2m] x1 (ec3123-2024-09-27 1(a))
+What is the primary function of an operating system?
+### ec3123-c067 [10m] x1 (ec3123-2024-09-27 1(b))
+Create a diagram that illustrates the role of the four essential managers of an Operating System.
+### ec3123-c068 [8m] x1 (ec3123-2024-09-27 1(c))
+Describe how the essential managers in question Q1(b) interact with each other.
+### ec3123-c069 [5m] x1 (ec3123-2024-09-27 1(d))
+Identify FIVE (5) types of Operating Systems.
+### ec3123-c070 [11m] x1 (ec3123-2024-09-27 2(a))
+State transitions refer to the changes in the condition or mode of a system or process. Draw the state transition diagram.
+### ec3123-c071 [10m] x1 (ec3123-2024-09-27 2(b))
+Explain the transitions between the states in question Q2(a).
+### ec3123-c072 [4m] x1 (ec3123-2024-09-27 2(c))
+Process creation is a fundamental operation in operating systems, involving generating a new process from an existing one. Draw the process creation with the correct entities.
+### ec3123-c073 [8m] x1 (ec3123-2024-09-27 3(a))
+A process can be swapped momentarily from memory to a backup store, and then it can be returned to memory to continue executing. Draw the swapping procedure using the statement as a guide.
+### ec3123-c074 [2m] x1 (ec3123-2024-09-27 3(b))
+What is the purpose of paging in memory management?
+### ec3123-c075 [2m] x1 (ec3123-2024-09-27 3(c))
+How does paging divide memory?
+### ec3123-c076 [8m] x1 (ec3123-2024-09-27 3(d))
+Draw the paging model of logical and physical memory.
+### ec3123-c077 [5m] x1 (ec3123-2024-09-27 3(e))
+Identify FIVE (5) logical units in segmentation.
+### ec3123-c078 [10m] x1 (ec3123-2024-09-27 4(a))
+Draw the layers of the I/O system in user-space I/O software.
+### ec3123-c079 [10m] x1 (ec3123-2024-09-27 4(b))
+Explain the function of each layer in question Q4(a).
+### ec3123-c080 [5m] x1 (ec3123-2024-09-27 4(c))
+Identify FIVE (5) file attributes in a file system.
+### ec3123-c081 [6m] x1 (ec3123-2025-06-02 1(a))
+Explain THREE (3) differences between a program and a process.
+### ec3123-c082 [10m] x1 (ec3123-2025-06-02 1(b))
+Describe the FIVE (5) states of process.
+### ec3123-c083 [7m] x1 (ec3123-2025-06-02 1(c))
+Draw and label a process creation flow diagram that shows the relationship and sequence of the system calls.
+### ec3123-c084 [2m] x1 (ec3123-2025-06-02 1(d))
+What is Multithreading?
+### ec3123-c085 [4m] x1 (ec3123-2025-06-02 2(a))
+Explain the basic concepts of static and dynamic memory allocation.
+### ec3123-c086 [8m] x1 (ec3123-2025-06-02 2(b))
+Illustrate the swapping process used in memory management.
+### ec3123-c087 [8m] x2 (ec3123-2025-06-02 2(b′))
+Illustrate the single partition and multiple partition memory allocation in contiguous memory management.
+### ec3123-c088 [5m] x1 (ec3123-2025-06-02 2(c))
+Identify FIVE (5) segments in a logical unit.
+### ec3123-c089 [5m] x1 (ec3123-2025-06-02 3(a))
+Define the goals of I/O software.
+### ec3123-c090 [5m] x1 (ec3123-2025-06-02 3(b))
+Identify the layered structure of the I/O software system.
+### ec3123-c091 [7m] x3 (ec3123-2025-06-02 3(c))
+Draw a single-bus architecture in memory-mapped I/O
+### ec3123-c092 [2m] x2 (ec3123-2025-06-02 3(e))
+Identify TWO (2) examples of human-readable devices.
+### ec3123-c093 [1m] x1 (ec3123-2025-06-02 4(c))
+What is the command to edit a file?
+### ec3123-c094 [6m] x1 (ec3123-2026-02-12 1(a))
+Differentiate between a program and a process by explaining THREE (3) key differences.
+### ec3123-c095 [10m] x1 (ec3123-2026-02-12 1(b))
+Explain the FIVE (5) process states that occur during program execution.
+### ec3123-c096 [7m] x1 (ec3123-2026-02-12 1(c))
+Construct a process creation flow diagram, clearly labelling each stage and showing the sequence and relationship of system calls involved.
+### ec3123-c097 [2m] x1 (ec3123-2026-02-12 1(d))
+Define the term multithreading.
+### ec3123-c098 [4m] x1 (ec3123-2026-02-12 2(a))
+Explain the fundamental concepts of static memory allocation and dynamic memory allocation.
+### ec3123-c099 [8m] x1 (ec3123-2026-02-12 2(b))
+Using a suitable diagram, demonstrate how the swapping mechanism operates in memory management.
+### ec3123-c100 [5m] x1 (ec3123-2026-02-12 2(d))
+List FIVE (5) segments that make up a logical address space.
+### ec3123-c101 [5m] x1 (ec3123-2026-02-12 3(a))
+State the main objectives of I/O software.
+### ec3123-c102 [5m] x1 (ec3123-2026-02-12 3(b))
+List the layers that form the I/O software architecture.
+### ec3123-c103 [7m] x1 (ec3123-2026-02-12 3(d))
+Draw and label a dual-bus memory architecture for memory-mapped I/O.
+### ec3123-c104 [2m] x2 (ec3123-2026-02-12 4(a)(i))
+Write appropriate Linux commands to perform the following tasks: Create a directory named "Computing".
+### ec3123-c105 [12m] x2 (ec3123-2026-02-12 4(b)(i))
+Using the information given in Table 1, answer the following: Write Linux commands to create all user groups listed.
+TABLE: {"caption": "Table 1", "headers": ["No.", "Group Name", "Group ID", "Username", "User ID"], "rows": [["1", "Designer", "3000", "Jeff", "3001"], ["2", "Programmer", "4000", "Lim", "4001"], ["3", "Administrator", "5000", "Hamse", "5001"], ["4", "Administrator", "5000", "Remy", "5002"], ["5", "Finance", "6000", "Mary", "6001"], ["6", "Finance", "6000", "Nani", "6002"]]}
+### ec3123-c106 [1m] x1 (ec3123-2026-02-12 4(c))
+State the Linux command used to edit a file.

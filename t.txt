@@ -1,0 +1,359 @@
+===== ec3122-2023-01-03 
+## 1(a) [4] List FOUR (4) elements of multimedia which are used in website.
+## 1(b) [2] Define HTTPS protocol.
+## 1(c) [6] Explain how multimedia can be applied in the entertainment and fine arts website.
+## 1(d) [8] Discuss any FOUR (4) advantages of multimedia in web development.
+## 1(e) [5] Explain the concept of universal design to web developers.
+## 2(a) [5] State FIVE (5) mistakes in web design.
+## 2(b) [4] Describe how the World Wide Web (www) works.
+## 2(c) [8] Explain FOUR (4) factors determined by audience type in web design.
+## 2(d) [8] Explain how the web browser fetch and display the page.
+## 3(a) [6] Draw the possible output for the HTML codes in Figure 2.
+CODE: <p>Use the TH element to define table headers.</p>
+
+<table style="width:100%">
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>94</td>
+  </tr>
+</table>
+
+</body>
+</html>
+FIGURE: Figure 2
+## 3(b) [5] Write the HTML codes for the description list in Figure 3.
+FIGURE: Figure 3: A box titled 'A Description List' showing the term 'Mocha' with description '- Hot Drink (Large)', and the term 'Milo' with description '- Cold Drink (Medium)'.
+## 3(c) [8] Write the HTML codes for the paragraphs in Figure 4.
+FIGURE: Figure 4 (three paragraphs):
+
+Ilam is a small hilly district in Province 1 that has pristine landscape of sloped tea gardens and lush green forests.
+
+The best seasons to travel are during Autumn and Spring.
+
+There are direct flights from Kathmandu to Biratnagar and Bhadrapur. It takes 5 hours of drive from Biratnagar while its much shorter from Bhadrapur.
+## 3(d) [6] Write the correct HTML attribute, and CSS for the following instructions:
+  - i. To set the color of the paragraph "This is paragraph" to "blue"
+  - ii. To set the text size for "This is paragraph" to 50 pixels.
+  - iii. To center align the paragraph of "This is paragraph".
+  - iv. To make the link open in a new window.
+  - v. To set the size of the image to 250 pixels wide and 400 pixels tall.
+  - vi. To display the "smiley.gif" image.
+## 4(a) [10] Explain the following JavaScript:
+  - i. document.getElementById("demo").innerHTML = "Hello Malaysia and Nepal";
+  - ii. <script src="https://www.nilai.edu.my/js/myPage.js"></script>
+  - iii. <script src="/js/myPage.js"></script>
+  - iv. <button onclick="window.print()">Print this page</button>
+  - v. const cars = ["Kia", "Proton", "Perodua"];
+## 4(b)(i) [2] Write a JavaScript for the following web page elements: Figure 5
+FIGURE: Figure 5: a button labelled 'Push Me'.
+## 4(b)(ii) [2] Write a JavaScript for the following web page elements: Figure 6
+FIGURE: Figure 6: label 'Email Address:' with a text input field below it.
+## 4(b)(iii) [6] Write a JavaScript for the following web page elements: Figure 7
+FIGURE: Figure 7: 'Things You liked:' followed by checkboxes labelled Site design, Links, Ease of Use (checked), Images, Source Code.
+## 4(c) [5] Write the CSS for the following instructions:
+  - i. Create a variable called carName, assign the value Perodua to it.
+  - ii. Create a variable called x, assign the value 500 to it.
+  - iii. Divide 10 by 2, and alert the result.
+  - iv. Create a function called "myFunction".
+  - v. Create a Date object and alert the current date and time.
+===== ec3122-2023-05-28 
+## 1(a) [3] Define the term multimedia.
+## 1(b) [4] Describe FOUR (4) basic characteristics of multimedia.
+## 1(c) [12] Discuss how multimedia can be applied in the following fields:
+  - Creative industries
+  - Education
+  - Industry
+## 1(d) [6] Explain THREE (3) reasons that contribute to the high cost of developing multimedia application.
+## 2(a) [6] Describe HTML documents.
+## 2(b) [8] Explain FOUR (4) factors to consider by a web designer towards independence browser in web design.
+## 2(c) [6] Discuss the following goals in creating the web contents:
+  - Robust
+  - Accessible
+  - Compatible
+## 2(d) [5] Discuss TWO (2) reasons why people use the web.
+## 3(a) [7] Describe the SEVEN (7) HTML elements in Figure 1.
+CODE: <!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h1>My First Heading</h1>
+<p>My first paragraph.</p>
+
+</body>
+</html>
+FIGURE: Figure 1
+## 3(b) [8] Give an example of the following HTML attributes:
+  - Width and height attribute
+  - Style attribute
+  - Quote attribute
+  - Src attribute
+## 3(c) [6] Write an example of the following CSS links:
+  - Unvisited link
+  - Visited link
+  - Mouse hover link
+## 3(d) [4] Write an example of the following CSS properties:
+  - color
+  - font-family
+  - font-size
+  - border
+## 4(a) [6] Give an example of the syntax to declare the following JavaScript variables:
+  - Single variable
+  - Multiple variables
+  - Initializing variable
+## 4(b) [7] Write the JavaScript for the form in Figure 2.
+FIGURE: Figure 2: a form with a 'First name:' text field, a 'Last name:' text field and a 'Submit' button.
+## 4(c) [4] Explain the vector and bitmap graphics.
+## 4(d) [8] Explain the following steps in audio editing:
+  - Selection
+  - Editing
+  - Processing
+  - Output
+===== ec3122-2023-09-29 
+## 1(a) [12] Discuss how multimedia can be applied in the following fields:
+  - Commercial
+  - Entertainment and fine art
+  - Mathematical and scientific research
+## 1(b) [4] Describe the concept of multimedia.
+## 1(c) [9] Explain any THREE (3) advantages of multimedia.
+## 2(a) [7] Describe how the browser fetch and display the pages.
+## 2(b) [8] Explain the significance of the World Wide Web (WWW) in the history of the Internet.
+## 2(c) [5] How does the www work?
+## 2(d) [5] Discuss who is making the web standards.
+## 3(a) [8] Explain any EIGHT (8) HTML tags that classified as physical character styles.
+## 3(b) [8] Give an example of the following HTML attributes:
+  - Title attribute
+  - Alt attribute
+  - href attribute
+  - Src attribute
+## 3(c) [9] Write an example of HTML code with CSS applied using the following methods:
+  - Inline style
+  - Internal or embedded CSS style
+  - External style
+## 4(a) [9] Explain THREE (3) data types of variables for JavaScript.
+## 4(b)(i) [3] Write an example of the following JavaScript Event Handling functions: onclick
+## 4(b)(ii) [3] Write an example of the following JavaScript Event Handling functions: onmouseover
+## 4(c) [10] Discuss any FIVE (5) advantages of photo editing for business.
+===== ec3122-2024-09-19 
+## 1(a) [2] What is Multimedia?
+## 1(b) [8] Define FOUR (4) basic characteristics of a multimedia system.
+## 1(c) [10] How can you use multimedia to enhance a traditional text-based presentation?
+## 1(d) [5] What steps should be taken to ensure that multimedia used in a corporate presentation does not distract from the key message?
+## 2(a) [2] What is the World Wide Web?
+## 2(b) [4] Identify FOUR (4) overall goals to create Web content.
+## 2(c) [10] Describe the essential design considerations for creating an accessible and user-friendly website in terms of browser independence, target audience, usability, accessibility and testing.
+## 2(d) [5] Identify FIVE (5) common mistakes in web design according to Jakob Nielsen.
+## 2(e) [4] Identify FOUR (4) Essential Design Considerations.
+## 3(a) [12] Create an HTML document with a title, two headings, and a paragraph of text using appropriate tags for structure.
+## 3(b) [13] Create an HTML document that includes an image, a title, a hyperlink, and a table with three rows and one column. The table should include a header row.
+## 4(a) [8] Create a JavaScript function that dynamically changes the background color of a web page based on the user's input. The input should be taken as a color name or hex code.
+## 4(b) [14] Create a JavaScript function that accepts a user's first and last name via prompt dialog boxes, and then displays the full name in uppercase in an alert dialog.
+## 4(c) [3] Identify THREE (3) ways to link CSS to HTML.
+===== ec3122-2025-06-03 
+## 1(a) [2] What is Multimedia?
+## 1(b) [8] What are the FOUR (4) fundamental characteristics that define a multimedia system?
+## 1(c) [10] How can multimedia make a standard text-based presentation more engaging and effective?
+## 1(d) [5] What steps should be taken to ensure that the multimedia elements in a corporate presentation support the main message instead of being distracting?
+## 2(a) [2] What is meant by the World Wide Web?
+## 2(b) [4] Identify FOUR (4) overall goals to create Web content.
+## 2(c) [10] Describe the key design considerations for building a website that is accessible and easy to use, specifically considering browser compatibility, the intended audience, usability principles, accessibility standards, and the importance of testing.
+## 2(d) [5] According to Jakob Nielsen, what are the FIVE (5) common mistakes people make when designing websites?
+## 2(e) [4] What are the FOUR (4) essential factors to consider when designing a website?
+## 3(a) [12] Write the HTML code to create a basic web page with a title, two levels of headings, and a paragraph of text, making sure to use the correct HTML tags for structure.
+## 3(b) [13] Write the HTML code for a web page that includes an image, a title for the page, a hyperlink to another website, and a table with three rows and a single column, including a header row for the table.
+## 4(a) [8] Write a JavaScript function that allows a user to change the background color of a web page. The function should take the desired color as input, either as a color name (like "red") or a hexadecimal color code (like "#FF0000").
+## 4(b) [14] Write a JavaScript function that uses pop-up dialog boxes to ask the user for their first and last name and then displays their full name in uppercase letters in another pop-up alert box.
+## 4(c) [3] What are the THREE (3) different methods for linking CSS to an HTML document?
+===== ec3122-2025-11-21 
+## 1(a) [10] Briefly explain the following multimedia elements.
+  - i. Animation (2 marks)
+  - ii. Audio (2 marks)
+  - iii. Images (2 marks)
+  - iv. Text (2 marks)
+  - v. Video (2 marks)
+## 1(b) [6] Briefly describe the following components related to web development.
+  - i. Hyperlink (2 marks)
+  - ii. Client (2 marks)
+  - iii. Server (2 marks)
+## 1(c) [9] Briefly discuss at least THREE (3) main website designs used in web development.
+## 2(a) [4] Briefly explain each of the following HTML semantic elements.
+  - i. <head> tag (2 marks)
+  - ii. <footer> tag (2 marks)
+## 2(b) [15] Write a HTML code to create the table given above.
+TABLE: {"caption": "Table 1: Ordering Table", "headers": ["Order Num.", "Item", "Amount"], "rows": [["001", "Smartphone", "35"], ["002", "Laptop", "22"], ["004", "Tablet", "1"]]}
+## 2(c) [6] Write a HTML code that describe the menu above in description list format.
+TABLE: {"caption": "Table 2: Café Menu", "headers": ["Menu Num.", "Menu", "Description"], "rows": [["11", "Cappuccino", "Hot espresso with steamed milk foam"], ["32", "Chicken Sandwich", "Grilled chicken with lettuce and mayo on toasted bread"], ["74", "Blueberry Muffin", "Freshly baked muffin with blueberries"]]}
+## 3(a) [9] Explain THREE (3) data types of variables for JavaScript. Give at least ONE (1) example of the data types.
+## 3(b) [6] Rewrite the following switch case statement into an if...else statement.
+CODE: switch (true) {
+  case (marks >= 90):
+    grade = "A+";
+    break;
+  case (marks >= 80):
+    grade = "A";
+    break;
+  case (marks >= 70):
+    grade = "B";
+    break;
+  case (marks >= 60):
+    grade = "C";
+    break;
+  case (marks >= 50):
+    grade = "D";
+    break;
+  default:
+    grade = "Fail";
+}
+## 3(c) [6] Write the output of the nested for loop statement below.
+CODE: const places = ["Kathmandu", "Pokhara", "Lumbini", "Chitwan"];
+
+// Nested for loop to display pairs of places
+for (let i = 0; i < places.length; i++) {
+  for (let j = i + 1; j < places.length; j++) {
+    console.log(`${places[i]} and ${places[j]}`);
+  }
+}
+## 3(d) [4] Write all the values of i of the do...while statement.
+CODE: let i = 0;
+
+do {
+  console.log ("Current value of i:", i);
+  i++;
+} while (i < 6);
+## 4(a) [6] Briefly explain the following types of CSS selectors.
+  - i. Class selector. (2 marks)
+  - ii. Element selector. (2 marks)
+  - iii. ID selector. (2 marks)
+## 4(b) [15] A website requirement requires a programmer to code a specific styling: blue background colour, red text and green heading. Write a CSS code for each of the given way of inserting CSS into a HTML file.
+  - i. Inline (5 marks)
+  - ii. Internal (5 marks)
+  - iii. External (5 marks)
+## 4(c) [4] Write the animation output from the given CSS animation code.
+CODE: <style>
+  /* Define the animation */
+  @keyframes moveBox {
+    from { transform: translateX(0px); }
+    to { transform: translateX(200px); }
+  }
+
+  /* Apply the animation to an element */
+  .box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    animation: moveBox 2s infinite alternate;
+  }
+</style>
+===== ec3122-2026-02-13 
+## 1(a) [6] Briefly describe the following components related to the World Wide Web (WWW).
+  - i. Web Pages (2 marks)
+  - ii. Web Browsers (2 marks)
+  - iii. Hyperlinks (2 marks)
+## 1(b) [6] Briefly discuss at least THREE (3) main website designs used in web development.
+## 1(c) [4] Briefly explain the following document types.
+  - i. Transitional document
+  - ii. Strict document
+## 1(d) [9] Briefly discuss the differences between HTML4 and HTML5 based on these following comparison topics.
+  - i. Syntax differences. (3 marks)
+  - ii. Browser support. (3 marks)
+  - iii. Future-proofing (3 marks)
+## 2(a) [10] Briefly explain each of the following HTML semantic elements.
+  - i. <article> tag (2 marks)
+  - ii. <aside> tag (2 marks)
+  - iii. <footer> tag (2 marks)
+  - iv. <header> tag (2 marks)
+  - v. <nav> tag (2 marks)
+## 2(b) [6] Write a HTML coding to describe a list of items in a phone store based on the given table with the item class and item name bolded.
+TABLE: {"headers": ["Item Class", "Item Name", "Item Description"], "rows": [["Phone", "iPhone 15", "Apple smartphone with A16 Bionic chip, dual-camera system, and 5G support."], ["Phone", "Samsung Galaxy S24", "Samsung flagship phone with high-performance processor, AMOLED display, and 5G."], ["Accessory", "USB-C Charger", "Fast-charging USB-C wall adapter compatible with most smartphones."], ["Accessory", "Wireless Earbuds", "Bluetooth earbuds with charging case and noise reduction for calls."]]}
+## 2(c) [9] Write a HTML coding to create a table based on the following descriptions with a page title and italic each of the table header. The table header must be appropriate based on the given descriptions.
+  - i. Kumori, Tokyo City, Japan
+  - ii. Paul, Manchester City, England
+  - iii. Abuela, Mexico City, Mexico
+## 3(a) [6] Briefly explain the following types of CSS selector with ONE (1) example.
+  - i. Class selector. (2 marks)
+  - ii. Element selector. (2 marks)
+  - iii. ID selector. (2 marks)
+## 3(b) [4] Briefly discuss the main reasons to apply CSS (Cascading Style Sheet) for developing a website.
+## 3(c) [15] Given a set of CSS styling requirements: a light gray background color, Arial as the text style, and dark red font color, write the code to apply these CSS styles using the following techniques.
+  - i. Inline CSS (5 marks)
+  - ii. Internal CSS (5 marks)
+  - iii. External CSS (5 marks)
+## 4(a) [6] Rewrite the following switch case statement into an if...else statement.
+CODE: function determineHouseColorByNumber(houseNumber) {
+  if (houseNumber <= 0) {
+    console.log("Invalid house number.");
+    return;
+  }
+
+  // Convert houseNumber into a group code (1 to 6)
+  let group;
+  if (houseNumber <= 20) group = 1;
+  else if (houseNumber <= 40) group = 2;
+  else if (houseNumber <= 60) group = 3;
+  else if (houseNumber <= 80) group = 4;
+  else if (houseNumber <= 100) group = 5;
+  else group = 6;
+
+  switch (group) {
+    case 1:
+      console.log("House color: Red (1–20).");
+      break;
+    case 2:
+      console.log("House color: Blue (21–40).");
+      break;
+    case 3:
+      console.log("House color: Green (41–60).");
+      break;
+    case 4:
+      console.log("House color: Yellow (61–80).");
+      break;
+    case 5:
+      console.log("House color: Purple (81–100).");
+      break;
+    case 6:
+      console.log("House color: Black (101+).");
+      break;
+    default:
+      console.log("Invalid house number.");
+  }
+}
+## 4(b) [6] Given the nested do...while loop and the array of fruits: Interpret the output of the nested for loop example.
+CODE: const nepaleseCuisine = [
+  "Momo",
+  "Dal Bhat",
+  "Sel Roti",
+  "Gundruk",
+  "Thukpa",
+  "Chatamari"
+];
+
+let i = 0;
+
+do {
+  let j = i + 1;
+
+  // only run inner loop if there is at least one valid pair
+  if (j < nepaleseCuisine.length) {
+    do {
+      console.log(`${nepaleseCuisine[i]} and ${nepaleseCuisine[j]}`);
+      j++;
+    } while (j < nepaleseCuisine.length);
+  }
+
+  i++;
+} while (i < nepaleseCuisine.length - 1);
+## 4(c) [8] Write a JavaScript function to multiply two numbers inputted by users.
+## 4(d) [5] Write a JavaScript function in a HTML file to display a "Hello, World!" message when the user clicks a "View" button.

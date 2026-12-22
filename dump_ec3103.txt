@@ -1,0 +1,121 @@
+### ec3103-c001 [6m] x1 (ec3103-2023-09-29 1(a))
+Differentiate between open, closed, and adaptive systems. Give an example for each type of system.
+### ec3103-c002 [5m] x1 (ec3103-2023-09-29 1(b))
+Describe what is a system with an example.
+### ec3103-c003 [6m] x2 (ec3103-2023-09-29 1(c))
+Briefly explain THREE (3) basic functions of a system.
+### ec3103-c004 [3m] x1 (ec3103-2023-09-29 2(a)(i))
+Briefly discuss the most suitable system conversion technique to be used in each of the following three case studies. Mr. Adam, the owner of XY Pictures, is in the process of developing a system that will control the money flow in this production.
+### ec3103-c005 [3m] x1 (ec3103-2023-09-29 2(a)(ii))
+Briefly discuss the most suitable system conversion technique: SN Security Private Limited, plans to have a system, called SN System that will be used at all branches in Negeri Sembilan.
+### ec3103-c006 [3m] x1 (ec3103-2023-09-29 2(a)(iii))
+Briefly discuss the most suitable system conversion technique: Crackers Private Limited is planning to have a system for her crackers-selling, which integrate all subsystems such as crackers stock, account payable, and account receivable in her company.
+### ec3103-c007 [6m] x1 (ec3103-2023-09-29 2(b))
+Why has prototyping become a popular way to develop business applications?
+### ec3103-c008 [5m] x1 (ec3103-2023-09-29 2(c))
+List the steps in the prototyping process.
+### ec3103-c009 [3m] x1 (ec3103-2023-09-29 3(a))
+What is the purpose of knowledge management?
+### ec3103-c010 [4m] x1 (ec3103-2023-09-29 3(b))
+Discuss TWO (2) benefits for an organization by using the knowledge management system.
+### ec3103-c011 [6m] x1 (ec3103-2023-09-29 3(c))
+Explain THREE (3) competitive strategies enabled by information technology that firms can pursue. Give an example for each competitive strategy.
+### ec3103-c012 [20m] x1 (ec3103-2023-09-29 4(a))
+CASE tesla: Tesla Pharmacy, a well-established pharmacy serving the residents of Nepal, plays a vital role in providing a wide range of medicines and healthcare products to the community. Alongside over-the-counter (OTC) medications, Tesla Pharmacy also dispenses controlled drugs, in accordance with the regulat...
+Based on the above case study, represent the data requirements of the Tesla Pharmacy system as a single ER diagram.
+### ec3103-c013 [15m] x1 (ec3103-2023-09-29 4(b))
+CASE tesla: Tesla Pharmacy, a well-established pharmacy serving the residents of Nepal, plays a vital role in providing a wide range of medicines and healthcare products to the community. Alongside over-the-counter (OTC) medications, Tesla Pharmacy also dispenses controlled drugs, in accordance with the regulat...
+By using the Index Card shown in Table 1, describe and illustrate the process of normalizing the attributes to produce a set of well-designed 3NF relations.
+TABLE: {"caption": "Table 1 — transactions (Total Sales 170.00)", "headers": ["Cust ID", "Customer Name", "NRIC", "Transaction ID", "Term", "Date", "Time", "Qty", "Total (RM)"], "rows": [["1358", "Lina Bt. Abu", "711001011358", "T134", "Cash", "01/06/07", "09.40 am", "2", "20.00"], ["6247", "Mohd Bin Amin", "841212056247", "T464", "Cheque", "07/06/07", "08.15 pm", "2", "20.00"], ["3981", "Zamri Bin Ali", "990606033981", "T478", "Cash", "07/06/07", "10.25 am", "6", "60.00"], ["4372", "Ani Binti Labu", "711012014372", "T333", "Credit Card", "05/06/07", "02.35 pm", "4", "40.00"], ["1358", "Lina Binti Bakar", "711001011358", "T785", "Cash", "18/06/07", "11.05 am", "3", "30.00"]]}
+FIGURE: Table 1 (index card): JENGKA PHARMACY — Controlled Drugs Dispensary — June Report — Codeine Maflex. Drug Details: Drug ID: XCM09801; Drug Name: Codeine Maflex; Brand: Zuelig & Mann; Supplier ID: M1234; Supplier Name: Pharma Niaga.
+### ec3103-c014 [15m] x1 (ec3103-2023-09-29 4(c))
+The following outlines the process for calculating the total price of all pharmaceutical products purchased at Tesla's pharmacy:
+
+To establish applicable discounted rates, customers are categorized into two groups: privileged members and non-members. If a privileged member purchases medicines valued at RM400 or higher, they qualify for a 10% discount off the sales price. Conversely, if the medicine's cost falls below RM400, privileged members are entitled to a 5% discount. Non-members who purchase medicines valued at RM400 or more are eligible for a 2.5% discount. In all other cases, no discounts are offered to customers.
+
+Draw a decision tree showing the process described above.
+### ec3103-c015 [8m] x1 (ec3103-2025-05-23 1(a))
+Briefly discuss FOUR (4) foundation concepts of information systems.
+### ec3103-c016 [4m] x1 (ec3103-2025-05-23 1(b))
+Briefly describe TWO (2) ways to process transactions.
+### ec3103-c017 [9m] x1 (ec3103-2025-05-23 1(c))
+Differentiate the THREE (3) types of operations support systems based on their main functions.
+### ec3103-c018 [2m] x2 (ec3103-2025-05-23 1(d)(i))
+Distinguish the appropriate management support systems based on the given functions: Critical information for executives and managers.
+### ec3103-c019 [6m] x1 (ec3103-2025-05-23 2(a))
+Briefly explain THREE (3) strategies a company can apply to achieve agility.
+### ec3103-c020 [6m] x1 (ec3103-2025-05-23 2(b))
+Briefly explain THREE (3) basic virtual strategies a company can apply to help their business.
+### ec3103-c021 [9m] x1 (ec3103-2025-05-23 2(c))
+CASE it-business: The business use of information technology refers to the strategic application of IT tools and systems to enhance various aspects of business operations and decision-making. It enables companies to lower operational costs, differentiate their products and services, innovate through new offerings and...
+Based from the given paragraph, analyze and suggest at least THREE (3) ways to implement basic strategies in the business use of information technology.
+### ec3103-c022 [2m] x1 (ec3103-2025-05-23 2(d)(i))
+Categorize the knowledge involved in the given scenario below. At a logistics company, a new employee is assigned to manage shipping procedures. To get started, they are given access to a shared drive containing detailed documentation, process flowcharts, Excel tracking sheets, and company policies. Everything they need to perform their tasks is written down and stored in the system, allowing them to follow step-by-step instructions with minimal supervision.
+### ec3103-c023 [2m] x1 (ec3103-2025-05-23 2(d)(ii))
+Categorize the knowledge involved in the given scenario below. In a manufacturing plant, a senior technician has mastered how to fine-tune a specific machine to reduce defects — something not found in the manuals. This "know-how" is based on years of hands-on experience and intuition. When mentoring a junior staff member, the technician explains the subtle sounds and vibrations to listen for and demonstrates adjustments in real time.
+### ec3103-c024 [6m] x1 (ec3103-2025-05-23 3(a))
+Briefly discuss ethics in information systems.
+### ec3103-c025 [3m] x2 (ec3103-2025-05-23 3(b)(i))
+Briefly describe the following ethical theories related to moral principles in information systems: Deontological Ethics (Duty-Based)
+### ec3103-c026 [4m] x1 (ec3103-2025-05-23 3(c))
+CASE olpc: In a remote village in Southeast Asia, access to quality education is limited due to a lack of infrastructure and trained teachers. To bridge this gap, the government partners with the One Laptop per Child (OLPC) initiative to distribute low-cost, durable laptops to every primary school student. The...
+Analyze the paragraph above and state TWO (2) possible shortcomings of the initiative.
+### ec3103-c027 [9m] x1 (ec3103-2025-05-23 3(d))
+Differentiate data, information and knowledge based from their definition.
+### ec3103-c028 [2m] x2 (ec3103-2025-05-23 4(a)(i))
+Briefly explain the following emerging threats caused by advancements in information systems technologies: Internet of Things (IoT)
+### ec3103-c029 [6m] x1 (ec3103-2025-05-23 4(b))
+Briefly discuss THREE (3) main importance of security in business.
+### ec3103-c030 [2m] x1 (ec3103-2025-05-23 4(c))
+Briefly describe system vulnerability.
+### ec3103-c031 [9m] x1 (ec3103-2025-05-23 4(d))
+CASE security: Investing in security delivers significant business value by safeguarding sensitive data, protecting against cyberattacks, and minimizing the risk of financial loss, reputational damage, and legal liabilities. It helps ensure business continuity by preventing disruptions caused by security breaches ...
+Analyze the given paragraph and state the importance of investing in security to increase business value.
+### ec3103-c032 [4m] x1 (ec3103-2025-05-23 4(e))
+Differentiate at least TWO (2) goals of information security.
+### ec3103-c033 [6m] x1 (ec3103-2026-02-18 1(a))
+Briefly describe TWO (2) types of transaction process.
+### ec3103-c034 [4m] x1 (ec3103-2026-02-18 1(b))
+Briefly discuss the advantages of IT careers.
+### ec3103-c035 [6m] x1 (ec3103-2026-02-18 1(c))
+Becoming an agile company is essential in IT because it helps organizations keep pace with fast-moving technology and shifting customer needs. By emphasizing iterative delivery, regular customer feedback, and cross-functional teamwork, agile ways of working enable teams to ship high-quality, innovative solutions faster. This flexibility helps businesses remain competitive, seize market opportunities quickly, and consistently deliver value in a constantly changing environment. Differentiate the old marketplace and the new marketplace of the Information Technology.
+### ec3103-c036 [9m] x1 (ec3103-2026-02-18 1(d))
+A remote-first IT advisory firm, NovaBridge Consulting, delivers DevOps optimization and data privacy services to clients worldwide. When a critical zero-day vulnerability triggers widespread system outages across several customer environments, NovaBridge quickly mobilizes its distributed rapid-response squad. Using agile sprints, real-time collaboration channels, and automated deployment pipelines, the team rolls out patches, mitigations, and monitoring enhancements within the same day. By combining a virtual operating model with adaptive execution, NovaBridge restores stability fast, deepens client confidence, and earns new engagements through strong referrals.
+
+Analyze the scenario above and explain the basic business strategies that the virtual company can use in their operation.
+### ec3103-c037 [4m] x1 (ec3103-2026-02-18 2(b))
+Briefly discuss the term 'data' and 'information'.
+### ec3103-c038 [8m] x1 (ec3103-2026-02-18 2(c))
+The business use of IT refers to applying technology to strengthen day-to-day operations, support better decision-making, and deliver greater value to customers. By automating and improving processes, IT helps organizations use resources more effectively, boost efficiency, reduce costs, and gain a competitive edge. It also fuels innovation by enabling new products, services, and business models, while improving customer interactions and supporting data-driven strategies.
+
+Differentiate at least FOUR (4) ways to implement the basic strategies in the business use in Information Technology.
+### ec3103-c039 [7m] x1 (ec3103-2026-02-18 2(d))
+GlowFit, an online fitness subscription platform, introduced an AI-powered personalization engine that tailors workout plans and nutrition suggestions based on each user's goals, activity patterns, and in-app behavior. By leveraging IT and analytics, GlowFit made it easier for members to find relevant programs, improved engagement, and lifted upgrade conversions—raising average revenue per user by 18%. This smart use of technology enhanced convenience and results for customers while strengthening retention and driving overall growth.
+
+Analyze the given scenario and discuss the best practices a company can apply to enhance customer values.
+### ec3103-c040 [6m] x1 (ec3103-2026-02-18 3(a))
+Briefly explain the importance of understanding the ethics of the Information System profession.
+### ec3103-c041 [4m] x1 (ec3103-2026-02-18 3(b))
+Briefly describe at least TWO (2) common ethical issues in Information Systems.
+### ec3103-c042 [9m] x1 (ec3103-2026-02-18 3(c))
+The digital divide is the gap between groups or areas that have reliable access to modern information and communication technologies (like the internet, smartphones, and computers) and those that don't. This imbalance can widen social and economic inequality by limiting people's access to education, employment, government services, and opportunities for growth.
+
+In a rural district, many households have weak internet coverage and can't afford laptops. When a school shifts to online learning for assignments and exams, students in that area struggle to attend live classes, download materials, or submit work on time. Meanwhile, students in nearby urban neighborhoods with stable broadband and personal devices continue learning smoothly—leading to a growing gap in grades, skills, and future opportunities.
+
+Analyse the paragraph above and describe the ethical dilemmas of digital divide.
+### ec3103-c043 [6m] x1 (ec3103-2026-02-18 3(d))
+Centralized data control means keeping an organization's data storage, management, and access in one primary system or location, usually governed by a single owner or team. This setup streamlines administration, ensures consistent access rules, and promotes uniform data standards across the organization. Tools like Google Drive and enterprise platforms from Salesforce and AWS support centralized control, improving accessibility, collaboration, and oversight.
+
+Based on the given statement, compare the advantages and disadvantages of centralized data control.
+### ec3103-c044 [6m] x1 (ec3103-2026-02-18 4(a))
+Briefly describe THREE (3) types of system abuses.
+### ec3103-c045 [4m] x1 (ec3103-2026-02-18 4(b))
+Briefly discuss the main approaches for minimizing vulnerability.
+### ec3103-c046 [6m] x1 (ec3103-2026-02-18 4(c))
+Security controls in risk management are the safeguards an organization puts in place to recognize, reduce, and handle risks affecting its systems and data. They typically fall into three groups—preventive measures to stop issues before they occur, detective measures to spot threats or weaknesses, and corrective measures to respond and recover quickly. By applying these controls, organizations can protect critical assets, meet regulatory requirements, and sustain reliable operations.
+
+Based on the given statements, analyze the business values for a company to invest in security.
+### ec3103-c047 [9m] x1 (ec3103-2026-02-18 4(d))
+Fighting cybercrime requires strong safeguards to defend systems, networks, and information from malicious activity. Organizations rely on protections such as firewalls, intrusion detection tools, and encryption to block unauthorized access and reduce risk. Effective efforts also depend on cooperation among governments, businesses, and law enforcement to investigate and prosecute offenders. Training and awareness initiatives help people spot and handle threats like phishing and malware. Ongoing monitoring, timely patching, and well-practiced incident response plans improve an organization's ability to withstand constantly changing attack methods.
+
+Analyze the paragraph above and discuss FOUR (4) methods for combatting cybercrime. Additionally, identify ONE (1) law or regulation that is used for cybercrime prevention.
