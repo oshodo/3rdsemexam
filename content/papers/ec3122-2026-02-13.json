@@ -1,0 +1,175 @@
+{
+ "id": "ec3122-2026-02-13",
+ "subject": "ec3122",
+ "file": "EC3122 WD.PDF",
+ "siteLabel": "13 February 2026",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, December 2025",
+ "course": "EC3122 (Web Development)",
+ "date": "2026-02-13",
+ "time": "8.00 am – 11.00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination December 2025' while the exam date is 13 February 2026; recorded as printed.",
+  "4(a) asks to rewrite the switch statement as if...else; the given code already contains an if/else-if chain before the switch. Wording preserved as printed.",
+  "4(b) says 'array of fruits' and 'nested for loop example' although the code is a nested do...while over a cuisine array; wording preserved as printed."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Briefly describe the following components related to the World Wide Web (WWW).",
+   "items": [
+    "i. Web Pages (2 marks)",
+    "ii. Web Browsers (2 marks)",
+    "iii. Hyperlinks (2 marks)"
+   ],
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 6,
+   "text": "Briefly discuss at least THREE (3) main website designs used in web development.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 4,
+   "text": "Briefly explain the following document types.",
+   "items": [
+    "i. Transitional document",
+    "ii. Strict document"
+   ],
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 9,
+   "text": "Briefly discuss the differences between HTML4 and HTML5 based on these following comparison topics.",
+   "items": [
+    "i. Syntax differences. (3 marks)",
+    "ii. Browser support. (3 marks)",
+    "iii. Future-proofing (3 marks)"
+   ],
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 10,
+   "text": "Briefly explain each of the following HTML semantic elements.",
+   "items": [
+    "i. <article> tag (2 marks)",
+    "ii. <aside> tag (2 marks)",
+    "iii. <footer> tag (2 marks)",
+    "iv. <header> tag (2 marks)",
+    "v. <nav> tag (2 marks)"
+   ],
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 6,
+   "text": "Write a HTML coding to describe a list of items in a phone store based on the given table with the item class and item name bolded.",
+   "table": {
+    "headers": [
+     "Item Class",
+     "Item Name",
+     "Item Description"
+    ],
+    "rows": [
+     [
+      "Phone",
+      "iPhone 15",
+      "Apple smartphone with A16 Bionic chip, dual-camera system, and 5G support."
+     ],
+     [
+      "Phone",
+      "Samsung Galaxy S24",
+      "Samsung flagship phone with high-performance processor, AMOLED display, and 5G."
+     ],
+     [
+      "Accessory",
+      "USB-C Charger",
+      "Fast-charging USB-C wall adapter compatible with most smartphones."
+     ],
+     [
+      "Accessory",
+      "Wireless Earbuds",
+      "Bluetooth earbuds with charging case and noise reduction for calls."
+     ]
+    ]
+   },
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 9,
+   "text": "Write a HTML coding to create a table based on the following descriptions with a page title and italic each of the table header. The table header must be appropriate based on the given descriptions.",
+   "items": [
+    "i. Kumori, Tokyo City, Japan",
+    "ii. Paul, Manchester City, England",
+    "iii. Abuela, Mexico City, Mexico"
+   ],
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 6,
+   "text": "Briefly explain the following types of CSS selector with ONE (1) example.",
+   "items": [
+    "i. Class selector. (2 marks)",
+    "ii. Element selector. (2 marks)",
+    "iii. ID selector. (2 marks)"
+   ],
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 4,
+   "text": "Briefly discuss the main reasons to apply CSS (Cascading Style Sheet) for developing a website.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 15,
+   "text": "Given a set of CSS styling requirements: a light gray background color, Arial as the text style, and dark red font color, write the code to apply these CSS styles using the following techniques.",
+   "items": [
+    "i. Inline CSS (5 marks)",
+    "ii. Internal CSS (5 marks)",
+    "iii. External CSS (5 marks)"
+   ],
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 6,
+   "text": "Rewrite the following switch case statement into an if...else statement.",
+   "code": "function determineHouseColorByNumber(houseNumber) {\n  if (houseNumber <= 0) {\n    console.log(\"Invalid house number.\");\n    return;\n  }\n\n  // Convert houseNumber into a group code (1 to 6)\n  let group;\n  if (houseNumber <= 20) group = 1;\n  else if (houseNumber <= 40) group = 2;\n  else if (houseNumber <= 60) group = 3;\n  else if (houseNumber <= 80) group = 4;\n  else if (houseNumber <= 100) group = 5;\n  else group = 6;\n\n  switch (group) {\n    case 1:\n      console.log(\"House color: Red (1–20).\");\n      break;\n    case 2:\n      console.log(\"House color: Blue (21–40).\");\n      break;\n    case 3:\n      console.log(\"House color: Green (41–60).\");\n      break;\n    case 4:\n      console.log(\"House color: Yellow (61–80).\");\n      break;\n    case 5:\n      console.log(\"House color: Purple (81–100).\");\n      break;\n    case 6:\n      console.log(\"House color: Black (101+).\");\n      break;\n    default:\n      console.log(\"Invalid house number.\");\n  }\n}",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 6,
+   "text": "Given the nested do...while loop and the array of fruits: Interpret the output of the nested for loop example.",
+   "code": "const nepaleseCuisine = [\n  \"Momo\",\n  \"Dal Bhat\",\n  \"Sel Roti\",\n  \"Gundruk\",\n  \"Thukpa\",\n  \"Chatamari\"\n];\n\nlet i = 0;\n\ndo {\n  let j = i + 1;\n\n  // only run inner loop if there is at least one valid pair\n  if (j < nepaleseCuisine.length) {\n    do {\n      console.log(`${nepaleseCuisine[i]} and ${nepaleseCuisine[j]}`);\n      j++;\n    } while (j < nepaleseCuisine.length);\n  }\n\n  i++;\n} while (i < nepaleseCuisine.length - 1);",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 8,
+   "text": "Write a JavaScript function to multiply two numbers inputted by users.",
+   "qid": "4(c)"
+  },
+  {
+   "n": "4(d)",
+   "marks": 5,
+   "text": "Write a JavaScript function in a HTML file to display a \"Hello, World!\" message when the user clicks a \"View\" button.",
+   "qid": "4(d)"
+  }
+ ]
+}

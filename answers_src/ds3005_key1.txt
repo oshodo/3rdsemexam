@@ -1,0 +1,219 @@
+2019-12-17#A1|T|h|Content must match the audience's level; too basic bores them, too sophisticated loses them.
+2019-12-17#A2|T|h|Organising ideas logically is part of critical thinking, which public speaking develops.
+2019-12-17#A3|F|h|Ethnocentrism is the belief that one's own culture is superior to all others; it is the opposite of respect for other cultures.
+2019-12-17#A4|F|h|Copying text without citing the source is plagiarism, which is unethical.
+2019-12-17#A5|F|h|Active listening means focusing on the message, not on the speaker's appearance or delivery.
+2019-12-17#A6|T|h|Mentally reviewing (and anticipating) what the speaker says keeps your mind on the message and prevents distraction.
+2019-12-17#A7|T|h|Extemporaneous speaking uses only brief notes, so the speaker must know the content well; this gives control and a conversational style.
+2019-12-17#A8|T|h|Pausing, looking at the audience and smiling before speaking builds rapport and shows confidence.
+2019-12-17#A9|T|m|It states the general purpose (to inform), the audience and one precise topic, so it is a usable specific purpose statement.
+2019-12-17#A10|F|h|A central idea should be one clear, consistent idea; this one contains two contradictory ideas joined by "and".
+2019-12-17#A11|F|h|Audience-centredness means keeping the audience in mind at every step, not abandoning your beliefs to please them.
+2019-12-17#A12|F|h|Testimony (especially expert testimony) is a valuable form of support; no single type is "least effective".
+2019-12-17#A13|T|m|Working out the interview questions in advance is the key preparation task for a research interview.
+2019-12-17#A14|F|h|Statistics are easy to manipulate and distort, so they must be used carefully and checked for reliability.
+2019-12-17#A15|T|h|Studies show listeners form impressions of a speaker from personal appearance.
+2019-12-17#A16|F|h|Main points should be roughly balanced, but they need not receive exactly equal time.
+2019-12-17#A17|T|h|A transition indicates the speaker has finished one thought and is moving to another.
+2019-12-17#A18|F|h|A quotation can gain attention, but it should be short; a lengthy quotation is not required and can lose the audience.
+2019-12-17#A19|F|h|That is a crescendo ending; a dissolve ending fades step by step to a dramatic final statement.
+2019-12-17#A20|T|h|In a preparation outline the specific purpose (and central idea) is stated at the top, before the introduction.
+2019-12-17#A21|F|h|Concrete words are better: they are specific and create vivid pictures, while abstract words are vague.
+2019-12-17#A22|F|h|A conclusion should end with a strong, memorable closing statement, never an apology or remark about nervousness.
+2019-12-17#A23|F|h|Answers in a question-and-answer session should be brief, direct and to the point.
+2019-12-17#A24|T|h|Objects and models are common types of visual aids.
+2019-12-17#A25|F|h|This is a specific purpose; the general purpose is only "to inform" (or to persuade).
+2019-12-17#A26|T|h|An extemporaneous speech is carefully prepared and rehearsed but delivered from brief notes so it sounds spontaneous.
+2019-12-17#A27|T|m|Physical activity such as gestures, movement or a demonstration releases nervous energy (adrenaline).
+2019-12-17#A28|F|h|Handouts are usually distributed after the speech so they do not distract listeners.
+2019-12-17#A29|T|h|Listeners cannot re-read a speech, so language must be clear enough to be understood instantly.
+2019-12-17#A30|T|h|Persuasive speakers must be both effective (convincing) and ethical.
+2019-12-17#B1|C|h|Frame of reference: the knowledge, experience, goals, values and attitudes through which each person filters a message.
+2019-12-17#B2|D|h|Interference is anything that impedes communication; coughing or latecomers are external interference.
+2019-12-17#B3|C|h|Guidelines for ethical speaking: make sure goals are ethically sound, be fully prepared, be honest, avoid name-calling and abusive language, put ethics into practice.
+2019-12-17#B4|C|h|Global plagiarism means taking an entire speech from a single source and passing it off as your own.
+2019-12-17#B5|A|h|Lucy let her mind wander to her own concerns - a failure to concentrate.
+2019-12-17#B6|A|h|The first step to better listening is to take listening seriously.
+2019-12-17#B7|C|h|It signals the move from one main point (photography) to the next (snowboarding) - a transition.
+2019-12-17#B8|B|h|Main points that divide the topic into subtopics (hobbies) follow topical order.
+2019-12-17#B9|B|h|Brainstorming is a method for generating ideas when you have trouble choosing a topic.
+2019-12-17#B10|A|h|"Computer technology" is far too broad to cover in one speech.
+2019-12-17#B11|B|h|Egocentrism: listeners are concerned above all with how a speech will affect them (their own values, beliefs and well-being).
+2019-12-17#B12|A|h|Scale questions measure the strength or direction of a respondent's attitudes.
+2019-12-17#B13|B|h|Virtual libraries combine Internet technology with library methods, giving higher-quality, evaluated sources than general search engines.
+2019-12-17#B14|A|h|A preliminary bibliography lists every source that looks as if it might be helpful.
+2019-12-17#B15|B|h|The bicycle incident is a short, specific case mentioned to illustrate a point - a brief example.
+2019-12-17#B16|C|h|The median is the middle figure when all values are listed from highest to lowest.
+2019-12-17#B17|A|h|The body is the longest and most important part of a speech.
+2019-12-17#B18|A|h|Stating the three points to be covered previews the body of the speech.
+2019-12-17#B19|D|h|"Uh", "er" and "um" are vocalized pauses.
+2019-12-17#B20|C|h|Use no more than two fonts on a visual aid for clarity and consistency.
+2023-05-17#A1|C|h|Describing the age, gender, education and background of the listeners is an audience analysis.
+2023-05-17#A2|D|m|Statistics quantify ideas with numerical detail. Later versions of this question (Sep 2023, Sep 2024) keep only "description and numerical evidence" as the correct idea, so D is the intended answer.
+2023-05-17#A3|B|h|A thesis for an informative speech is a full declarative sentence that informs (option B); A is persuasive, C and D are titles/questions.
+2023-05-17#A4|C|h|Statistics, expert testimony and specific examples are valid supporting materials; random claims are not.
+2023-05-17#A5|C|h|For controversial points use the strongest, verifiable evidence: facts, statistics and expert testimony.
+2023-05-17#A6|A|h|The structures are described by their physical location within the citadel - spatial order.
+2023-05-17#A7|B|h|An informative speech shares knowledge and ideas; it does not argue or exhort.
+2023-05-17#A8|D|h|A conclusion signals the end and reinforces (summarises) the central idea.
+2023-05-17#A9|B|h|This describes frame of reference.
+2023-05-17#A10|A|h|A lecturer explaining phases of system development is informing, not persuading.
+2023-05-17#A11|A|h|Listening to provide emotional support to a friend is empathic listening.
+2023-05-17#A12|C|h|Neeta adapts her content to the audience's knowledge without deceiving them - ethical audience adaptation.
+2023-05-17#A13|D|h|Audience analysis guides topic choice, supporting materials, visual aids and avoiding insensitive remarks - all four.
+2023-05-17#A14|D|h|A question the audience answers mentally, not aloud, is a rhetorical question.
+2023-05-17#A15|C|h|Urging members to donate is persuasion, not information.
+2023-05-17#A16|B|h|Steps in the order they must be done follow a sequential (process/chronological) pattern.
+2023-05-17#A17|C|h|Mentioning the sources of her knowledge establishes the speaker's credibility.
+2023-05-17#A18|A|h|"Health" is far too broad a topic for one speech.
+2023-05-17#A19|C|h|Frame of reference.
+2023-05-17#A20|B|m|The central idea already identifies the solution's two parts (individual action and government action), which become the main points - topical order. (Some lecturers accept problem-solution.)
+2023-05-17#A21|C|h|A statement in the body that tells what the speaker will discuss next is an internal preview.
+2023-05-17#A22|B|h|He judged the message through his own experience - his frame of reference.
+2023-05-17#A24|B|h|Taking material from two or three sources and blending it as your own is patchwork plagiarism.
+2023-05-17#A25|D|h|Raising hands at every mistake would disrupt the speech; the other options are legitimate ways to get feedback.
+2023-05-17#A26|D|h|Pathos is the appeal to emotion.
+2023-05-17#A27|C|h|Logos is about reasoning: arguing from reasons and facts and getting the audience to think logically.
+2023-05-17#A28|B|h|A general principle applied to a specific case is reasoning from principle (deductive).
+2023-05-17#A29|D|h|A general conclusion drawn from several specific cases is reasoning from specific instances (generalisation).
+2023-05-17#A30|A|h|Assuming that because one event followed another it was caused by it is the false cause fallacy.
+2023-09-25#A1|A|h|Favourite colour is irrelevant; education, age and gender are standard demographic factors.
+2023-09-25#A2|C|h|Statistics provide numerical evidence and precise description to support points.
+2023-09-25#A3|C|h|Describing the listeners' age, education, income and interests is an audience analysis.
+2023-09-25#A4|C|h|A clear declarative sentence that can be developed informatively; A is personal, B a question, D a title fragment.
+2023-09-25#A5|B|h|Expert testimony, practical tips from doctors and statistics are reliable; random claims are not.
+2023-09-25#A7|C|h|Stages of a star's life follow the order in which they happen over time - chronological.
+2023-09-25#A8|A|h|A topic about the traditional roles of men and women is most likely to involve gender stereotypes.
+2023-09-25#A9|C|h|Teaching techniques for manipulating others has an ethically unsound goal.
+2023-09-25#A10|C|h|Ethnocentrism.
+2023-09-25#A11|C|h|Facts, statistics and expert testimony are the most convincing support for controversial points.
+2023-09-25#A12|B|h|Listening to understand and retain information (taking notes on key facts) is comprehensive listening.
+2023-09-25#A13|B|h|Listening to understand feelings without judging is empathic listening.
+2023-09-25#A14|D|h|Audience analysis helps adapt the message to the audience's needs, attitudes and values.
+2023-09-25#A15|B|h|A conclusion restates the thesis, summarises and may call for action; new ideas should not be introduced.
+2023-09-25#A16|C|h|Frame of reference.
+2023-09-25#A17|D|h|A lecturer explaining AI concepts is informing.
+2023-09-25#A18|B|h|Nancy adapts to her audience's knowledge level honestly.
+2023-09-25#A19|D|h|Situational audience analysis covers audience size, physical setting, and disposition toward the topic, the speaker and the occasion.
+2023-09-25#A20|C|h|Questions asked for the audience to answer mentally are rhetorical questions.
+2023-09-25#A21|B|h|Urging members to join a campaign is persuasion.
+2023-09-25#A22|A|h|Main ideas that are separate subtopics (functions of ChatGPT) follow a topical pattern ("categorical" is another name for the same pattern).
+2023-09-25#A34|C|h|Monroe's Motivated Sequence: Attention, Need, Satisfaction, Visualization, Action.
+2023-09-25#A35|A|h|Ethos is the speaker's credibility (the stem's mention of Logos is a misprint).
+2023-09-25#A36|A|h|Ethos: establishing credibility and gaining the audience's trust.
+2023-09-25#A37|A|h|From a general premise to a specific conclusion - deductive reasoning.
+2023-09-25#A38|D|h|A general conclusion from specific cases (three cities) - reasoning from generalisation/specific instances.
+2023-09-25#A39|A|m|Rejecting Marissa's idea because of how she dresses attacks the person instead of the argument. (B and D also contain personal attacks; A is the clearest case.)
+2023-09-25#A40|A|h|False cause - assuming running out of coffee caused the loss.
+2024-01-11#A1|A|h|To share ideas and knowledge.
+2024-01-11#A2|B|h|A declarative statement that can be explained informatively; A is a question, C and D are persuasive.
+2024-01-11#A3|B|h|Avoiding eye contact does not reduce fear; the other options are recommended strategies.
+2024-01-11#A4|C|h|An audience analysis.
+2024-01-11#A5|B|h|Facts, statistics and expert testimony.
+2024-01-11#A6|C|h|Statistics, specific examples and expert testimony; random claims are not valid support.
+2024-01-11#A7|A|h|Features of a building described by their location - spatial order.
+2024-01-11#A8|C|h|A conclusion summarises the speaker's message; the others are functions of an introduction.
+2024-01-11#A9|B|h|Believing one's own culture is superior is ethnocentrism.
+2024-01-11#A10|D|h|Teaching the process of creating a secure password is informative.
+2024-01-11#A11|C|h|Listening for enjoyment is appreciative listening.
+2024-01-11#A12|C|h|Monica adapts honestly to her audience's knowledge level.
+2024-01-11#A13|C|h|Questions asked for effect, with no spoken answer expected - rhetorical questions.
+2024-01-11#A14|D|h|Nuclear fusion is too technical for kindergarten children.
+2024-01-11#A15|D|h|All four.
+2024-01-11#A16|D|h|Urging members to donate is persuasion.
+2024-01-11#A17|A|h|Stages in time order - sequential (chronological) pattern.
+2024-01-11#A19|C|h|Experience and expert sources establish credibility.
+2024-01-11#A20|C|h|Frame of reference.
+2024-01-11#A21|B|m|The central idea names the two agents of action (individuals and government), which form topical main points. (Some lecturers accept problem-solution.)
+2024-01-11#A22|C|h|An internal preview.
+2024-01-11#A23|A|h|Filtering the message through her frame of reference (the option's "his" is a misprint).
+2024-01-11#A24|A|h|Preview the body.
+2024-01-11#A25|D|h|Raising hands at every mistake is not a sensible feedback method.
+2024-01-11#A26|C|h|Logos = logical explanation.
+2024-01-11#A27|A|h|Ethos = credibility and trust.
+2024-01-11#A28|A|h|Deductive reasoning.
+2024-01-11#A29|B|h|Comparing two similar cases (office work and rowing) is analogical reasoning.
+2024-01-11#A30|D|h|Appeal to tradition - "it has always been done this way".
+2024-09-27#A1|C|h|Public speaking is more structured and uses more formal language than conversation.
+2024-09-27#A2|D|h|Positive nervousness is controlled nervousness that energises the speaker and sharpens alertness.
+2024-09-27#A3|D|h|Adapting to the audience's cultural backgrounds avoids ethnocentrism.
+2024-09-27#A4|B|h|Define the term and give relatable context so it fits the listeners' frame of reference.
+2024-09-27#A5|D|h|Critical thinking means weighing different perspectives and anticipating counterarguments.
+2024-09-27#A6|A|h|Ethics deals with issues of right and wrong in human affairs.
+2024-09-27#A7|B|h|Incremental plagiarism is failing to give credit for particular parts (quotations or paraphrases) borrowed from others.
+2024-09-27#A8|A|h|Using derogatory terms for a group is name-calling, which is unethical.
+2024-09-27#A9|C|h|Portraying one's own culture as superior is ethnocentrism.
+2024-09-27#A10|D|h|Claiming one gender is better at leadership expresses gender bias.
+2024-09-27#A11|A|h|A startling fact or anecdote is a standard attention-getter.
+2024-09-27#A12|D|h|Adapt content and style to each audience (audience-centredness).
+2024-09-27#A13|D|h|A persuasive specific purpose begins "To persuade my audience that...".
+2024-09-27#A14|B|h|Summary, restating the thesis and recommendations belong in the conclusion; new points do not.
+2024-09-27#A15|D|h|Demographic factors such as age, gender, culture and occupation.
+2024-09-27#A16|B|h|A rhetorical question.
+2024-09-27#A17|D|h|He adapts his message to the audience's role and interests (audience-centred).
+2024-09-27#A18|B|h|Explaining the history of the Roman Empire is informative, not persuasive.
+2024-09-27#A19|D|h|Unsupported claims need statistics, research and expert testimony.
+2024-09-27#A20|D|h|Main ideas follow time order - chronological.
+2024-09-27#A21|A|h|Locations within Durbar Square - spatial order.
+2024-09-27#A22|D|h|A claim about a decrease in accidents needs numerical (statistical) evidence.
+2024-09-27#A23|A|h|Critical listening evaluates a message to accept or reject it.
+2024-09-27#A24|B|h|Supportive listening to someone's feelings is empathic listening.
+2024-09-27#A25|B|h|Attention, Need, Satisfaction, Visualization, Action.
+2024-09-27#A26|B|h|Satisfaction presents the solution and how it meets the need ("each donation can help save up to three lives"); A is visualization, C need, D action.
+2024-09-27#A27|B|h|Nuclear technology is too complex and advanced for kindergarten children.
+2024-09-27#A28|D|h|Techniques for manipulating people have an unethical goal.
+2024-09-27#A29|C|h|Expert testimony, statistics and specific strategies; random social-media claims are not reliable.
+2024-09-27#A30|C|h|To provide description and numerical evidence.
+2024-09-27#A31|C|h|Ethnocentrism.
+2024-09-27#A32|D|h|Hasty generalisation draws a broad conclusion from too few cases.
+2024-09-27#A33|D|h|Pathos = emotional appeal.
+2024-09-27#A34|B|h|Bandwagon - assuming something is good because many people do it.
+2024-09-27#A35|D|h|Appeal to tradition.
+2024-09-27#A36|A|m|Rejecting Selma's idea because of her appearance is a personal attack (ad hominem). (B and D contain attacks too; A is the clearest.)
+2024-09-27#A37|B|h|Statistics and research evidence - logos.
+2024-09-27#A38|B|h|A chain of extreme consequences - slippery slope.
+2024-09-27#A39|D|h|Ethos = credibility and trustworthiness of the speaker.
+2024-09-27#A40|B|h|General premise applied to a specific case - deductive.
+2025-01-06#A1|B|h|"Imagine..." asks listeners to picture a scene - visualization.
+2025-01-06#A2|B|h|Explaining three impacts is informative.
+2025-01-06#A3|D|h|Influencer opinions on social media are the least reliable source.
+2025-01-06#A4|B|h|It helps select relevant supporting materials (and adapt the message).
+2025-01-06#A5|A|h|Summarising belongs in the conclusion, not the introduction.
+2025-01-06#A6|A|h|Steps in a process - sequential.
+2025-01-06#A7|A|h|Facts, statistics and expert testimonies.
+2025-01-06#A8|D|h|Listing the three aspects to be discussed is a preview of main ideas.
+2025-01-06#A9|C|h|A conclusion should not introduce new ideas.
+2025-01-06#A10|A|h|Moving through the ship's layout - spatial.
+2025-01-06#A11|D|h|Frame of reference.
+2025-01-06#A12|D|h|"To inform my audience about..." is a specific purpose statement.
+2025-01-06#A13|A|h|Copying from three sources without credit is patchwork plagiarism.
+2025-01-06#A14|A|h|A complete declarative sentence that can be explained informatively.
+2025-01-06#A15|B|h|Thorough preparation and practice is the best way to reduce nervousness.
+2025-01-06#A16|C|h|Development through centuries - chronological.
+2025-01-06#A17|A|h|Hobbies are the least important; education, culture and prior knowledge matter more.
+2025-01-06#A18|B|h|A transition.
+2025-01-06#A19|C|h|Credibility gives the speaker authority and expertise in the audience's eyes.
+2025-01-06#A20|D|h|Climate change (cause) and migration (effect) - cause-effect.
+2025-01-06#A21|A|h|Ethos.
+2025-01-06#A22|C|h|Pathos.
+2025-01-06#A23|D|h|Encouraging people to volunteer is persuasive.
+2025-01-06#A24|B|m|After summarising, "Let us work together" urges action - a call to action.
+2025-01-06#A25|A|h|The topic is too complex and advanced for kindergarten children.
+2025-01-06#A26|A|h|The Need step shows the problem exists and is urgent.
+2025-01-06#A27|D|h|Emphasising the benefits belongs to Visualization; Satisfaction explains the solution and how it works.
+2025-01-06#A28|C|h|Personal stories appeal mainly to emotion (pathos), not logic.
+2025-01-06#A29|D|h|Statistics add credibility and evidence.
+2025-01-06#A30|D|h|Attention, Need, Satisfaction, Visualization, Action.
+2025-01-06#A31|C|h|Presenting unbiased facts is the purpose of an informative speech.
+2025-01-06#A32|C|h|Imagery, stories and emotional anecdotes enhance pathos.
+2025-01-06#A33|B|h|A lecture about COVID-19 precautions is informative.
+2025-01-06#A34|B|h|A general conclusion from specific observations - inductive reasoning.
+2025-01-06#A35|D|h|Logos provides logical explanation.
+2025-01-06#A36|B|h|Slippery slope.
+2025-01-06#A37|C|h|A general principle applied to a specific case - reasoning from principle.
+2025-01-06#A38|A|m|Rejecting Linda's idea because of her appearance attacks the person (ad hominem). (B and D also contain attacks; A is the clearest.)
+2025-01-06#A39|D|h|Generalising from three students - hasty generalisation.
+2025-01-06#A40|B|h|Visualization helps the audience imagine the benefits of acting.
+2025-05-27#A1|B|h|Influencing the audience to act is persuasive, not informative.
+2025-05-27#A2|B|h|"Imagine..." - visualization.
+2025-05-27#A3|A|h|Asking people to join a campaign is persuasive.

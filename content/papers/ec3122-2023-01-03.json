@@ -1,0 +1,163 @@
+{
+ "id": "ec3122-2023-01-03",
+ "subject": "ec3122",
+ "file": "EC3122-JAN_2023.PDF",
+ "siteLabel": "3 January 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, July 2022",
+ "course": "EC3122 (Web Development)",
+ "date": "2023-01-03",
+ "time": "2.00pm – 5.00pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination July 2022' while the exam date is 3 January 2023; recorded as printed.",
+  "Question 4(b)(iii) (Figure 7) has no printed mark allocation. 6 marks is inferred so that Question 4 totals 25, like Questions 1–3; flagged as inferred.",
+  "Question 4(c) says 'Write the CSS' but every item is a JavaScript task; wording preserved as printed.",
+  "Figure 2 code is printed starting at the <p> element (opening <html>/<body> tags are not shown in the paper)."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 4,
+   "text": "List FOUR (4) elements of multimedia which are used in website.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 2,
+   "text": "Define HTTPS protocol.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 6,
+   "text": "Explain how multimedia can be applied in the entertainment and fine arts website.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 8,
+   "text": "Discuss any FOUR (4) advantages of multimedia in web development.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "1(e)",
+   "marks": 5,
+   "text": "Explain the concept of universal design to web developers.",
+   "qid": "1(e)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 5,
+   "text": "State FIVE (5) mistakes in web design.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 4,
+   "text": "Describe how the World Wide Web (www) works.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 8,
+   "text": "Explain FOUR (4) factors determined by audience type in web design.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 8,
+   "text": "Explain how the web browser fetch and display the page.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 6,
+   "text": "Draw the possible output for the HTML codes in Figure 2.",
+   "code": "<p>Use the TH element to define table headers.</p>\n\n<table style=\"width:100%\">\n  <tr>\n    <th>Firstname</th>\n    <th>Lastname</th>\n    <th>Age</th>\n  </tr>\n  <tr>\n    <td>Jill</td>\n    <td>Smith</td>\n    <td>50</td>\n  </tr>\n  <tr>\n    <td>Eve</td>\n    <td>Jackson</td>\n    <td>94</td>\n  </tr>\n</table>\n\n</body>\n</html>",
+   "figure": "Figure 2",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 5,
+   "text": "Write the HTML codes for the description list in Figure 3.",
+   "figure": "Figure 3: A box titled 'A Description List' showing the term 'Mocha' with description '- Hot Drink (Large)', and the term 'Milo' with description '- Cold Drink (Medium)'.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 8,
+   "text": "Write the HTML codes for the paragraphs in Figure 4.",
+   "figure": "Figure 4 (three paragraphs):\n\nIlam is a small hilly district in Province 1 that has pristine landscape of sloped tea gardens and lush green forests.\n\nThe best seasons to travel are during Autumn and Spring.\n\nThere are direct flights from Kathmandu to Biratnagar and Bhadrapur. It takes 5 hours of drive from Biratnagar while its much shorter from Bhadrapur.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "3(d)",
+   "marks": 6,
+   "text": "Write the correct HTML attribute, and CSS for the following instructions:",
+   "items": [
+    "i. To set the color of the paragraph \"This is paragraph\" to \"blue\"",
+    "ii. To set the text size for \"This is paragraph\" to 50 pixels.",
+    "iii. To center align the paragraph of \"This is paragraph\".",
+    "iv. To make the link open in a new window.",
+    "v. To set the size of the image to 250 pixels wide and 400 pixels tall.",
+    "vi. To display the \"smiley.gif\" image."
+   ],
+   "qid": "3(d)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 10,
+   "text": "Explain the following JavaScript:",
+   "items": [
+    "i. document.getElementById(\"demo\").innerHTML = \"Hello Malaysia and Nepal\";",
+    "ii. <script src=\"https://www.nilai.edu.my/js/myPage.js\"></script>",
+    "iii. <script src=\"/js/myPage.js\"></script>",
+    "iv. <button onclick=\"window.print()\">Print this page</button>",
+    "v. const cars = [\"Kia\", \"Proton\", \"Perodua\"];"
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)(i)",
+   "marks": 2,
+   "text": "Write a JavaScript for the following web page elements: Figure 5",
+   "figure": "Figure 5: a button labelled 'Push Me'.",
+   "qid": "4(b)(i)"
+  },
+  {
+   "n": "4(b)(ii)",
+   "marks": 2,
+   "text": "Write a JavaScript for the following web page elements: Figure 6",
+   "figure": "Figure 6: label 'Email Address:' with a text input field below it.",
+   "qid": "4(b)(ii)"
+  },
+  {
+   "n": "4(b)(iii)",
+   "marks": 6,
+   "marksInferred": true,
+   "text": "Write a JavaScript for the following web page elements: Figure 7",
+   "figure": "Figure 7: 'Things You liked:' followed by checkboxes labelled Site design, Links, Ease of Use (checked), Images, Source Code.",
+   "qid": "4(b)(iii)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 5,
+   "text": "Write the CSS for the following instructions:",
+   "items": [
+    "i. Create a variable called carName, assign the value Perodua to it.",
+    "ii. Create a variable called x, assign the value 500 to it.",
+    "iii. Divide 10 by 2, and alert the result.",
+    "iv. Create a function called \"myFunction\".",
+    "v. Create a Date object and alert the current date and time."
+   ],
+   "qid": "4(c)"
+  }
+ ]
+}

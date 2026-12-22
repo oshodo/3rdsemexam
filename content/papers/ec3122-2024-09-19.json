@@ -1,0 +1,107 @@
+{
+ "id": "ec3122-2024-09-19",
+ "subject": "ec3122",
+ "file": "EC3122-SEPT_2024.PDF",
+ "siteLabel": "19 September 2024 (Resit)",
+ "header": "Bachelor of Information Technology (Hons) — Resit Examination, June 2024",
+ "course": "EC3122 (Web Development)",
+ "date": "2024-09-19",
+ "time": "8.00 am – 11.00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Resit Examination June 2024' while the exam date is 19 September 2024; recorded as printed.",
+  "The scan is very faint. Marks for 1(a) read as 2 and for 4(b) as 14; both are consistent with each question totalling 25 marks."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 2,
+   "text": "What is Multimedia?",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 8,
+   "text": "Define FOUR (4) basic characteristics of a multimedia system.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 10,
+   "text": "How can you use multimedia to enhance a traditional text-based presentation?",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 5,
+   "text": "What steps should be taken to ensure that multimedia used in a corporate presentation does not distract from the key message?",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 2,
+   "text": "What is the World Wide Web?",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 4,
+   "text": "Identify FOUR (4) overall goals to create Web content.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 10,
+   "text": "Describe the essential design considerations for creating an accessible and user-friendly website in terms of browser independence, target audience, usability, accessibility and testing.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "Identify FIVE (5) common mistakes in web design according to Jakob Nielsen.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "2(e)",
+   "marks": 4,
+   "text": "Identify FOUR (4) Essential Design Considerations.",
+   "qid": "2(e)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 12,
+   "text": "Create an HTML document with a title, two headings, and a paragraph of text using appropriate tags for structure.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 13,
+   "text": "Create an HTML document that includes an image, a title, a hyperlink, and a table with three rows and one column. The table should include a header row.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 8,
+   "text": "Create a JavaScript function that dynamically changes the background color of a web page based on the user's input. The input should be taken as a color name or hex code.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 14,
+   "text": "Create a JavaScript function that accepts a user's first and last name via prompt dialog boxes, and then displays the full name in uppercase in an alert dialog.",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 3,
+   "text": "Identify THREE (3) ways to link CSS to HTML.",
+   "qid": "4(c)"
+  }
+ ]
+}

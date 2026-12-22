@@ -1,0 +1,113 @@
+{
+ "id": "ec3114-2023-05-18",
+ "subject": "ec3114",
+ "file": "EC3114-MAY_2023.PDF",
+ "siteLabel": "18 May 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, February 2023",
+ "course": "EC3114 (Software Modelling and Analysis)",
+ "date": "2023-05-18",
+ "time": "8.00 am – 11.00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination February 2023' while the exam date is 18 May 2023; recorded as printed."
+ ],
+ "cases": {
+  "exam": "To take an exam, an instructor first notifies the students of the exam date and the material to be covered. She then prepares the exam paper (with sample solutions), gets it copied to produce enough copies for the class, and hands it out to students at the designated time and location. The students write their answers to exam questions and hand in their papers to the instructor. The instructor then gives the exam papers to the TAs, along with sample solutions to each question, and gets them to mark it. She then records all marks and returns the papers to the students.",
+  "library": "Consider the world of libraries. A library has books, videos, and CDs that it loans to its users. All library material has an id# and a title. In addition, books have one or more authors, videos have one producer and one or more actors, while CDs have one or more entertainers. The library maintains one or more copies of each library item (book, video, or CD). Copies of all library material can be loaned to users. Reference-only material is loaned for 2 hours and can't be removed from the library. Other material can be loaned for 2 weeks. For every loan, the library records the user, the loan date and time, and the return date and time. For users, the library maintains their name, address, and phone number."
+ },
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 4,
+   "text": "What is a requirement engineering? Explain your answer.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 3,
+   "text": "List THREE (3) methods of gathering requirements.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 8,
+   "text": "With suitable examples, explain TWO (2) Functional Requirements and TWO (2) Non-Functional Requirements.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 5,
+   "text": "Describe feasibility study in requirement engineering.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "1(e)",
+   "marks": 5,
+   "text": "What is risk analysis in requirement engineering? Give TWO (2) examples of risk factors.",
+   "qid": "1(e)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 4,
+   "text": "Describe the process of server delivering services to clients in client-server architecture.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 9,
+   "text": "Explain THREE (3) benefits of Unified Modeling Language (UML) in modeling.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 12,
+   "text": "Draw a collaboration diagram for the following scenario:\n\nSystem ABC prompts the username and password when the user clicks on a login button to check that the user has authorization and logs the user in. If there is a problem with the name or password, the user is given one more chance to enter a valid name and password, otherwise the login program goes into a 5-minute time-out, then returns to idle mode. While the user is logged in, the user is allowed to execute different applications by clicking on appropriate buttons. The session terminates when the user clicks the log out button.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 10,
+   "case": "exam",
+   "text": "Draw a sequence diagram representing this process.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 5,
+   "case": "exam",
+   "text": "Draw a use case diagram for the above scenario.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 10,
+   "case": "exam",
+   "text": "Draw a state machine diagram to show the following processes:",
+   "items": [
+    "To pass the course, the student must attend two lectures, present to the class a paper she read, and complete a course project, due on the last day of the term.",
+    "To give a presentation, the student is given a date by the instructor, prepares the presentation, and gives it on the assigned day. At any time, the student can drop the course."
+   ],
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 15,
+   "case": "library",
+   "text": "Draw a class diagram for the description above. Make sure to show attributes, multiplicities and aggregations or compositions where appropriate.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 10,
+   "case": "library",
+   "text": "Identify FIVE (5) functional requirements from the above case study.",
+   "qid": "4(b)"
+  }
+ ]
+}

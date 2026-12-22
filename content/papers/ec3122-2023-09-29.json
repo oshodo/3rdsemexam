@@ -1,0 +1,123 @@
+{
+ "id": "ec3122-2023-09-29",
+ "subject": "ec3122",
+ "file": "EC3122 - 29th Sep, 2023.pdf",
+ "siteLabel": "29 September 2023 (Resit)",
+ "header": "Bachelor of Information Technology (Hons) — Resit Examination, June 2023",
+ "course": "EC3122 (Web Development)",
+ "date": "2023-09-29",
+ "time": "8:00 am – 11:00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Image-only scan (no text layer); transcribed visually from the page images.",
+  "Cover header reads 'Resit Examination June 2023' while the exam date is 29 September 2023; recorded as printed."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 12,
+   "text": "Discuss how multimedia can be applied in the following fields:",
+   "items": [
+    "Commercial",
+    "Entertainment and fine art",
+    "Mathematical and scientific research"
+   ],
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 4,
+   "text": "Describe the concept of multimedia.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 9,
+   "text": "Explain any THREE (3) advantages of multimedia.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 7,
+   "text": "Describe how the browser fetch and display the pages.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 8,
+   "text": "Explain the significance of the World Wide Web (WWW) in the history of the Internet.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 5,
+   "text": "How does the www work?",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "Discuss who is making the web standards.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 8,
+   "text": "Explain any EIGHT (8) HTML tags that classified as physical character styles.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 8,
+   "text": "Give an example of the following HTML attributes:",
+   "items": [
+    "Title attribute",
+    "Alt attribute",
+    "href attribute",
+    "Src attribute"
+   ],
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 9,
+   "text": "Write an example of HTML code with CSS applied using the following methods:",
+   "items": [
+    "Inline style",
+    "Internal or embedded CSS style",
+    "External style"
+   ],
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 9,
+   "text": "Explain THREE (3) data types of variables for JavaScript.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)(i)",
+   "marks": 3,
+   "text": "Write an example of the following JavaScript Event Handling functions: onclick",
+   "qid": "4(b)(i)"
+  },
+  {
+   "n": "4(b)(ii)",
+   "marks": 3,
+   "text": "Write an example of the following JavaScript Event Handling functions: onmouseover",
+   "qid": "4(b)(ii)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 10,
+   "text": "Discuss any FIVE (5) advantages of photo editing for business.",
+   "qid": "4(c)"
+  }
+ ]
+}

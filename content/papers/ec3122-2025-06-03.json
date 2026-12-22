@@ -1,0 +1,107 @@
+{
+ "id": "ec3122-2025-06-03",
+ "subject": "ec3122",
+ "file": "EC3122 JUNE 2025.PDF",
+ "siteLabel": "3 June 2025",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, February 2025",
+ "course": "EC3122 (Web Development)",
+ "date": "2025-06-03",
+ "time": "2.00PM – 5.00PM",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination February 2025' while the exam date is 3 June 2025; recorded as printed.",
+  "This paper rewords the questions of the 19 September 2024 resit paper."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 2,
+   "text": "What is Multimedia?",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 8,
+   "text": "What are the FOUR (4) fundamental characteristics that define a multimedia system?",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 10,
+   "text": "How can multimedia make a standard text-based presentation more engaging and effective?",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 5,
+   "text": "What steps should be taken to ensure that the multimedia elements in a corporate presentation support the main message instead of being distracting?",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 2,
+   "text": "What is meant by the World Wide Web?",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 4,
+   "text": "Identify FOUR (4) overall goals to create Web content.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 10,
+   "text": "Describe the key design considerations for building a website that is accessible and easy to use, specifically considering browser compatibility, the intended audience, usability principles, accessibility standards, and the importance of testing.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "According to Jakob Nielsen, what are the FIVE (5) common mistakes people make when designing websites?",
+   "qid": "2(d)"
+  },
+  {
+   "n": "2(e)",
+   "marks": 4,
+   "text": "What are the FOUR (4) essential factors to consider when designing a website?",
+   "qid": "2(e)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 12,
+   "text": "Write the HTML code to create a basic web page with a title, two levels of headings, and a paragraph of text, making sure to use the correct HTML tags for structure.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 13,
+   "text": "Write the HTML code for a web page that includes an image, a title for the page, a hyperlink to another website, and a table with three rows and a single column, including a header row for the table.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 8,
+   "text": "Write a JavaScript function that allows a user to change the background color of a web page. The function should take the desired color as input, either as a color name (like \"red\") or a hexadecimal color code (like \"#FF0000\").",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 14,
+   "text": "Write a JavaScript function that uses pop-up dialog boxes to ask the user for their first and last name and then displays their full name in uppercase letters in another pop-up alert box.",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 3,
+   "text": "What are the THREE (3) different methods for linking CSS to an HTML document?",
+   "qid": "4(c)"
+  }
+ ]
+}

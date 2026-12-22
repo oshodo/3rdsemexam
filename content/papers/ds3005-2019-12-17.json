@@ -1,0 +1,605 @@
+{
+ "id": "ds3005-2019-12-17",
+ "subject": "ds3005",
+ "file": "MPU3233 - 17th Dec, 2019.pdf",
+ "siteLabel": "17 December 2019 (Set A)",
+ "header": "University Courses / Mata Pelajaran Umum, Franchise Programme (Nepal) — Final Examination, October 2019",
+ "course": "MPU3233 Public Speaking",
+ "date": "2019-12-17",
+ "time": "8.00 – 11.00am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Write ALL answers in the Answer Booklet provided."
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A — Part I: Indicate whether the following statements are True (T) or False (F). Write your answers in the Answer Booklet.",
+   "marks": 30
+  },
+  {
+   "id": "B",
+   "title": "Section B: Multiple Choice Questions — Answer all the questions. Write your answers in the Answer Booklet.",
+   "marks": 20
+  },
+  {
+   "id": "C",
+   "title": "Section C: Short Essay Questions — Answer any FIVE (5) of the following questions. Each question carries 10 marks.",
+   "marks": 50,
+   "choose": 5
+  }
+ ],
+ "notes": [
+  "Image-only scan (no text layer); transcribed visually from the page images.",
+  "Cover header reads 'Final Examination October 2019' while the exam date is 17 December 2019; recorded as printed.",
+  "Section A has 30 True/False items for 30 marks (1 mark each is inferred from the section total). Section B has 20 MCQs for 20 marks (1 mark each, inferred).",
+  "Section A is headed 'Part I' but no Part II is printed.",
+  "In B19 the options are printed in lower case (a–d) in the paper; normalised to A–D."
+ ],
+ "questions": [
+  {
+   "n": "A1",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Your listeners will lose interest if your presentation is too basic or too sophisticated.",
+   "qid": "A1"
+  },
+  {
+   "n": "A2",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Organizing ideas for presentation in a speech is an important aspect of critical thinking.",
+   "qid": "A2"
+  },
+  {
+   "n": "A3",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Ethnocentrism means showing respect for the cultures of the people speakers address.",
+   "qid": "A3"
+  },
+  {
+   "n": "A4",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "It is ethical to cut and paste sections of the page into your speech without citing your source.",
+   "qid": "A4"
+  },
+  {
+   "n": "A5",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Active listening means focusing on the speaker's appearance and delivery rather than on her or his message.",
+   "qid": "A5"
+  },
+  {
+   "n": "A6",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Reviewing mentally what a speaker has said is a good way to avoid becoming distracted in a speech.",
+   "qid": "A6"
+  },
+  {
+   "n": "A7",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "One of the advantages of the extemporaneous method of delivery is that it requires you to know the content of your speech well.",
+   "qid": "A7"
+  },
+  {
+   "n": "A8",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Taking a moment to look at your audience and smiling before you begin to speak can help you establish rapport with them.",
+   "qid": "A8"
+  },
+  {
+   "n": "A9",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "\"To inform my audience about ways to prepare for an examination\" is an example of an effective specific purpose statement for a speech.",
+   "qid": "A9"
+  },
+  {
+   "n": "A10",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "The following is an example of a well-worded central idea for a speech: \"Humans are enslaved by technology and it has major advantages as well.\"",
+   "qid": "A10"
+  },
+  {
+   "n": "A11",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Being audience-centered means a speaker must only say what the audience wants to hear in order to get a favorable response from the audience.",
+   "qid": "A11"
+  },
+  {
+   "n": "A12",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Testimonial is the least effective type of supporting material because it is easy to manipulate or distort.",
+   "qid": "A12"
+  },
+  {
+   "n": "A13",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Your most important task before conducting a research interview is to work out the questions you will ask during the interview.",
+   "qid": "A13"
+  },
+  {
+   "n": "A14",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Statistics is the most effective type of supporting material because it is difficult to manipulate or distort.",
+   "qid": "A14"
+  },
+  {
+   "n": "A15",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "A number of studies have confirmed that personal appearance plays an important role in speech making.",
+   "qid": "A15"
+  },
+  {
+   "n": "A16",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "The time given to each main point in the body of a speech should be exactly the same.",
+   "qid": "A16"
+  },
+  {
+   "n": "A17",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Transitions are words or a phrase that indicate when a speaker has just completed one thought and is moving on to the other.",
+   "qid": "A17"
+  },
+  {
+   "n": "A18",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "In order to gain the attention of your audience, a lengthy quotation in your opening speech is required.",
+   "qid": "A18"
+  },
+  {
+   "n": "A19",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "A speech conclusion that builds in power and intensity as it moves toward the closing line is known as a dissolve ending.",
+   "qid": "A19"
+  },
+  {
+   "n": "A20",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "In a preparation outline, the specific purpose is usually stated before the introduction.",
+   "qid": "A20"
+  },
+  {
+   "n": "A21",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "It is best to use abstract words in a speech than concrete words.",
+   "qid": "A21"
+  },
+  {
+   "n": "A22",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Since most people are nervous about public speaking, it is perfectly acceptable to finish a speech by declaring, \"Am I glad that's over!\"",
+   "qid": "A22"
+  },
+  {
+   "n": "A23",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "When answering questions after a speech, you should try to make your answers as long as possible to use up the time allotted.",
+   "qid": "A23"
+  },
+  {
+   "n": "A24",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "A model or an object can be used as a visual aid during your speech.",
+   "qid": "A24"
+  },
+  {
+   "n": "A25",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "\"To inform my audience how to create their own blog,\" is an example of a general purpose for a speech.",
+   "qid": "A25"
+  },
+  {
+   "n": "A26",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "An extemporaneous speech means a speech that has been well rehearsed yet sounds spontaneous to the audience.",
+   "qid": "A26"
+  },
+  {
+   "n": "A27",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "By doing a demonstration during your speech, it can reduce nervousness as it provides an outlet for extra adrenaline.",
+   "qid": "A27"
+  },
+  {
+   "n": "A28",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Handouts to the audience should usually be distributed before the speech.",
+   "qid": "A28"
+  },
+  {
+   "n": "A29",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "One reason to use clear and straightforward language even when talking about complex ideas is that listeners must understand your message in the time it takes you to say it.",
+   "qid": "A29"
+  },
+  {
+   "n": "A30",
+   "section": "A",
+   "marks": 1,
+   "type": "tf",
+   "text": "Persuasive speakers should aim to construct speeches that are both convincing and ethically sound.",
+   "qid": "A30"
+  },
+  {
+   "n": "B1",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "A person's ______ is based on his or her own knowledge, experience, and values. This is why the meaning of a message can never be exactly the same to a listener.",
+   "options": [
+    "personal screen",
+    "attitudinal core",
+    "frame of reference",
+    "feedback mechanism"
+   ],
+   "qid": "B1"
+  },
+  {
+   "n": "B2",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What element in the speech communication process does this example display: Someone coughing in the audience or walking in late during a presentation?",
+   "options": [
+    "Channel",
+    "Message",
+    "Feedback",
+    "Interference"
+   ],
+   "qid": "B2"
+  },
+  {
+   "n": "B3",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What are the guidelines for ethical speechmaking?",
+   "options": [
+    "Explain your motives for speaking.",
+    "Cite your sources in the introduction.",
+    "Make sure your goals are ethically sound.",
+    "All of the above"
+   ],
+   "qid": "B3"
+  },
+  {
+   "n": "B4",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Global plagiarism occurs when a person ______.",
+   "options": [
+    "bases his or her speech completely on foreign sources",
+    "fails to cite sources throughout the body of the speech",
+    "takes a speech entirely from one source and passes it off as his or her own",
+    "uses two or three sources and blends the information into a unified whole"
+   ],
+   "qid": "B4"
+  },
+  {
+   "n": "B5",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "As Lucy listened to her classmate's speech explaining the differences between collision insurance and comprehensive insurance, she remembered that she needed to pay her insurance bill before the end of the day. Then, rather than listening to the speaker, she started thinking about all the other things she had to do that day. The primary cause of Lucy's poor listening is ______.",
+   "options": [
+    "not concentrating",
+    "personalizing the topic",
+    "focusing on the speaker's topic",
+    "being distracted by external interference"
+   ],
+   "qid": "B5"
+  },
+  {
+   "n": "B6",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What is the first step to improving your listening skills?",
+   "options": [
+    "Take listening seriously.",
+    "Focus on the speaker's message.",
+    "Resist distractions during a speech.",
+    "Suspend judgment until the end of the speech."
+   ],
+   "qid": "B6"
+  },
+  {
+   "n": "B7",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "\"Now that you know about Julie's interest in photography, let's look at her other passion; snowboarding.\" is an example of a ______.",
+   "options": [
+    "bridge",
+    "summary",
+    "transition",
+    "conclusion"
+   ],
+   "qid": "B7"
+  },
+  {
+   "n": "B8",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "In her first speech, Kayla introduced her classmate Sean to the class. Each of her main points dealt with one of Sean's hobbies. Based on your textbook, Kayla's speech was arranged in ______ order.",
+   "options": [
+    "spatial",
+    "topical",
+    "personal",
+    "chronological"
+   ],
+   "qid": "B8"
+  },
+  {
+   "n": "B9",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Brainstorming is especially helpful when you are having trouble ______.",
+   "options": [
+    "analyzing the audience",
+    "choosing a speech topic",
+    "phrasing the central idea",
+    "determining the specific purpose"
+   ],
+   "qid": "B9"
+  },
+  {
+   "n": "B10",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "As a specific purpose statement, \"To inform my audience about computer technology\" is too ______.",
+   "options": [
+    "broad",
+    "trivial",
+    "detailed",
+    "technical"
+   ],
+   "qid": "B10"
+  },
+  {
+   "n": "B11",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The fact that audiences are egocentric means that ______.",
+   "options": [
+    "listeners believe their cultural group is superior compared to others",
+    "listeners are concerned above all with how a speech will affect them",
+    "listeners interpret the speech through the speaker's frame of reference",
+    "All of the above"
+   ],
+   "qid": "B11"
+  },
+  {
+   "n": "B12",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "When making up an audience analysis questionnaire, you should use ______ questions to get at the strength of a respondent's attitudes or feelings.",
+   "options": [
+    "scale",
+    "leading",
+    "open-ended",
+    "fixed-alternative"
+   ],
+   "qid": "B12"
+  },
+  {
+   "n": "B13",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Virtual libraries are considered valuable for speech research because they ______.",
+   "options": [
+    "focus attention on factual material such as statistics",
+    "contain higher quality information than do regular search engines",
+    "allow a researcher to locate more sources than do regular search engines",
+    "all of the above"
+   ],
+   "qid": "B13"
+  },
+  {
+   "n": "B14",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The preliminary bibliography ______.",
+   "options": [
+    "lists each source that looks as if it might be helpful in speech",
+    "is based on the speaker's personal knowledge about the topic",
+    "identifies sources that the speaker is sure will be used in the speech",
+    "should be prepared after the speaker has finished researching the speech"
+   ],
+   "qid": "B14"
+  },
+  {
+   "n": "B15",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Alisha began the introduction of her speech by saying:\n\n\"Have you ever been knocked down so hard by life that you didn't feel you'd ever get back up? This has happened to me many times. The first time it happened was when I tried to ride a bicycle when I was very young. Today I want to discuss with you some basic strategies for coping with life's challenges.\"\n\nWhat kind of supporting material did Alisha use in her introduction?",
+   "options": [
+    "Metaphor",
+    "Brief example",
+    "Expert testimony",
+    "Hypothetical example"
+   ],
+   "qid": "B15"
+  },
+  {
+   "n": "B16",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "To say that the median salary of a football player is $800,000 is to say that ______.",
+   "options": [
+    "no football player makes less than $800,000",
+    "more football players earn $800,000 than any other salary",
+    "when you list all the players' salaries in order, $800,000 is the middle salary",
+    "when you average all the salaries paid to major leaguers, the result is $800,000"
+   ],
+   "qid": "B16"
+  },
+  {
+   "n": "B17",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The ______ is the longest and most important part of the speech.",
+   "options": [
+    "body",
+    "blueprint",
+    "conclusion",
+    "introduction"
+   ],
+   "qid": "B17"
+  },
+  {
+   "n": "B18",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which objective of a good speech introduction is fulfilled by the following statement?\n\n\"Today I will explore the three important forms of intellectual property protection— Firstly, copyrights, next trademarks, and finally patents.\"",
+   "options": [
+    "Preview the body",
+    "Relate to the audience",
+    "Establish the speaker's goodwill",
+    "State the importance of the topic"
+   ],
+   "qid": "B18"
+  },
+  {
+   "n": "B19",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The use \"uh,\" \"er,\" \"um,\" and similar expressions in a public speech are referred to as ______.",
+   "options": [
+    "signposts",
+    "vocal fillers",
+    "intonations",
+    "vocalized pauses"
+   ],
+   "qid": "B19"
+  },
+  {
+   "n": "B20",
+   "section": "B",
+   "marks": 1,
+   "type": "mcq",
+   "text": "It is important to note that when selecting fonts for a visual aid you should usually use ______.",
+   "options": [
+    "italicized fonts",
+    "decorative fonts",
+    "no more than two fonts",
+    "a different font for each line"
+   ],
+   "qid": "B20"
+  },
+  {
+   "n": "C1",
+   "section": "C",
+   "marks": 10,
+   "text": "What is ethnocentrism? State THREE (3) ways on how a speaker can avoid ethnocentrism?",
+   "qid": "C1"
+  },
+  {
+   "n": "C2",
+   "section": "C",
+   "marks": 10,
+   "text": "In our communication-oriented age, listening is more important than ever. However, sometimes we tend to give in to distractions. Explain THREE (3) ways on how to become a better listener.",
+   "qid": "C2"
+  },
+  {
+   "n": "C3",
+   "section": "C",
+   "marks": 10,
+   "text": "Complete the outline for a speech on \" The advantages of pursuing higher education\" . Supply the title, general purpose, specific purpose, and main points for the speech .\n\nTitle :\nGeneral Purpose :\nSpecific Purpose :\nCentral Idea :\nMain Points :",
+   "qid": "C3"
+  },
+  {
+   "n": "C4",
+   "section": "C",
+   "marks": 10,
+   "text": "One of the ways speakers analyse audiences is by looking at demographic traits. Explain THREE (3) demographic traits of an audience that can affect your speech.",
+   "qid": "C4"
+  },
+  {
+   "n": "C5",
+   "section": "C",
+   "marks": 10,
+   "text": "The skillful use of supporting ideas makes the difference between a poor speech and a good one. Describe THREE (3) types of supporting materials that a speaker can use in his or her speech.",
+   "qid": "C5"
+  },
+  {
+   "n": "C6",
+   "section": "C",
+   "marks": 10,
+   "text": "A speech can be classified informative or persuasive. In your opinion, which speech is more challenging. Explain THREE (3) reasons why it is more challenging than the other.",
+   "qid": "C6"
+  }
+ ]
+}

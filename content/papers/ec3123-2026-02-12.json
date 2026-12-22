@@ -1,0 +1,239 @@
+{
+ "id": "ec3123-2026-02-12",
+ "subject": "ec3123",
+ "file": "EC3123 OSP.PDF",
+ "siteLabel": "12 February 2026",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, December 2025",
+ "course": "EC3123 (Operating Systems Principles)",
+ "date": "2026-02-12",
+ "time": "2.00PM – 5.00PM",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination December 2025' while the exam date is 12 February 2026; recorded as printed.",
+  "This paper rewords the questions of the 2 June 2025 paper."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Differentiate between a program and a process by explaining THREE (3) key differences.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 10,
+   "text": "Explain the FIVE (5) process states that occur during program execution.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 7,
+   "text": "Construct a process creation flow diagram, clearly labelling each stage and showing the sequence and relationship of system calls involved.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 2,
+   "text": "Define the term multithreading.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 4,
+   "text": "Explain the fundamental concepts of static memory allocation and dynamic memory allocation.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 8,
+   "text": "Using a suitable diagram, demonstrate how the swapping mechanism operates in memory management.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 8,
+   "text": "Using diagrams, demonstrate single-partition and multiple-partition memory allocation techniques in contiguous memory management.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "List FIVE (5) segments that make up a logical address space.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 5,
+   "text": "State the main objectives of I/O software.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 5,
+   "text": "List the layers that form the I/O software architecture.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 6,
+   "text": "Draw and label a single-bus architecture used in memory-mapped I/O.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "3(d)",
+   "marks": 7,
+   "text": "Draw and label a dual-bus memory architecture for memory-mapped I/O.",
+   "qid": "3(d)"
+  },
+  {
+   "n": "3(e)",
+   "marks": 2,
+   "text": "Provide TWO (2) examples of human-readable I/O devices.",
+   "qid": "3(e)"
+  },
+  {
+   "n": "4(a)(i)",
+   "marks": 2,
+   "text": "Write appropriate Linux commands to perform the following tasks: Create a directory named \"Computing\".",
+   "qid": "4(a)(i)"
+  },
+  {
+   "n": "4(a)(ii)",
+   "marks": 2,
+   "text": "Write appropriate Linux commands to perform the following tasks: Delete a non-empty directory named \"Department\".",
+   "qid": "4(a)(ii)"
+  },
+  {
+   "n": "4(b)(i)",
+   "marks": 8,
+   "text": "Using the information given in Table 1, answer the following: Write Linux commands to create all user groups listed.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "No.",
+     "Group Name",
+     "Group ID",
+     "Username",
+     "User ID"
+    ],
+    "rows": [
+     [
+      "1",
+      "Designer",
+      "3000",
+      "Jeff",
+      "3001"
+     ],
+     [
+      "2",
+      "Programmer",
+      "4000",
+      "Lim",
+      "4001"
+     ],
+     [
+      "3",
+      "Administrator",
+      "5000",
+      "Hamse",
+      "5001"
+     ],
+     [
+      "4",
+      "Administrator",
+      "5000",
+      "Remy",
+      "5002"
+     ],
+     [
+      "5",
+      "Finance",
+      "6000",
+      "Mary",
+      "6001"
+     ],
+     [
+      "6",
+      "Finance",
+      "6000",
+      "Nani",
+      "6002"
+     ]
+    ]
+   },
+   "qid": "4(b)(i)"
+  },
+  {
+   "n": "4(b)(ii)",
+   "marks": 12,
+   "text": "Using the information given in Table 1: Write Linux commands to create all user accounts listed.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "No.",
+     "Group Name",
+     "Group ID",
+     "Username",
+     "User ID"
+    ],
+    "rows": [
+     [
+      "1",
+      "Designer",
+      "3000",
+      "Jeff",
+      "3001"
+     ],
+     [
+      "2",
+      "Programmer",
+      "4000",
+      "Lim",
+      "4001"
+     ],
+     [
+      "3",
+      "Administrator",
+      "5000",
+      "Hamse",
+      "5001"
+     ],
+     [
+      "4",
+      "Administrator",
+      "5000",
+      "Remy",
+      "5002"
+     ],
+     [
+      "5",
+      "Finance",
+      "6000",
+      "Mary",
+      "6001"
+     ],
+     [
+      "6",
+      "Finance",
+      "6000",
+      "Nani",
+      "6002"
+     ]
+    ]
+   },
+   "qid": "4(b)(ii)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 1,
+   "text": "State the Linux command used to edit a file.",
+   "qid": "4(c)"
+  }
+ ]
+}

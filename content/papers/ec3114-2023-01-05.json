@@ -1,0 +1,138 @@
+{
+ "id": "ec3114-2023-01-05",
+ "subject": "ec3114",
+ "file": "EC3114-JAN_2023.PDF",
+ "siteLabel": "5 January 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, July 2022",
+ "course": "EC3114 (Software Modelling and Analysis)",
+ "date": "2023-01-05",
+ "time": "2.00 pm – 5.00 pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination July 2022' while the exam date is 5 January 2023; recorded as printed."
+ ],
+ "cases": {
+  "xyz": "Case Study: XYZ International Gastronomy Festival Tickets Selling System (for Question 3 and Question 4)\n\nXYZ International Gastronomy Festival is a famous foodie festival, held in every year. Since its first edition in 2017, it has gone through several major changes regarding its structure, length and location, but the tickets have always been sold in a traditional way: through two events agencies. The organizers decided to completely modernize the tickets selling system and created the following concept.\n\nFrom this year on, the tickets will be sold in two distinct ways: traditionally, i.e. by the one event agency and in electronic format directly on the festival website. All parties will have access to the same unique tickets database of the new system, to avoid double selling. Moreover, the system will have to be extended to support not only in Arabic language, but also in English, French and Italian. Since tickets will also be sold online, SecurePayment Inc. will be contracted to provide and ensure the security of the online payment service. The XYZ event manager will take care and negotiate all these details with the involved parties.\n\nAdditionally, upon arrival at the festival venue, each participant has to self-check in at a touch screen terminal, which scans the barcodes on his/her ticket and issues a bracelet with an electronic chip. This can be used to load money, such that whenever (s)he wants to purchase snacks or beverages, (s)he does not have to use cash anymore, thus reducing waiting times. This measure was initiated by the program manager and will be deployed by WristSolutions Inc. Lastly, according to the cantonal laws, the way the payment transactions are performed has to be audited by an external company at the end of the festival, since this is a public event."
+ },
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 4,
+   "text": "List FOUR (4) purposes of requirement engineering analysis.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 5,
+   "text": "State any FIVE (5) sections commonly found in software requirement specifications (SRS).",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 6,
+   "text": "Explain THREE (3) phases of requirement engineering.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 10,
+   "text": "Discuss the interview fact finding method in requirement engineering. Include the criteria during the interview and types of information uncovered in interview session.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 4,
+   "text": "Define the concept of data dictionary in software modeling and analysis.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 4,
+   "text": "Explain data structures in data dictionary.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 8,
+   "text": "Discuss the following object-orientation concepts:",
+   "items": [
+    "i. Encapsulation and Methods",
+    "ii. Classes."
+   ],
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 9,
+   "text": "Model a diagram to illustrate the difference between functional, structural, and behavioural models. Provide at least THREE (3) examples of types of diagrams for each model.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 8,
+   "case": "xyz",
+   "text": "List EIGHT (8) stakeholders of the new XYZ International Gastronomy Festival Tickets Selling System.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 10,
+   "case": "xyz",
+   "text": "Draw a context diagram of the new XYZ International Gastronomy Festival Tickets Selling System. Make sure you label the actors, the relationships between them as well as their relationships to the system.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)(i)",
+   "marks": 1,
+   "case": "xyz",
+   "text": "According to the case study, identify: ONE (1) goal.",
+   "qid": "3(c)(i)"
+  },
+  {
+   "n": "3(c)(ii)",
+   "marks": 3,
+   "case": "xyz",
+   "text": "According to the case study, identify: TWO (2) functional requirements.",
+   "qid": "3(c)(ii)"
+  },
+  {
+   "n": "3(c)(iii)",
+   "marks": 3,
+   "case": "xyz",
+   "text": "According to the case study, identify: TWO (2) non-functional requirements.",
+   "qid": "3(c)(iii)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 6,
+   "case": "xyz",
+   "text": "List any SIX (6) methods how you can gather further requirements that help you build the XYZ International Gastronomy Festival new tickets selling system.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 12,
+   "case": "xyz",
+   "text": "Refer to the methods that you have listed in Q4(a), choose any FOUR (4) and state:",
+   "items": [
+    "i. the reason for suggesting the method,",
+    "ii. who are the stakeholders, and",
+    "iii. how you would implement the method in practice for XYZ International Gastronomy Festival."
+   ],
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 7,
+   "case": "xyz",
+   "text": "Identify all the use cases in the XYZ International Gastronomy Festival case study and represent them in a UML use case diagram.",
+   "qid": "4(c)"
+  }
+ ]
+}

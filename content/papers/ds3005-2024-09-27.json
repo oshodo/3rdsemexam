@@ -1,0 +1,653 @@
+{
+ "id": "ds3005-2024-09-27",
+ "subject": "ds3005",
+ "file": "MPU3233(DS3005)-SEPT_2024.PDF",
+ "siteLabel": "27 September 2024",
+ "header": "BIT / BABHM — Final Examination, June 2024",
+ "course": "DS3005 / MPU3233 (Public Speaking)",
+ "date": "2024-09-27",
+ "time": "8 am – 11 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions.",
+  "Write your answers for Section A in the OMR form.",
+  "Write your answers for Section B and C in the Answer Booklet.",
+  "This examination paper is confidential. The questions must be answered individually.",
+  "Students are NOT PERMITTED to discuss or consult with other students or individuals."
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A — Answer all the questions by choosing the correct answer. Note your answers in the OMR form.",
+   "marks": 40
+  },
+  {
+   "id": "B",
+   "title": "Section B: Structured Questions — Answer ALL questions in this section. Write your answer in the Answer Booklet.",
+   "marks": 30
+  },
+  {
+   "id": "C",
+   "title": "Section C: Essay Question — Answer the question. Write your answer in the Answer Booklet.",
+   "marks": 30
+  }
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 2024' while the exam date is 27 September 2024; recorded as printed.",
+  "The Section A heading inside the paper says '(30 MARKS)' but the cover allocates 40 marks and there are 40 MCQs; 1 mark each (40) is used here.",
+  "A24 has no question stem beyond the scenario (the question about listening type is implied); preserved as printed."
+ ],
+ "questions": [
+  {
+   "n": "A1",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What is the primary difference between public speaking and a conversation?",
+   "options": [
+    "Public speaking involves a smaller audience.",
+    "Public speaking is more spontaneous and casual.",
+    "Public speaking requires more formal language and structure.",
+    "Public speaking has fluid and interactive roles for the listeners."
+   ],
+   "qid": "A1"
+  },
+  {
+   "n": "A2",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following is a characteristic of positive nervousness in public speaking?",
+   "options": [
+    "It leads to perfection in speech delivery.",
+    "It causes a speaker to avoid preparation.",
+    "It increases the likelihood of making mistakes.",
+    "It energizes the speaker and heightens awareness."
+   ],
+   "qid": "A2"
+  },
+  {
+   "n": "A3",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "If you are preparing a speech and want to avoid ethnocentrism, which of the following actions should you take?",
+   "options": [
+    "Use examples and references only from your culture.",
+    "Assume your audience shares the same cultural values as you.",
+    "Focus on your own perspective without considering audience feedback.",
+    "Adapt your message to consider the cultural backgrounds of your audience."
+   ],
+   "qid": "A3"
+  },
+  {
+   "n": "A4",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "During a speech, you notice that the audience seems confused by your use of a technical term. How should you apply your understanding of the frame of reference?",
+   "options": [
+    "Repeat the term louder for emphasis.",
+    "Provide a clear definition and relatable context for the term.",
+    "Change the speech topic entirely to avoid further confusion.",
+    "Give notes and handouts to the audience after the presentation."
+   ],
+   "qid": "A4"
+  },
+  {
+   "n": "A5",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "How can critical thinking be applied to enhance the effectiveness of your public speaking?",
+   "options": [
+    "By memorizing your speech word for word.",
+    "By concentrating information in a one-sided manner.",
+    "By rejecting audience feedback to maintain your original message.",
+    "By evaluating different perspectives and anticipating counterarguments."
+   ],
+   "qid": "A5"
+  },
+  {
+   "n": "A6",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What is the primary focus of ethics in public speaking?",
+   "options": [
+    "Addressing issues of right and wrong in human affairs.",
+    "Determining the most accurate and persuasive argument.",
+    "Balancing the length of the speech with audience's attention span.",
+    "Ensuring the use of complex concepts and theories to impress the audience."
+   ],
+   "qid": "A6"
+  },
+  {
+   "n": "A7",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following best describes 'incremental plagiarism'?",
+   "options": [
+    "Copying an entire speech from one source.",
+    "Forgetting to cite a few borrowed phrases or ideas.",
+    "Presenting your own ideas as someone else's ideas.",
+    "Taking parts of a speech from multiple sources without giving credit."
+   ],
+   "qid": "A7"
+  },
+  {
+   "n": "A8",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "During a presentation, a speaker uses a derogatory term to describe a group of people. According to ethical public speaking practices, what is this an example of?",
+   "options": [
+    "Name-calling.",
+    "Ethical debate.",
+    "Effective persuasion.",
+    "Ethical communication."
+   ],
+   "qid": "A8"
+  },
+  {
+   "n": "A9",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "During a company's global diversity training session, the trainer emphasizes the superiority of their own culture, often comparing it to other cultures in a way that portrays them as inferior or less advanced. What ethical issue is the trainer demonstrating in their approach?",
+   "options": [
+    "Pluralism",
+    "Chauvinism",
+    "Ethnocentrism",
+    "Cultural relativism"
+   ],
+   "qid": "A9"
+  },
+  {
+   "n": "A10",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following speech topics is most likely to lead to gender bias?",
+   "options": [
+    "The Benefits of Remote Work",
+    "The Impact of Social Media on Youth",
+    "The Influence of Technology on Education",
+    "The Reasons Why Women Are Better Leaders"
+   ],
+   "qid": "A10"
+  },
+  {
+   "n": "A11",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following is a technique to grab the audience's attention at the beginning of a speech?",
+   "options": [
+    "Using a startling fact or anecdote.",
+    "Starting with an extensive introduction.",
+    "Using sophisticated technical language.",
+    "Conclude the points earlier for better understanding."
+   ],
+   "qid": "A11"
+  },
+  {
+   "n": "A12",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "As a teacher, Ms. Farida speaks about academic matters to many groups such as students, parents and management teams. How should she tailor her message for different audiences?",
+   "options": [
+    "By relying on visual aids only to minimise confusion.",
+    "By including extensive statistical data to strengthen her points.",
+    "By using the same script for every audience to standardise the content.",
+    "By adjusting the content and presentation style to match the audience's needs."
+   ],
+   "qid": "A12"
+  },
+  {
+   "n": "A13",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which specific purpose statement is most appropriate for a persuasive speech about school uniforms?",
+   "options": [
+    "To brainstorm on various types of school uniforms.",
+    "To discuss ways to implement school uniforms in learning institutions.",
+    "To inform my audience about the advantages and disadvantages school uniforms.",
+    "To persuade my audience that school uniforms should be mandatory in all schools."
+   ],
+   "qid": "A13"
+  },
+  {
+   "n": "A14",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "If your speech topic is \"The Negative Effects of Video Game Addiction on Teenagers,\" what would you include in the conclusion of your speech?\n\ni. Provide a brief summary.\nii. Introduce new point on the history of video game.\niii. Restate the negatives effects of video game addiction.\niv. Suggest ways to balance video gaming and other activities.",
+   "options": [
+    "i, ii and iii",
+    "i, iii and iv",
+    "ii, iii and iv",
+    "All of the above"
+   ],
+   "qid": "A14"
+  },
+  {
+   "n": "A15",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "During audience analysis, which factors should be considered when preparing a speech?",
+   "options": [
+    "Time and weather conditions",
+    "The venue and logistic details",
+    "The speaker's personal preference",
+    "Age, gender, culture, and field of work"
+   ],
+   "qid": "A15"
+  },
+  {
+   "n": "A16",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Analyse the following introduction and identify the most effective element for grabbing audience attention:\n\n\"Have you ever wondered what happens when the boundaries between our real lives and the digital world start to fade away?\"",
+   "options": [
+    "Personal anecdote",
+    "Rhetorical question",
+    "Startling statistical data",
+    "Vivid and imaginative language"
+   ],
+   "qid": "A16"
+  },
+  {
+   "n": "A17",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Luis Rivera is a veteran police officer with over 20 years of experience in the local police department, specializing in anti-crime initiatives. He frequently gives presentations to various community groups, aiming to promote safety and awareness. When Luis Rivera presents to neighborhood watch groups, he thanks them for their service and gives pointers on spotting suspicious activities. Which audience analysis principle is he applying?",
+   "options": [
+    "Concentrating on the gender.",
+    "Using humour to create credibility.",
+    "Presenting out of context information.",
+    "Focusing on the audience's role and interests."
+   ],
+   "qid": "A17"
+  },
+  {
+   "n": "A18",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following is not relevant for a persuasive speech?",
+   "options": [
+    "To urge cities to make recycling mandatory.",
+    "To explain the history of the Roman Empire.",
+    "To persuade people to adopt a plant-based diet.",
+    "To ask schools to implement mental health programs."
+   ],
+   "qid": "A18"
+  },
+  {
+   "n": "A19",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "A speaker claims that \"Aromatherapy cures all stress-related illnesses,\" but provides no evidence or credible sources. What should the speaker do to strengthen the argument?",
+   "options": [
+    "Use personal anecdotes to support the claim",
+    "Use emotional language to persuade the audience",
+    "Repeat the claim multiple times to make it more convincing",
+    "Include statistics, research, and expert testimony to back up the claim"
+   ],
+   "qid": "A19"
+  },
+  {
+   "n": "A20",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "These main ideas are arranged according to which organisation?\n\nTopic: \"The Evolution of the Automobile: From Invention to Innovation\"\n\nMain Idea 1: Invention of the First Automobile (Late 1800s)\nMain Idea 2: Introduction of Mass Production Techniques (Early 1900s)\nMain Idea 3: Development of Modern Electric Vehicles (21st Century)",
+   "options": [
+    "Spatial",
+    "Topical",
+    "Cause-effect",
+    "Chronological"
+   ],
+   "qid": "A20"
+  },
+  {
+   "n": "A21",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "These main ideas are arranged according to which organisation?\n\nTopic: \"Exploring the Historic Treasures of Kathmandu Durbar Square\"\n\nMain Idea 1: The Main Entrance and Hanuman Dhoka Palace\nMain Idea 2: The Taleju Temple and Kumari Ghar (Living Goddess' House)\nMain Idea 3: The Kasthamandap and Nearby Shrines",
+   "options": [
+    "Spatial",
+    "Topical",
+    "Cause-effect",
+    "Chronological"
+   ],
+   "qid": "A21"
+  },
+  {
+   "n": "A22",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following ideas requires statistical supporting details?",
+   "options": [
+    "The aesthetic design of vintage cars",
+    "The emotional impact of a favourite car model",
+    "The historical significance of the first automobile",
+    "The decrease in car accidents due to new technology"
+   ],
+   "qid": "A22"
+  },
+  {
+   "n": "A23",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which type of listening involves evaluating the content of the message to decide if the information is valid?",
+   "options": [
+    "Critical Listening",
+    "Empathic Listening",
+    "Appreciative Listening",
+    "Comprehensive Listening"
+   ],
+   "qid": "A23"
+  },
+  {
+   "n": "A24",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Jenna feels overwhelmed by her workload and shares her feelings with Lakhsmi. Lakhsmi listens carefully, offers understanding, and shows support without interrupting or giving advice.",
+   "options": [
+    "Critical Listening",
+    "Empathic Listening",
+    "Appreciative Listening",
+    "Comprehensive Listening"
+   ],
+   "qid": "A24"
+  },
+  {
+   "n": "A25",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following is the correct arrangement of Monroe's Motivated Sequence for a persuasive speech?",
+   "options": [
+    "Need, Attention, Satisfaction, Action, Visualization",
+    "Attention, Need, Satisfaction, Visualization, Action",
+    "Attention, Satisfaction, Visualization, Need, Action",
+    "Visualization, Need, Attention, Action, Satisfaction"
+   ],
+   "qid": "A25"
+  },
+  {
+   "n": "A26",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Ali is preparing a speech to persuade his friend to donate blood. Choose the correct example of the Satisfaction stage of Monroe's Motivated Sequence.",
+   "options": [
+    "\"Imagine how many lives you could save by donating blood.\"",
+    "\"Each time you donate blood, you can help save up to three lives.\"",
+    "\"Every day, thousands of people need blood transfusions to survive.\"",
+    "\"Please go to the nearest blood donation centre today to make a difference.\""
+   ],
+   "qid": "A26"
+  },
+  {
+   "n": "A27",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Sarah wants to prepare an outline for her upcoming speech for a group of kindergarten children. The specific purpose of her speech is: \"To inform my audience about nuclear technology.\"\nUnfortunately, Sarah doesn't realise that there is a problem with the topic. Why is her topic flawed?",
+   "options": [
+    "Very broad and general",
+    "Too complex and advanced",
+    "Not suitable for an informative speech",
+    "Difficult to support with statistical data"
+   ],
+   "qid": "A27"
+  },
+  {
+   "n": "A28",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Identify the speech topic that may not be ethical.",
+   "options": [
+    "Deforestation and Its Impact on Ecosystems",
+    "The Benefits of Composting in a Suburban Community",
+    "Unethical Business Practices: Case Studies of Fraudulent Companies",
+    "The Art of Persuasion: Practical Techniques for Manipulating People's Mind"
+   ],
+   "qid": "A28"
+  },
+  {
+   "n": "A29",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following are effective forms of supporting materials for a speech about pollution?\n\ni. Random claims from social media about causes of pollutions.\nii. Expert testimony about economic activities affected by pollution.\niii. Statistical data on the prevalence of pollution in developed countries.\niv. List of specific strategies from environmentalist on how to curb pollution.",
+   "options": [
+    "i, ii and iii",
+    "i, ii and iv",
+    "ii, iii and iv",
+    "All of the above"
+   ],
+   "qid": "A29"
+  },
+  {
+   "n": "A30",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What is the main benefit of including statistics in a speech?",
+   "options": [
+    "To provide quotes by authorities.",
+    "To make the speech more entertaining.",
+    "To provide description and numerical evidence.",
+    "To enhance emotional appeal and engagement."
+   ],
+   "qid": "A30"
+  },
+  {
+   "n": "A31",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The concept of ______ is the belief that one's own ethnic or cultural group is superior to all others. It is not appropriate for listeners or speakers to use this during speeches.",
+   "options": [
+    "Plagiarism",
+    "Egocentrism",
+    "Ethnocentrism",
+    "Authoritarianism"
+   ],
+   "qid": "A31"
+  },
+  {
+   "n": "A32",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following is an example of a 'Hasty Generalization' fallacy?",
+   "options": [
+    "Dismissing an argument by attacking the speaker's character.",
+    "Believing that a new diet must be effective because it's the latest trend.",
+    "Arguing that a proposal should be accepted because it's what everyone is doing.",
+    "Assuming all politicians are corrupt because a few have been involved in scandals."
+   ],
+   "qid": "A32"
+  },
+  {
+   "n": "A33",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What does 'Pathos' refer to in methods of persuasion?",
+   "options": [
+    "The use of humour to engage the audience.",
+    "The logical appeal through facts and statistics.",
+    "The ethical appeal to the speaker's credibility.",
+    "The emotional appeal to the audience's feelings."
+   ],
+   "qid": "A33"
+  },
+  {
+   "n": "A34",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "If you say, \"Everyone is doing it, so it must be good,\" which fallacy are you committing?",
+   "options": [
+    "False Cause",
+    "Bandwagon",
+    "Red Herring",
+    "Appeal to Novelty"
+   ],
+   "qid": "A34"
+  },
+  {
+   "n": "A35",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Identify the fallacy:\n\n\"Our family has always celebrated holidays this way, so we shouldn't change.\"",
+   "options": [
+    "False Cause",
+    "Ad Hominem",
+    "Slippery Slope",
+    "Appeal to Tradition"
+   ],
+   "qid": "A35"
+  },
+  {
+   "n": "A36",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the examples below represents an ad hominem fallacy?",
+   "options": [
+    "I don't think we should consider Selma's suggestion for the agriculture development project because she is obese and clumsy.",
+    "The CEO proposed a new strategy for cost-cutting, but everyone knows he is bad with preparing budgets, so we should ignore his ideas.",
+    "Benjamin claims that we should reduce military spending, but he is not an expert in national military defense. So, I doubt his words on this matter.",
+    "The research concludes that climate change is real, but the researcher is known to support heavy industry and factory activities, so we can't trust the findings."
+   ],
+   "qid": "A36"
+  },
+  {
+   "n": "A37",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Navin includes this information in his speech about diabetes:\n\"According to the National Institute of Health, regular exercise can reduce the risk of heart disease by 40%. Additionally, a study from Harvard University showed that individuals who engage in at least 30 minutes of physical activity daily have a 25% lower risk of developing Type 2 diabetes. Therefore, maintaining a regular exercise routine is crucial for long-term health.\"\nWhat is the method of persuasion used in the example provided?",
+   "options": [
+    "Ethos",
+    "Logos",
+    "Pathos",
+    "Kronos"
+   ],
+   "qid": "A37"
+  },
+  {
+   "n": "A38",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What error in reasoning is exemplified in the following statement?\n\"If we allow citizens to own firearms for self-defense, it will cause a society full of violence, chaos, and anarchy. Children will use guns! In the end, everybody dies!\"",
+   "options": [
+    "False Cause",
+    "Slippery Slope",
+    "Appeal To Tradition",
+    "Hasty Generalization"
+   ],
+   "qid": "A38"
+  },
+  {
+   "n": "A39",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What does 'Ethos' in persuasion speech focus on?",
+   "options": [
+    "The appeal to novelty or modernity",
+    "Emotional engagement of the audience",
+    "The logical consistency of the argument",
+    "The credibility and trustworthiness of the speaker"
+   ],
+   "qid": "A39"
+  },
+  {
+   "n": "A40",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Major Premise: All students must submit their assignments on time.\nMinor Premise: Emily is a student.\nConclusion: Therefore, Emily must submit her assignments on time.\nWhat type of reasoning is used in the example provided?",
+   "options": [
+    "Inductive",
+    "Deductive",
+    "Abductive",
+    "Argumentative"
+   ],
+   "qid": "A40"
+  },
+  {
+   "n": "B1(a)",
+   "section": "B",
+   "marks": 4,
+   "text": "Many good speakers have utilized visual aids in their speech as they are necessary in public speaking. These visual aids give a positive impact in a speech. Describe TWO (2) advantages of using visual aids when you give a speech.",
+   "qid": "B1(a)"
+  },
+  {
+   "n": "B1(b)",
+   "section": "B",
+   "marks": 6,
+   "text": "You are to give a speech on \"How Artificial Intelligence is Enhancing Learning\". Provide TWO (2) specific visual aids for this topic. Explain how they will help to make the audience understand your point.",
+   "qid": "B1(b)"
+  },
+  {
+   "n": "B2(a)",
+   "section": "B",
+   "marks": 4,
+   "text": "The introduction of a speech has several important components, namely Attention Getter, Credibility and Goodwill. Provide TWO (2) reasons for creating Credibility and Goodwill in public speaking. Briefly explain each reason.",
+   "qid": "B2(a)"
+  },
+  {
+   "n": "B2(b)",
+   "section": "B",
+   "marks": 6,
+   "text": "You are to give a speech entitled \"Benefits of Exercise for Your Health\". Suggest TWO (2) attention getters which are relevant to the topic. Explain how they will help to make audience understand your point",
+   "qid": "B2(b)"
+  },
+  {
+   "n": "B3(a)",
+   "section": "B",
+   "marks": 3,
+   "text": "Ethos, Logos, and Pathos, the pillars of persuasive communication, serve as crucial tools for speakers to create compelling arguments that resonate with listeners. Define the concepts of Ethos, Logos, and Pathos in the context of a persuasive speech.",
+   "qid": "B3(a)"
+  },
+  {
+   "n": "B3(b)",
+   "section": "B",
+   "marks": 7,
+   "text": "Explain how Ethos, Logos, and Pathos can be used in a persuasive speech entitled \"We Must Ban Single-Use Plastics to Protect Our Oceans\".",
+   "qid": "B3(b)"
+  },
+  {
+   "n": "C1",
+   "section": "C",
+   "marks": 30,
+   "text": "You are a president of a club in your university. The club is planning a campaign to encourage students' involvement in cleaning local parks and streets. You are given the task of persuading students to join this campaign.\n\nCreate a suitable campaign and write AN OUTLINE for your persuasive speech. DO NOT WRITE AN ESSAY. Use the guideline below.\n\nTopic : ________ (1 MARK)\nSpecific Purpose : ________ (1 MARK)\nA INTRODUCTION\nAttention getter : (Explain the strategy of your attention getter) (2 MARKS)\nCredibility : (Explain the strategy to create credibility in your speech) (2 MARKS)\nGoodwill : (Explain the strategy to create goodwill in your speech) (2 MARKS)\nThesis Statement : ________ (1 MARK)\nB BODY\nNeed : i. (main idea) ii. (supporting details, explanation) iii. (specific or relatable examples) (4 MARKS)\nSolution : i. (main idea) ii. (supporting details, explanation) iii. (specific or relatable examples) (4 MARKS)\nVisualization : i. (main idea) ii. (supporting details, explanation) iii. (specific or relatable examples) (4 MARKS)\nC CONCLUSION\nRestatement of thesis statement : ________ (1 MARK)\nCall to action : ________ (2 MARKS)\nLanguage (grammar, vocabulary, format, coherence) (6 MARKS)\nTOTAL (30 MARKS)",
+   "qid": "C1"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ec3114-2026-02-18",
+ "subject": "ec3114",
+ "file": "EC3114 SMA.PDF",
+ "siteLabel": "18 February 2026",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, December 2025",
+ "course": "EC3114 (Software Modelling and Analysis)",
+ "date": "2026-02-18",
+ "time": "8.00 am – 11.00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination December 2025' while the exam date is 18 February 2026; recorded as printed."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 8,
+   "text": "Analyze the techniques used for requirement elicitation. Which technique would be most effective for a system that interacts with a wide range of users? Justify your answer.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 5,
+   "text": "Differentiate between functional, non-functional requirements, and constraints. Provide examples of each from a hospital management system.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 12,
+   "text": "Discuss the deliverables of each phase of the SDLC. Which phase do you consider most critical for success and why?",
+   "qid": "1(c)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 5,
+   "text": "One of the tools to support modelling in functional requirements is Use Case Diagram. Explain how Use Case Diagrams support functional requirement analysis.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 5,
+   "text": "Define a sequence diagram and explain how it differs from a collaboration diagram.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 10,
+   "text": "Explain the steps in the requirements gathering process and discuss why collecting accurate requirements early in software development is essential.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "Discuss the role of screen prototypes in validating system design with stakeholders.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3",
+   "marks": 25,
+   "text": "You are tasked with designing a class diagram for a simple Online Shopping System. The system should include functionalities for managing products, customers, and orders. Your class diagram should include at least three classes, with attributes, methods, and relationships clearly defined. Provide explanations for your design choices and any assumptions you make.",
+   "qid": "3"
+  },
+  {
+   "n": "4",
+   "marks": 25,
+   "text": "Create an activity diagram to model the process of online food ordering on a restaurant platform. The process should include activities such as browsing the menu, selecting items, adding them to the cart, placing an order, payment processing, and order confirmation. Clearly label all activities, decision points, and control flows. Additionally, explain how this activity diagram can help in optimizing the platform's efficiency and user satisfaction.",
+   "qid": "4"
+  }
+ ]
+}

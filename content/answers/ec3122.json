@@ -1,0 +1,396 @@
+{
+ "ec3122-2023-01-03#1(a)": {
+  "answer": "1. Text\n2. Images / graphics\n3. Audio (sound)\n4. Video\n*(also Animation)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#1(b)": {
+  "answer": "**HTTPS (HyperText Transfer Protocol Secure)** is the secure version of HTTP in which communication between the browser and the web server is **encrypted using TLS/SSL**. It protects data confidentiality and integrity and authenticates the website through a digital certificate. It uses port 443 by default.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#1(c)": {
+  "answer": "- **Entertainment websites** use video streaming (films, trailers, music videos), audio (music streaming, podcasts), animation and interactive games to engage visitors, plus rich graphics for promotion of events and artists.\n- **Fine-arts websites** use high-resolution images and virtual galleries to display artworks, 360° virtual tours of museums, zoomable images, audio guides and video documentaries about artists; animation and interactive timelines present art history.\n- Multimedia allows interactive experiences (e.g. online exhibitions, ticket booking with seat maps), which attract and retain users, and lets artists and entertainers reach a global audience.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#1(d)": {
+  "answer": "1. **Improves user engagement and attention** – images, video, audio and animation make websites more attractive and interesting than text alone, so visitors stay longer.\n2. **Better communication and understanding** – complex information (e.g. how a product works) is explained more clearly with video, diagrams and animation; it suits different learning styles.\n3. **Interactivity** – users can control and interact with content (games, quizzes, 360° views, clickable demos), giving a richer experience.\n4. **Effective marketing and branding** – promotional videos, product galleries and animated banners strengthen brand image and increase sales/conversion.\n\n*(Other advantages: accessibility through captions/audio alternatives, reaching global audiences.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#1(e)": {
+  "answer": "**Universal design** means designing websites so they can be used by **all people, to the greatest extent possible, regardless of ability, age, device or situation**, without needing special adaptation.\n\nFor web developers this means:\n- Following accessibility standards such as **WCAG** (perceivable, operable, understandable, robust).\n- Providing **text alternatives** (alt text, captions, transcripts) for images, audio and video.\n- Supporting **keyboard navigation** and screen readers with semantic HTML.\n- Using sufficient **colour contrast**, resizable text and clear, consistent layouts.\n- Building **responsive designs** that work on any screen size and browser.\nUniversal design benefits everyone, not only users with disabilities.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#2(a)": {
+  "answer": "Five common web design mistakes (several from Jakob Nielsen's lists):\n\n1. Poor or missing **search** function.\n2. **Bad navigation** – users cannot tell where they are or how to find information.\n3. **Cluttered pages / too much text** – difficult to scan; important content hidden.\n4. **Slow loading** pages caused by large images or unnecessary multimedia.\n5. **Non-standard links** – links that do not look clickable or do not change colour when visited; opening new windows unexpectedly.\n\n*(Also: not responsive on mobile, poor colour contrast, outdated content, pop-ups.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#2(b)": {
+  "answer": "1. Web pages written in **HTML** are stored on **web servers** and each has a unique address (**URL**).\n2. The user types a URL or clicks a **hyperlink** in a **web browser** (client).\n3. The browser uses **DNS** to translate the domain name into the server's IP address.\n4. The browser sends an **HTTP/HTTPS request** to the web server over the Internet.\n5. The server finds (or generates) the requested page and sends it back in an **HTTP response**.\n6. The browser interprets the HTML, CSS and JavaScript and **displays the page**; hyperlinks connect pages into a global \"web\" of information.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#2(c)": {
+  "answer": "Factors determined by the audience type:\n\n1. **Content and language** – the vocabulary, tone and depth of information must match the audience's age, education and knowledge (e.g. simple language for children, technical detail for engineers).\n2. **Visual design (layout, colours, fonts)** – a youth audience may like bold colours and animation; a corporate audience needs a clean, professional look; older users need larger fonts and high contrast.\n3. **Navigation and usability** – novice users need simple, obvious navigation and guidance; expert users may want shortcuts and advanced search.\n4. **Technology / devices and connection speed** – the audience's typical devices (mobile vs desktop), browsers and bandwidth determine page size, use of multimedia and responsive design.\n\n*(Also: accessibility needs and cultural factors.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#2(d)": {
+  "answer": "1. **Enter URL / click link** – the user requests a page, e.g. `https://www.example.com/index.html`.\n2. **DNS lookup** – the browser resolves the domain name to an IP address (using cache or DNS servers).\n3. **Connection** – the browser opens a TCP connection to the server (and a TLS handshake for HTTPS).\n4. **HTTP request** – the browser sends a request such as `GET /index.html`.\n5. **Server response** – the server returns a status code (e.g. 200 OK) and the HTML document.\n6. **Parsing HTML** – the browser builds the **DOM** tree; it finds linked resources (CSS, JavaScript, images) and requests each of them.\n7. **CSS and rendering** – CSS is parsed into the CSSOM; DOM + CSSOM form the render tree; the browser calculates **layout** and **paints** pixels on screen.\n8. **JavaScript execution** – scripts run and may modify the page dynamically; the page becomes interactive.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#3(a)": {
+  "answer": "Expected browser output:\n\nUse the TH element to define table headers.\n\n| **Firstname** | **Lastname** | **Age** |\n|:---:|:---:|:---:|\n| Jill | Smith | 50 |\n| Eve | Jackson | 94 |\n\nNotes for drawing: the paragraph appears first; the table spans the full page width (`width:100%`); header cells (`<th>`) are **bold and centred** by default; data cells are left-aligned; there are no visible borders unless a border style is set.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#3(b)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<body>\n  <h2>A Description List</h2>\n  <dl>\n    <dt>Mocha</dt>\n    <dd>- Hot Drink (Large)</dd>\n    <dt>Milo</dt>\n    <dd>- Cold Drink (Medium)</dd>\n  </dl>\n</body>\n</html>\n```\n`<dl>` defines the description list, `<dt>` the term and `<dd>` its description (indented by the browser).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#3(c)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Ilam</title>\n</head>\n<body>\n  <p>Ilam is a small hilly district in Province 1 that has pristine landscape of sloped tea gardens and lush green forests.</p>\n\n  <p>The best seasons to travel are during Autumn and Spring.</p>\n\n  <p>There are direct flights from Kathmandu to Biratnagar and Bhadrapur. It takes 5 hours of drive from Biratnagar while its much shorter from Bhadrapur.</p>\n</body>\n</html>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#3(d)": {
+  "answer": "```html\n<!-- i. colour blue -->\n<p style=\"color:blue;\">This is paragraph</p>\n\n<!-- ii. text size 50 pixels -->\n<p style=\"font-size:50px;\">This is paragraph</p>\n\n<!-- iii. centre align -->\n<p style=\"text-align:center;\">This is paragraph</p>\n\n<!-- iv. open link in a new window -->\n<a href=\"https://www.example.com\" target=\"_blank\">Visit site</a>\n\n<!-- v. image 250 px wide, 400 px tall -->\n<img src=\"image.jpg\" width=\"250\" height=\"400\" alt=\"Image\">\n<!-- or style=\"width:250px; height:400px;\" -->\n\n<!-- vi. display smiley.gif -->\n<img src=\"smiley.gif\" alt=\"Smiley face\">\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#4(a)": {
+  "answer": "**i.** `document.getElementById(\"demo\").innerHTML = \"Hello Malaysia and Nepal\";`\nFinds the HTML element whose `id` is `demo` and replaces its content with the text *Hello Malaysia and Nepal* – a common way to change page content dynamically through the DOM.\n\n**ii.** `<script src=\"https://www.nilai.edu.my/js/myPage.js\"></script>`\nLoads an **external JavaScript file** using an **absolute (full) URL** from another web address; the browser downloads and runs `myPage.js`.\n\n**iii.** `<script src=\"/js/myPage.js\"></script>`\nLoads an external JavaScript file using a **relative path** (from the root of the current website, in the `js` folder).\n\n**iv.** `<button onclick=\"window.print()\">Print this page</button>`\nCreates a button labelled *Print this page*; when clicked, the `onclick` event calls `window.print()`, which opens the browser's print dialog for the current page.\n\n**v.** `const cars = [\"Kia\", \"Proton\", \"Perodua\"];`\nDeclares a **constant array** named `cars` containing three strings. `const` means the variable cannot be reassigned (although array elements can still be changed); elements are accessed by index, e.g. `cars[0]` is \"Kia\".",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#4(b)(i)": {
+  "answer": "*The figure shows a form element; it is written in HTML and can be created with JavaScript.*\n\n```html\n<button id=\"btn\" onclick=\"alert('Button pushed!')\">Push Me</button>\n```\nor, creating it with JavaScript:\n```html\n<script>\n  const btn = document.createElement(\"button\");\n  btn.textContent = \"Push Me\";\n  btn.onclick = function () { alert(\"Button pushed!\"); };\n  document.body.appendChild(btn);\n</script>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#4(b)(ii)": {
+  "answer": "```html\n<form>\n  <label for=\"email\">Email Address:</label><br>\n  <input type=\"email\" id=\"email\" name=\"email\">\n</form>\n```\nor with JavaScript:\n```html\n<script>\n  const label = document.createElement(\"label\");\n  label.textContent = \"Email Address:\";\n  const input = document.createElement(\"input\");\n  input.type = \"email\";\n  input.id = \"email\";\n  document.body.append(label, document.createElement(\"br\"), input);\n</script>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#4(b)(iii)": {
+  "answer": "```html\n<form>\n  <p>Things You liked:</p>\n  <input type=\"checkbox\" id=\"c1\" name=\"liked\" value=\"design\">\n  <label for=\"c1\">Site design</label><br>\n  <input type=\"checkbox\" id=\"c2\" name=\"liked\" value=\"links\">\n  <label for=\"c2\">Links</label><br>\n  <input type=\"checkbox\" id=\"c3\" name=\"liked\" value=\"ease\" checked>\n  <label for=\"c3\">Ease of Use</label><br>\n  <input type=\"checkbox\" id=\"c4\" name=\"liked\" value=\"images\">\n  <label for=\"c4\">Images</label><br>\n  <input type=\"checkbox\" id=\"c5\" name=\"liked\" value=\"source\">\n  <label for=\"c5\">Source Code</label>\n</form>\n```\nJavaScript alternative:\n```html\n<div id=\"likes\"><p>Things You liked:</p></div>\n<script>\n  const items = [\"Site design\", \"Links\", \"Ease of Use\", \"Images\", \"Source Code\"];\n  const box = document.getElementById(\"likes\");\n  items.forEach(function (text) {\n    const cb = document.createElement(\"input\");\n    cb.type = \"checkbox\";\n    cb.value = text;\n    if (text === \"Ease of Use\") cb.checked = true;   // pre-ticked as in Figure 7\n    const lbl = document.createElement(\"label\");\n    lbl.textContent = \" \" + text;\n    box.append(cb, lbl, document.createElement(\"br\"));\n  });\n</script>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-01-03#4(c)": {
+  "answer": "*The question says \"CSS\", but the tasks are JavaScript; they are answered in JavaScript.*\n\n```javascript\n// i.\nvar carName = \"Perodua\";\n\n// ii.\nvar x = 500;\n\n// iii.\nalert(10 / 2);          // shows 5\n\n// iv.\nfunction myFunction() {\n  // statements\n}\n\n// v.\nvar d = new Date();\nalert(d);               // shows current date and time\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#1(a)": {
+  "answer": "**Multimedia** is the combination of two or more media types – **text, images/graphics, audio, video and animation** – integrated and presented through a computer or digital device, usually with **interactivity** that lets the user control what is presented and when.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#1(b)": {
+  "answer": "1. **Multiple media integration** – combines text, graphics, audio, video and animation in one application.\n2. **Computer-controlled (digital)** – all media are digitally represented, stored and processed by computer.\n3. **Interactivity** – users can control navigation and content (clicking, choosing, responding).\n4. **Integrated and synchronised presentation** – media are coordinated in time (e.g. narration synchronised with animation).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#1(c)": {
+  "answer": "**Creative industries**\n- Film, animation and visual effects production; music production; game development.\n- Advertising and digital marketing – video ads, interactive banners, social-media content.\n- Graphic design, digital art, virtual/augmented reality experiences, virtual museum tours.\n\n**Education**\n- E-learning platforms and MOOCs with video lectures, animations and quizzes.\n- Interactive simulations and virtual labs (e.g. chemistry experiments) that students can explore safely.\n- Educational games and multimedia presentations that support different learning styles and distance learning.\n\n**Industry (business and manufacturing)**\n- Training and safety simulations (e.g. flight simulators, machine-operation training).\n- Product demonstrations, virtual prototypes and 3D design (CAD) presentations.\n- Corporate presentations, video conferencing, kiosks and interactive catalogues for marketing and customer support.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#1(d)": {
+  "answer": "1. **Expensive hardware and software** – high-performance computers, cameras, audio equipment and licensed authoring/editing software (e.g. Adobe, 3D tools) are costly.\n2. **Skilled, multidisciplinary team** – projects require designers, animators, video editors, sound engineers, programmers and content experts, whose combined salaries are high.\n3. **Time-consuming production and content rights** – creating, editing and testing media (especially video, 3D animation) takes many hours; licensing music, images and footage, and paying actors/voice talent adds further cost.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#2(a)": {
+  "answer": "An **HTML document** is a plain-text file (extension `.html` or `.htm`) written in **HyperText Markup Language** that defines the **structure and content of a web page**. It is made of **elements** marked by **tags** (e.g. `<p>…</p>`), which may have **attributes** (e.g. `href`, `src`).\n\nBasic structure:\n```html\n<!DOCTYPE html>          <!-- declares HTML5 document type -->\n<html>                   <!-- root element -->\n  <head>                 <!-- metadata: title, links to CSS, scripts -->\n    <title>My Page</title>\n  </head>\n  <body>                 <!-- visible content -->\n    <h1>Heading</h1>\n    <p>Paragraph</p>\n  </body>\n</html>\n```\nBrowsers read the HTML document and render it; CSS styles its appearance and JavaScript adds behaviour. Hyperlinks connect HTML documents into the World Wide Web.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#2(b)": {
+  "answer": "Browser independence means the website works and looks consistent in all major browsers (Chrome, Firefox, Safari, Edge) and devices.\n\n1. **Follow web standards** – write valid HTML5/CSS3 according to W3C standards and validate the code; avoid browser-specific (proprietary) tags.\n2. **Cross-browser testing** – test the site in different browsers, versions and operating systems, including mobile browsers.\n3. **Use CSS resets/normalise and vendor prefixes where needed** – reduce default-style differences between browsers; use feature detection (e.g. Modernizr) and fallbacks for unsupported features.\n4. **Responsive design and flexible layouts** – use relative units, flexible grids and media queries so pages adapt to different screen sizes and resolutions.\n\n*(Also: avoid plug-ins such as Flash; use web-safe fonts or web fonts with fallbacks; progressive enhancement / graceful degradation.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#2(c)": {
+  "answer": "- **Robust** – content should be written with standard, valid code so that it can be interpreted reliably by a wide variety of user agents (browsers, mobile devices and assistive technologies such as screen readers), now and in the future.\n- **Accessible** – content should be usable by everyone, including people with disabilities: alternative text for images, captions for video, keyboard navigation, sufficient colour contrast, clear structure (WCAG guidelines).\n- **Compatible** – content should display and function correctly across different browsers, operating systems, devices and screen sizes (cross-browser and responsive design).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#2(d)": {
+  "answer": "1. **Information and research** – the web gives instant access to a huge amount of information: news, education resources, product reviews, health information, search engines and online encyclopaedias.\n2. **Communication and social interaction** – people use email, social networks, messaging and video calls to keep in touch, share content and collaborate.\n\n*(Other valid reasons: online shopping and banking, entertainment (streaming, games), online learning, work and business.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#3(a)": {
+  "answer": "| Element | Description |\n|---|---|\n| `<!DOCTYPE html>` | Declaration telling the browser the document is HTML5 |\n| `<html>` | Root element that contains the whole page |\n| `<head>` | Contains meta-information about the page (not displayed) |\n| `<title>` | Sets the page title shown in the browser tab/title bar (\"Page Title\") |\n| `<body>` | Contains all the visible page content |\n| `<h1>` | Defines a top-level (largest) heading – \"My First Heading\" |\n| `<p>` | Defines a paragraph – \"My first paragraph.\" |",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#3(b)": {
+  "answer": "```html\n<!-- Width and height attributes -->\n<img src=\"logo.png\" width=\"200\" height=\"100\" alt=\"Logo\">\n\n<!-- Style attribute -->\n<p style=\"color:red; font-size:20px;\">Styled paragraph</p>\n\n<!-- Quote attribute (attribute values in single or double quotes) -->\n<p title='John \"ShotGun\" Nelson'>Hover to see the title</p>\n<!-- the q/cite element for quotations -->\n<q cite=\"https://www.who.int\">Health is wealth.</q>\n\n<!-- Src attribute -->\n<img src=\"images/flower.jpg\" alt=\"Flower\">\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#3(c)": {
+  "answer": "```css\n/* Unvisited link */\na:link {\n  color: blue;\n}\n\n/* Visited link */\na:visited {\n  color: purple;\n}\n\n/* Mouse hover link */\na:hover {\n  color: red;\n  text-decoration: underline;\n}\n```\n(`a:hover` must come after `a:link` and `a:visited` to take effect.)",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#3(d)": {
+  "answer": "```css\np  { color: navy; }                        /* color */\nbody { font-family: Arial, sans-serif; }   /* font-family */\nh1 { font-size: 32px; }                    /* font-size */\ndiv { border: 2px solid black; }           /* border */\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#4(a)": {
+  "answer": "```javascript\n// Single variable\nvar name;\nlet age;\n\n// Multiple variables (in one statement)\nlet firstName, lastName, city;\n// or\nvar a = 1, b = 2, c = 3;\n\n// Initializing a variable (declare and assign a value)\nlet price = 25.50;\nconst country = \"Nepal\";\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#4(b)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<body>\n  <form id=\"nameForm\" onsubmit=\"return showName()\">\n    <label for=\"fname\">First name:</label><br>\n    <input type=\"text\" id=\"fname\" name=\"fname\"><br>\n    <label for=\"lname\">Last name:</label><br>\n    <input type=\"text\" id=\"lname\" name=\"lname\"><br><br>\n    <input type=\"submit\" value=\"Submit\">\n  </form>\n\n  <script>\n    function showName() {\n      var f = document.getElementById(\"fname\").value;\n      var l = document.getElementById(\"lname\").value;\n      if (f === \"\" || l === \"\") {\n        alert(\"Please enter first and last name\");\n        return false;\n      }\n      alert(\"Hello \" + f + \" \" + l);\n      return false;   // prevent page reload for this demo\n    }\n  </script>\n</body>\n</html>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#4(c)": {
+  "answer": "- **Vector graphics** are made of mathematical descriptions of shapes – points, lines, curves and fills. They can be **scaled to any size without losing quality**, files are usually small, and they are easy to edit. Used for logos, icons, illustrations, fonts. Formats: SVG, AI, EPS.\n- **Bitmap (raster) graphics** are made of a grid of **pixels**, each with a colour value. They represent photographs and complex images realistically, but **lose quality (pixelate) when enlarged**, and files can be large. Formats: JPEG, PNG, GIF, BMP.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-05-28#4(d)": {
+  "answer": "1. **Selection** – choosing the part of the audio waveform to work on (a region, a track or the whole file), e.g. highlighting a section of a recording to cut or apply an effect.\n2. **Editing** – modifying the selected audio: cutting, copying, pasting, deleting, trimming silence, splitting and joining clips, rearranging sections.\n3. **Processing** – applying effects and enhancements to the audio: normalisation, volume/gain change, fade in/out, equalisation, noise reduction, echo/reverb, pitch or tempo change.\n4. **Output** – saving/exporting the finished audio in the required format and quality (e.g. MP3, WAV), choosing sample rate and bit rate, for use on the web, in a video or presentation.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#1(a)": {
+  "answer": "**Commercial**\n- Advertising and marketing: video ads, animated banners, interactive product catalogues and 360° product views on e-commerce sites.\n- Business presentations, corporate training videos, video conferencing and interactive kiosks in shops and banks.\n\n**Entertainment and fine art**\n- Movies, music, animation, video games, streaming services and virtual-reality experiences.\n- Digital art, virtual galleries and museum tours, interactive installations and multimedia performances.\n\n**Mathematical and scientific research**\n- Visualisation and simulation of complex data and phenomena (3D molecular models, weather and climate simulations, astronomy).\n- Animated models of mathematical functions, virtual laboratories, medical imaging (MRI/CT 3D reconstruction) and presenting research results through interactive multimedia.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#1(b)": {
+  "answer": "**Multimedia** is the integration of several forms of media – text, graphics/images, audio, video and animation – into one digital presentation or application, delivered by computer. A key concept is **interactivity**: the user can navigate, control and respond to the content (interactive multimedia), and the different media are synchronised to communicate information more effectively than any single medium.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#1(c)": {
+  "answer": "1. **Better understanding and retention** – combining visuals, sound and text appeals to several senses and learning styles; complex ideas become easier to understand and remember.\n2. **Increased engagement and interactivity** – users actively participate (clicking, exploring, playing), which keeps their interest and motivation higher than static text.\n3. **Flexibility and wide reach** – multimedia content can be delivered on many devices, accessed anytime/anywhere, updated easily and reused; it also improves accessibility through captions, audio narration and visuals.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#2(b)": {
+  "answer": "- **Before the WWW** (1969–1990), the Internet (ARPANET, then TCP/IP networks) was used mainly by researchers, the military and universities through text-based tools such as email, FTP, Telnet and Usenet, which required technical knowledge.\n- **Invention of the WWW (1989–1991)** – Tim Berners-Lee at CERN created HTML, HTTP, URLs, the first web server and browser, allowing **hypertext documents linked across computers**.\n- **Graphical browsers (Mosaic 1993, Netscape 1994)** made the Internet easy to use with point-and-click access to text and images, so ordinary people began using it.\n- **Explosive growth and commercialisation** – the web turned the Internet into a mass medium: e-commerce, online banking, news, search engines, social media and cloud services.\n- **Open standards** – W3C (founded 1994) kept the web open and interoperable, enabling global information sharing and collaboration.\nThe WWW is therefore the key development that transformed the Internet from a specialist network into the everyday global platform it is today.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#2(d)": {
+  "answer": "Web standards are mainly made by:\n\n- **W3C (World Wide Web Consortium)** – international community founded by Tim Berners-Lee in 1994; develops standards such as HTML/CSS specifications, XML, SVG, WCAG accessibility guidelines.\n- **WHATWG (Web Hypertext Application Technology Working Group)** – formed by browser vendors (Apple, Mozilla, Opera, later Google/Microsoft); maintains the **HTML Living Standard** and DOM standard.\n- **Ecma International (TC39)** – standardises **JavaScript (ECMAScript)**.\n- **IETF (Internet Engineering Task Force)** – standardises protocols such as **HTTP, TLS, URIs**.\n\nStandards are developed with input from browser vendors, companies, experts and the public, so that the web works consistently across browsers and devices.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#3(a)": {
+  "answer": "Physical character style tags specify the **exact appearance** of text:\n\n| Tag | Effect |\n|---|---|\n| `<b>` | **Bold** text |\n| `<i>` | *Italic* text |\n| `<u>` | Underlined text |\n| `<tt>` | Teletype / monospaced (fixed-width) text *(obsolete in HTML5)* |\n| `<s>` / `<strike>` | Strikethrough text |\n| `<sub>` | Subscript (e.g. H<sub>2</sub>O) |\n| `<sup>` | Superscript (e.g. x<sup>2</sup>) |\n| `<big>` | Larger text *(obsolete in HTML5)* |\n| `<small>` | Smaller text |\n\nThey differ from **logical** styles (`<strong>`, `<em>`, `<code>`), which describe the meaning of the text and leave the presentation to the browser.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#3(b)": {
+  "answer": "```html\n<!-- Title attribute: tooltip shown on hover -->\n<p title=\"Nilai University\">Hover over this text</p>\n\n<!-- Alt attribute: alternative text for an image -->\n<img src=\"campus.jpg\" alt=\"Photo of the university campus\">\n\n<!-- href attribute: destination of a link -->\n<a href=\"https://www.w3.org\">Visit W3C</a>\n\n<!-- src attribute: source file of an image/script/media -->\n<img src=\"images/logo.png\" alt=\"Logo\">\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#3(c)": {
+  "answer": "**Inline style** – `style` attribute on the element:\n```html\n<p style=\"color:blue; font-size:18px;\">Inline styled paragraph</p>\n```\n\n**Internal (embedded) style** – `<style>` block in the `<head>`:\n```html\n<!DOCTYPE html>\n<html>\n<head>\n  <style>\n    body { background-color: lightyellow; }\n    h1   { color: green; }\n  </style>\n</head>\n<body>\n  <h1>Internal CSS</h1>\n</body>\n</html>\n```\n\n**External style** – separate `.css` file linked with `<link>`:\n```html\n<!-- index.html -->\n<head>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n  <h1>External CSS</h1>\n</body>\n```\n```css\n/* styles.css */\nh1 { color: navy; font-family: Arial, sans-serif; }\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#4(a)": {
+  "answer": "1. **String** – a sequence of characters written in single, double or back quotes.\n   ```javascript\n   let name = \"Nepal\";\n   ```\n2. **Number** – integers and decimals (one numeric type in JavaScript).\n   ```javascript\n   let age = 21;\n   let price = 99.95;\n   ```\n3. **Boolean** – one of two values, `true` or `false`, used in conditions.\n   ```javascript\n   let isLoggedIn = true;\n   ```\n*(Other types: undefined, null, object/array, BigInt, Symbol.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#4(b)(i)": {
+  "answer": "```html\n<button onclick=\"showMessage()\">Click me</button>\n<p id=\"msg\"></p>\n<script>\n  function showMessage() {\n    document.getElementById(\"msg\").innerHTML = \"Button was clicked!\";\n  }\n</script>\n```\n`onclick` runs the function when the user clicks the element.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#4(b)(ii)": {
+  "answer": "```html\n<h2 id=\"title\" onmouseover=\"highlight(this)\" onmouseout=\"normal(this)\">\n  Move the mouse over me\n</h2>\n<script>\n  function highlight(el) { el.style.color = \"red\"; }\n  function normal(el)    { el.style.color = \"black\"; }\n</script>\n```\n`onmouseover` runs when the mouse pointer moves onto the element (here the heading turns red).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#4(c)": {
+  "answer": "1. **Professional product images** – retouching, colour correction and background removal make products look attractive and consistent, increasing online sales.\n2. **Stronger brand identity** – consistent colours, filters, logos and watermarks across all images build brand recognition and protect copyright.\n3. **Effective marketing materials** – edited photos can be combined with text and graphics for banners, social-media posts, brochures and advertisements.\n4. **Cost and time savings** – editing fixes lighting or composition problems without reshooting; images can be resized/optimised for different platforms quickly.\n5. **Better website performance and engagement** – optimised (compressed, correctly sized) images load faster, and high-quality visuals attract and retain customers, improving conversion.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#1(a)": {
+  "answer": "**Multimedia** is the integration of multiple forms of media – text, images, audio, video and animation – presented and controlled by a computer, often interactively.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#1(b)": {
+  "answer": "1. **Integration of multiple media** – a multimedia system combines at least two media types (e.g. text, graphics, audio, video, animation) into a single presentation or application.\n2. **Digital (computer-controlled)** – all media are represented digitally so the computer can store, process, transmit and present them.\n3. **Interactivity** – the user can control and navigate the content (choosing paths, clicking links, answering questions), rather than being a passive viewer.\n4. **Synchronisation (integration in time)** – time-dependent media such as audio and video must be coordinated with other media (e.g. subtitles synchronised with speech, narration with animation).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#1(c)": {
+  "answer": "Ways to enhance a traditional text-based presentation:\n\n1. **Images and graphics** – replace long text with photos, diagrams, infographics and charts that summarise data visually.\n2. **Video clips** – short demonstrations, interviews or case examples make abstract points concrete and add credibility.\n3. **Audio** – narration, sound effects or background music add emphasis and help auditory learners; recorded narration supports self-paced viewing.\n4. **Animation and transitions** – build complex diagrams step by step and show processes in motion; used sparingly they guide attention.\n5. **Interactivity** – hyperlinks, embedded quizzes, polls and clickable navigation let the audience take part and explore.\n6. **Consistent design** – keywords and bullet points instead of paragraphs, with a consistent template, colours and fonts, increasing readability.\n\nBenefits: higher engagement and attention, better understanding and retention, support for different learning styles, and a more professional, memorable presentation.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#1(d)": {
+  "answer": "1. **Start from the key message** – define the objective and include only media that directly support it.\n2. **Use multimedia sparingly and consistently** – limit animations, transitions and sound effects; use a consistent corporate template, fonts and colours.\n3. **Ensure quality and relevance** – use clear, high-resolution images and short, edited video clips that illustrate specific points.\n4. **Keep slides simple** – one idea per slide, minimal text, sufficient white space; media should not overload the audience.\n5. **Rehearse and test** – check timing, audio levels and equipment beforehand, and get feedback from a colleague to make sure the media help rather than distract.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#2(a)": {
+  "answer": "The **World Wide Web (WWW)** is a system of interlinked **hypertext documents and resources** (web pages written in HTML) stored on web servers and accessed over the **Internet** using **web browsers**, with each resource identified by a **URL** and transferred using the **HTTP/HTTPS** protocol. It was invented by Tim Berners-Lee in 1989.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#2(b)": {
+  "answer": "Four overall goals when creating web content:\n\n1. **Robust** – use valid, standard code so content works reliably across user agents and assistive technologies.\n2. **Accessible** – usable by everyone, including people with disabilities.\n3. **Compatible (cross-browser / device independent)** – displays and functions correctly on different browsers, platforms and screen sizes.\n4. **Usable / easy to navigate (and portable, maintainable)** – content is clear, well-organised and easy to find, and can be updated easily.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#2(c)": {
+  "answer": "**Browser independence** – write valid, standards-compliant HTML/CSS; avoid proprietary features; use feature detection and fallbacks; responsive design so the site works on all browsers and devices.\n\n**Target audience** – analyse users' age, knowledge, goals, language and devices; adapt content, tone, layout, colours and navigation to them (e.g. larger fonts for older users, mobile-first design for students).\n\n**Usability** – clear and consistent navigation, logical information structure, readable typography, fast loading, visible search, feedback for user actions, minimal clicks to reach information (follow usability heuristics).\n\n**Accessibility** – follow WCAG: alt text for images, captions/transcripts for media, keyboard operability, semantic headings and labels, sufficient colour contrast, resizable text, ARIA where needed.\n\n**Testing** – test on multiple browsers and devices; validate code (W3C validator); run accessibility checks (screen readers, automated tools); usability testing with real users; performance testing; fix problems iteratively before and after launch.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#2(d)": {
+  "answer": "Common web design mistakes identified by Jakob Nielsen (from his \"Top 10 Mistakes in Web Design\"):\n\n1. **Bad search** – search engines that cannot handle typos, plurals or rank results usefully.\n2. **PDF files for online reading** – forcing users to read content in PDF instead of web pages.\n3. **Not changing the colour of visited links** – users lose track of where they have been.\n4. **Non-scannable text** – long blocks of text without headings, bullet points or highlighted keywords.\n5. **Fixed font size** – text that users cannot resize.\n\n*(Others on Nielsen's list: page titles with low search-engine visibility, anything that looks like an advertisement, violating design conventions, opening new browser windows, not answering users' questions.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#2(e)": {
+  "answer": "Four essential design considerations:\n\n1. **Browser independence (compatibility)**\n2. **Target audience**\n3. **Usability (navigation and layout)**\n4. **Accessibility**\n\n*(Testing, performance/loading speed and consistency are also acceptable.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#3(a)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>My Study Notes</title>\n</head>\n<body>\n  <h1>Introduction to Web Development</h1>\n\n  <h2>What is HTML?</h2>\n  <p>HTML (HyperText Markup Language) is the standard markup language used\n     to structure content on the web. It uses elements such as headings,\n     paragraphs, links and images to describe the content of a page.</p>\n</body>\n</html>\n```\n- `<!DOCTYPE html>` – HTML5 document.\n- `<title>` in `<head>` – page title shown in the browser tab.\n- `<h1>` and `<h2>` – two heading levels showing the structure.\n- `<p>` – paragraph of text.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#3(b)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <title>Nepal Travel Page</title>\n</head>\n<body>\n  <h1>Visit Nepal</h1>\n\n  <img src=\"images/everest.jpg\" alt=\"Mount Everest\" width=\"400\" height=\"250\">\n\n  <p>\n    <a href=\"https://www.welcomenepal.com\" target=\"_blank\">Visit the Nepal Tourism website</a>\n  </p>\n\n  <table border=\"1\">\n    <tr>\n      <th>Top Destinations</th>\n    </tr>\n    <tr>\n      <td>Kathmandu</td>\n    </tr>\n    <tr>\n      <td>Pokhara</td>\n    </tr>\n  </table>\n</body>\n</html>\n```\n- **Image**: `<img>` with `src` and `alt`.\n- **Title**: `<title>` (and an `<h1>` heading).\n- **Hyperlink**: `<a href=\"…\">`.\n- **Table**: three rows, one column – the first row is a header row using `<th>`.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#4(a)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<body>\n  <label for=\"colorInput\">Enter a colour name or hex code:</label>\n  <input type=\"text\" id=\"colorInput\" placeholder=\"red or #FF0000\">\n  <button onclick=\"changeBackground()\">Change colour</button>\n\n  <script>\n    function changeBackground() {\n      var colour = document.getElementById(\"colorInput\").value.trim();\n      if (colour === \"\") {\n        alert(\"Please enter a colour.\");\n        return;\n      }\n      // Check that the browser recognises the colour\n      var test = new Option().style;\n      test.color = colour;\n      if (test.color === \"\") {\n        alert(\"Invalid colour: \" + colour);\n        return;\n      }\n      document.body.style.backgroundColor = colour;\n    }\n  </script>\n</body>\n</html>\n```\nThe function reads the user's input, validates it, and sets `document.body.style.backgroundColor`, which accepts both colour names (e.g. `red`) and hex codes (e.g. `#FF0000`).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#4(b)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<body>\n  <button onclick=\"showFullName()\">Enter your name</button>\n\n  <script>\n    function showFullName() {\n      var firstName = prompt(\"Please enter your first name:\");\n      var lastName  = prompt(\"Please enter your last name:\");\n\n      // Handle cancel or empty input\n      if (!firstName || !lastName) {\n        alert(\"Both first and last names are required.\");\n        return;\n      }\n\n      var fullName = (firstName.trim() + \" \" + lastName.trim()).toUpperCase();\n      alert(\"Your full name is: \" + fullName);\n    }\n  </script>\n</body>\n</html>\n```\nExplanation:\n- `prompt()` displays a dialog box with an input field and returns the text entered (or `null` if cancelled).\n- The two names are joined with a space (string concatenation).\n- `toUpperCase()` converts the full name to capital letters.\n- `alert()` displays the result in a dialog box, e.g. **\"Your full name is: RAM SHARMA\"**.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2024-09-19#4(c)": {
+  "answer": "1. **Inline CSS** – `style` attribute on an element: `<p style=\"color:red;\">`.\n2. **Internal (embedded) CSS** – `<style>` element inside `<head>`.\n3. **External CSS** – separate `.css` file linked with `<link rel=\"stylesheet\" href=\"style.css\">` in `<head>`.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#1(a)": {
+  "answer": "**i. Animation** – a sequence of images or frames displayed rapidly to create the illusion of movement; used to explain processes, attract attention and entertain (e.g. animated GIFs, CSS/2D/3D animation).\n\n**ii. Audio** – sound elements such as speech, music and sound effects, stored digitally (MP3, WAV); used for narration, background music and feedback.\n\n**iii. Images** – still pictures such as photographs, drawings and graphics, in bitmap (JPEG, PNG) or vector (SVG) format; convey information visually and make content attractive.\n\n**iv. Text** – written words, characters and symbols – the most basic multimedia element; used for titles, menus, content and labels; formatted with fonts, sizes and styles.\n\n**v. Video** – recorded or generated moving pictures with sound (MP4, WebM); used for demonstrations, tutorials, advertisements and entertainment.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#1(b)": {
+  "answer": "**i. Hyperlink** – a clickable link (text or image) in a web page that takes the user to another page, file, section or website; created in HTML with `<a href=\"URL\">`.\n\n**ii. Client** – the user's device and software (e.g. a web browser) that sends requests for web resources to a server and displays the responses to the user.\n\n**iii. Server** – a computer/software (web server such as Apache or Nginx) that stores websites and applications, receives client requests (HTTP) and sends back the requested pages, data or files.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#1(c)": {
+  "answer": "1. **Static (fixed) website design** – pages have a fixed width and fixed content written in HTML/CSS; every visitor sees the same content. Simple and fast but not flexible on different screens, and updates require editing the code.\n2. **Dynamic website design** – content is generated at request time from a database using server-side languages (PHP, Node.js, etc.) or a CMS; it changes according to user, time or input (e.g. online shops, news sites).\n3. **Responsive website design** – uses fluid grids, flexible images and CSS media queries so the layout automatically adapts to any screen size (desktop, tablet, mobile) with a single code base.\n\n*(Also: **adaptive design** – several fixed layouts chosen according to the detected device; **liquid/fluid design** – widths in percentages that stretch with the browser window.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#2(a)": {
+  "answer": "**i. `<head>`** – contains metadata about the document that is not displayed as page content: the `<title>`, character set (`<meta charset>`), viewport settings, links to CSS files, scripts and SEO meta tags. *(Note: `<header>`, a different element, holds introductory content of a page or section.)*\n\n**ii. `<footer>`** – a semantic element that defines the footer of a page or section, usually containing copyright information, contact details, author information and related links.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#2(b)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Ordering Table</title>\n  <style>\n    table, th, td { border: 1px solid black; border-collapse: collapse; }\n    th, td { padding: 6px 12px; }\n  </style>\n</head>\n<body>\n  <table>\n    <caption>Table 1: Ordering Table</caption>\n    <tr>\n      <th>Order Num.</th>\n      <th>Item</th>\n      <th>Amount</th>\n    </tr>\n    <tr>\n      <td>001</td>\n      <td>Smartphone</td>\n      <td>35</td>\n    </tr>\n    <tr>\n      <td>002</td>\n      <td>Laptop</td>\n      <td>22</td>\n    </tr>\n    <tr>\n      <td>004</td>\n      <td>Tablet</td>\n      <td>1</td>\n    </tr>\n  </table>\n</body>\n</html>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#2(c)": {
+  "answer": "```html\n<h2>Café Menu</h2>\n<dl>\n  <dt>11 – Cappuccino</dt>\n  <dd>Hot espresso with steamed milk foam</dd>\n\n  <dt>32 – Chicken Sandwich</dt>\n  <dd>Grilled chicken with lettuce and mayo on toasted bread</dd>\n\n  <dt>74 – Blueberry Muffin</dt>\n  <dd>Freshly baked muffin with blueberries</dd>\n</dl>\n```\n`<dl>` is the description list, `<dt>` holds the menu number and name (the term), and `<dd>` holds the description.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#3(a)": {
+  "answer": "1. **String** – text enclosed in quotes.\n   ```javascript\n   let city = \"Kathmandu\";\n   ```\n2. **Number** – integer or floating-point values.\n   ```javascript\n   let marks = 85;\n   let gpa = 3.75;\n   ```\n3. **Boolean** – logical value `true` or `false`.\n   ```javascript\n   let passed = marks >= 50;   // true\n   ```\n*(Other types: undefined, null, object/array, BigInt, Symbol.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#3(b)": {
+  "answer": "```javascript\nif (marks >= 90) {\n  grade = \"A+\";\n} else if (marks >= 80) {\n  grade = \"A\";\n} else if (marks >= 70) {\n  grade = \"B\";\n} else if (marks >= 60) {\n  grade = \"C\";\n} else if (marks >= 50) {\n  grade = \"D\";\n} else {\n  grade = \"Fail\";\n}\n```\nEach `case` becomes an `else if` condition in the same order, and `default` becomes the final `else`.",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3122-2025-11-21#3(c)": {
+  "answer": "The outer loop picks each place; the inner loop pairs it with every place after it. Output (6 lines):\n\n```\nKathmandu and Pokhara\nKathmandu and Lumbini\nKathmandu and Chitwan\nPokhara and Lumbini\nPokhara and Chitwan\nLumbini and Chitwan\n```",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3122-2025-11-21#3(d)": {
+  "answer": "The loop body runs first, then checks `i < 6`. Values of `i` printed: **0, 1, 2, 3, 4, 5**\n\n```\nCurrent value of i: 0\nCurrent value of i: 1\nCurrent value of i: 2\nCurrent value of i: 3\nCurrent value of i: 4\nCurrent value of i: 5\n```\nAfter printing 5, `i` becomes 6 and the condition `6 < 6` is false, so the loop stops.",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3122-2025-11-21#4(a)": {
+  "answer": "**i. Class selector** – selects all elements with a given `class` attribute; written with a dot. Can be reused on many elements.\n```css\n.highlight { background-color: yellow; }   /* <p class=\"highlight\"> */\n```\n\n**ii. Element (type) selector** – selects all elements of a given HTML tag name.\n```css\np { color: navy; }                          /* every <p> */\n```\n\n**iii. ID selector** – selects the single element with a specific `id`; written with `#`. An id must be unique in a page.\n```css\n#header { font-size: 24px; }               /* <div id=\"header\"> */\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#4(b)": {
+  "answer": "**i. Inline CSS**\n```html\n<body style=\"background-color: blue;\">\n  <h1 style=\"color: green;\">Welcome</h1>\n  <p style=\"color: red;\">This text is red.</p>\n</body>\n```\n\n**ii. Internal CSS**\n```html\n<!DOCTYPE html>\n<html>\n<head>\n  <style>\n    body { background-color: blue; color: red; }\n    h1   { color: green; }\n  </style>\n</head>\n<body>\n  <h1>Welcome</h1>\n  <p>This text is red.</p>\n</body>\n</html>\n```\n\n**iii. External CSS**\n```html\n<!-- index.html -->\n<!DOCTYPE html>\n<html>\n<head>\n  <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n  <h1>Welcome</h1>\n  <p>This text is red.</p>\n</body>\n</html>\n```\n```css\n/* style.css */\nbody { background-color: blue; color: red; }\nh1   { color: green; }\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2025-11-21#4(c)": {
+  "answer": "An **orange 100 × 100 px square** (`.box`) **moves horizontally to the right by 200 px over 2 seconds**, then, because of `alternate`, **moves back to its starting position over the next 2 seconds**. Because of `infinite`, this back-and-forth sliding **repeats forever**.\n\n(Note: the CSS needs an element such as `<div class=\"box\"></div>` in the page for the animation to be visible.)",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#1(a)": {
+  "answer": "**i. Web pages** – documents written in HTML (with CSS and JavaScript) that are stored on web servers, identified by a URL and displayed in a browser; they can contain text, images, multimedia and links.\n\n**ii. Web browsers** – client software (e.g. Chrome, Firefox, Edge, Safari) that requests web pages from servers using HTTP/HTTPS, interprets HTML/CSS/JavaScript and displays the pages to users.\n\n**iii. Hyperlinks** – clickable elements (text or images) created with `<a href>` that connect one web resource to another, allowing navigation between pages and sites – the basis of the \"web\".",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#1(c)": {
+  "answer": "**i. Transitional document** – an HTML 4.01/XHTML 1.0 document type (DTD) that **allows deprecated, presentational elements and attributes** such as `<font>`, `<center>`, `align` and `bgcolor`. It was intended to ease the transition from old HTML to standards-based HTML with CSS.\n```html\n<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\"\n \"http://www.w3.org/TR/html4/loose.dtd\">\n```\n\n**ii. Strict document** – a DTD that **does not allow deprecated presentational elements/attributes or frames**; structure is in HTML and all presentation must be done with CSS. It enforces cleaner, standards-compliant code.\n```html\n<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\n \"http://www.w3.org/TR/html4/strict.dtd\">\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#1(d)": {
+  "answer": "**i. Syntax differences**\n- HTML4 needs a long DOCTYPE referencing a DTD; HTML5 uses simply `<!DOCTYPE html>`.\n- HTML5 introduces **semantic elements** (`<header>`, `<nav>`, `<article>`, `<section>`, `<footer>`), **multimedia elements** (`<audio>`, `<video>`, `<canvas>`) and new form input types (`email`, `date`, `range`); HTML4 relied on `<div>` and plug-ins (e.g. Flash).\n- HTML5 simplifies the charset declaration (`<meta charset=\"UTF-8\">`) and removes presentational tags such as `<font>` and `<center>`.\n\n**ii. Browser support**\n- HTML4 is supported by old and new browsers, but multimedia needed third-party plug-ins.\n- HTML5 is supported natively by all modern browsers (Chrome, Firefox, Safari, Edge) and mobile browsers; very old browsers (e.g. old Internet Explorer) lack support for some features and need polyfills.\n\n**iii. Future-proofing**\n- HTML4 is no longer developed – it is outdated and its plug-in-based features (Flash) are discontinued.\n- HTML5 is a **living standard** (WHATWG) that keeps evolving, supports responsive/mobile design, offline storage, APIs (geolocation, local storage, web workers) and accessibility, so it is the future-proof choice.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#2(a)": {
+  "answer": "**i. `<article>`** – self-contained, independent content that makes sense on its own and could be distributed separately, e.g. a blog post, news article or forum post.\n\n**ii. `<aside>`** – content indirectly related to the main content, usually displayed as a sidebar, e.g. related links, advertisements, author bio or glossary.\n\n**iii. `<footer>`** – footer of a page or section, typically containing copyright, contact information, author and related links.\n\n**iv. `<header>`** – introductory content or navigational aids for a page or section, typically containing a logo, heading, title or search bar.\n\n**v. `<nav>`** – a section containing major navigation links, such as the main menu or table of contents.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#2(b)": {
+  "answer": "A description list is suitable for items with descriptions; class and name are bolded:\n\n```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Phone Store</title>\n</head>\n<body>\n  <h1>Phone Store Items</h1>\n  <dl>\n    <dt><b>Phone</b> – <b>iPhone 15</b></dt>\n    <dd>Apple smartphone with A16 Bionic chip, dual-camera system, and 5G support.</dd>\n\n    <dt><b>Phone</b> – <b>Samsung Galaxy S24</b></dt>\n    <dd>Samsung flagship phone with high-performance processor, AMOLED display, and 5G.</dd>\n\n    <dt><b>Accessory</b> – <b>USB-C Charger</b></dt>\n    <dd>Fast-charging USB-C wall adapter compatible with most smartphones.</dd>\n\n    <dt><b>Accessory</b> – <b>Wireless Earbuds</b></dt>\n    <dd>Bluetooth earbuds with charging case and noise reduction for calls.</dd>\n  </dl>\n</body>\n</html>\n```\n*(An unordered list `<ul>` with `<b>` for class and name is also acceptable.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#2(c)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>People and Their Cities</title>\n  <style>\n    table, th, td { border: 1px solid black; border-collapse: collapse; padding: 6px; }\n  </style>\n</head>\n<body>\n  <table>\n    <tr>\n      <th><i>Name</i></th>\n      <th><i>City</i></th>\n      <th><i>Country</i></th>\n    </tr>\n    <tr>\n      <td>Kumori</td>\n      <td>Tokyo City</td>\n      <td>Japan</td>\n    </tr>\n    <tr>\n      <td>Paul</td>\n      <td>Manchester City</td>\n      <td>England</td>\n    </tr>\n    <tr>\n      <td>Abuela</td>\n      <td>Mexico City</td>\n      <td>Mexico</td>\n    </tr>\n  </table>\n</body>\n</html>\n```\nThe page title is set with `<title>`, and each table header is italicised with `<i>` (or CSS `th { font-style: italic; }`).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#3(b)": {
+  "answer": "Main reasons to use CSS:\n\n1. **Separation of content and presentation** – HTML handles structure, CSS handles appearance, making code cleaner and easier to maintain.\n2. **Consistency and reusability** – one external stylesheet can style every page, giving a consistent look; changing one file updates the whole site.\n3. **Faster loading and less code** – styles are written once and cached by the browser, reducing page size.\n4. **Responsive and flexible design** – media queries, flexbox and grid let layouts adapt to any device; also supports accessibility and print styles.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#3(c)": {
+  "answer": "**i. Inline CSS**\n```html\n<body style=\"background-color: lightgray; font-family: Arial, sans-serif; color: darkred;\">\n  <h1 style=\"font-family: Arial, sans-serif; color: darkred;\">Welcome</h1>\n  <p style=\"font-family: Arial, sans-serif; color: darkred;\">Styled with inline CSS.</p>\n</body>\n```\n\n**ii. Internal CSS**\n```html\n<!DOCTYPE html>\n<html>\n<head>\n  <style>\n    body {\n      background-color: lightgray;\n      font-family: Arial, sans-serif;\n      color: darkred;\n    }\n  </style>\n</head>\n<body>\n  <h1>Welcome</h1>\n  <p>Styled with internal CSS.</p>\n</body>\n</html>\n```\n\n**iii. External CSS**\n```html\n<!-- index.html -->\n<!DOCTYPE html>\n<html>\n<head>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n  <h1>Welcome</h1>\n  <p>Styled with external CSS.</p>\n</body>\n</html>\n```\n```css\n/* styles.css */\nbody {\n  background-color: lightgray;\n  font-family: Arial, sans-serif;\n  color: darkred;\n}\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#4(a)": {
+  "answer": "*The given function already uses `if…else` to compute the group; the `switch (group)` part is rewritten as `if…else`:*\n\n```javascript\nfunction determineHouseColorByNumber(houseNumber) {\n  if (houseNumber <= 0) {\n    console.log(\"Invalid house number.\");\n    return;\n  }\n\n  let group;\n  if (houseNumber <= 20) group = 1;\n  else if (houseNumber <= 40) group = 2;\n  else if (houseNumber <= 60) group = 3;\n  else if (houseNumber <= 80) group = 4;\n  else if (houseNumber <= 100) group = 5;\n  else group = 6;\n\n  if (group === 1) {\n    console.log(\"House color: Red (1–20).\");\n  } else if (group === 2) {\n    console.log(\"House color: Blue (21–40).\");\n  } else if (group === 3) {\n    console.log(\"House color: Green (41–60).\");\n  } else if (group === 4) {\n    console.log(\"House color: Yellow (61–80).\");\n  } else if (group === 5) {\n    console.log(\"House color: Purple (81–100).\");\n  } else if (group === 6) {\n    console.log(\"House color: Black (101+).\");\n  } else {\n    console.log(\"Invalid house number.\");\n  }\n}\n```\nEach `case n:` becomes `group === n` (strict equality, as `switch` uses), and `default` becomes the final `else`.",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3122-2026-02-13#4(b)": {
+  "answer": "The code is a **nested do…while** loop that prints every unique pair of dishes – each dish is paired with every dish after it (6 items → 6×5/2 = **15 lines**):\n\n```\nMomo and Dal Bhat\nMomo and Sel Roti\nMomo and Gundruk\nMomo and Thukpa\nMomo and Chatamari\nDal Bhat and Sel Roti\nDal Bhat and Gundruk\nDal Bhat and Thukpa\nDal Bhat and Chatamari\nSel Roti and Gundruk\nSel Roti and Thukpa\nSel Roti and Chatamari\nGundruk and Thukpa\nGundruk and Chatamari\nThukpa and Chatamari\n```\nInterpretation: `i` runs from 0 to 4 (the outer loop stops when `i < length − 1` is false); for each `i`, `j` starts at `i + 1` and runs to the last index, so no dish is paired with itself and no pair is repeated.",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3122-2026-02-13#4(c)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<body>\n  <input type=\"number\" id=\"num1\" placeholder=\"First number\">\n  <input type=\"number\" id=\"num2\" placeholder=\"Second number\">\n  <button onclick=\"multiplyNumbers()\">Multiply</button>\n  <p id=\"result\"></p>\n\n  <script>\n    function multiplyNumbers() {\n      var a = parseFloat(document.getElementById(\"num1\").value);\n      var b = parseFloat(document.getElementById(\"num2\").value);\n      if (isNaN(a) || isNaN(b)) {\n        document.getElementById(\"result\").innerHTML = \"Please enter two valid numbers.\";\n        return;\n      }\n      var product = a * b;\n      document.getElementById(\"result\").innerHTML = a + \" × \" + b + \" = \" + product;\n    }\n  </script>\n</body>\n</html>\n```\n*(Using `prompt()` to read the two numbers and `alert()` to display the product is also acceptable.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2026-02-13#4(d)": {
+  "answer": "```html\n<!DOCTYPE html>\n<html>\n<head>\n  <title>Hello Example</title>\n</head>\n<body>\n  <button onclick=\"showMessage()\">View</button>\n  <p id=\"output\"></p>\n\n  <script>\n    function showMessage() {\n      document.getElementById(\"output\").innerHTML = \"Hello, World!\";\n      // or: alert(\"Hello, World!\");\n    }\n  </script>\n</body>\n</html>\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3122-2023-09-29#2(a)": {
+  "sameAs": "ec3122-2023-01-03#2(d)"
+ },
+ "ec3122-2023-09-29#2(c)": {
+  "sameAs": "ec3122-2023-01-03#2(b)"
+ },
+ "ec3122-2025-06-03#1(a)": {
+  "sameAs": "ec3122-2024-09-19#1(a)"
+ },
+ "ec3122-2025-06-03#1(b)": {
+  "sameAs": "ec3122-2024-09-19#1(b)"
+ },
+ "ec3122-2025-06-03#1(c)": {
+  "sameAs": "ec3122-2024-09-19#1(c)"
+ },
+ "ec3122-2025-06-03#1(d)": {
+  "sameAs": "ec3122-2024-09-19#1(d)"
+ },
+ "ec3122-2025-06-03#2(a)": {
+  "sameAs": "ec3122-2024-09-19#2(a)"
+ },
+ "ec3122-2025-06-03#2(b)": {
+  "sameAs": "ec3122-2024-09-19#2(b)"
+ },
+ "ec3122-2025-06-03#2(c)": {
+  "sameAs": "ec3122-2024-09-19#2(c)"
+ },
+ "ec3122-2025-06-03#2(d)": {
+  "sameAs": "ec3122-2024-09-19#2(d)"
+ },
+ "ec3122-2025-06-03#2(e)": {
+  "sameAs": "ec3122-2024-09-19#2(e)"
+ },
+ "ec3122-2025-06-03#3(a)": {
+  "sameAs": "ec3122-2024-09-19#3(a)"
+ },
+ "ec3122-2025-06-03#3(b)": {
+  "sameAs": "ec3122-2024-09-19#3(b)"
+ },
+ "ec3122-2025-06-03#4(a)": {
+  "sameAs": "ec3122-2024-09-19#4(a)"
+ },
+ "ec3122-2025-06-03#4(b)": {
+  "sameAs": "ec3122-2024-09-19#4(b)"
+ },
+ "ec3122-2025-06-03#4(c)": {
+  "sameAs": "ec3122-2024-09-19#4(c)"
+ },
+ "ec3122-2026-02-13#1(b)": {
+  "sameAs": "ec3122-2025-11-21#1(c)"
+ },
+ "ec3122-2026-02-13#3(a)": {
+  "sameAs": "ec3122-2025-11-21#4(a)"
+ }
+}

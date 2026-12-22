@@ -1,0 +1,211 @@
+{
+ "id": "ec3123-2019-12-16",
+ "subject": "ec3123",
+ "file": "EC3239-DEC_2019.PDF",
+ "siteLabel": "16 December 2019 (Resit)",
+ "header": "Bachelor of Information Technology (Hons) — Resit Examination, January 2019",
+ "course": "EC3239 (Operating Systems Principles)",
+ "date": "2019-12-16",
+ "time": "1:00pm – 4:00pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Course code printed as EC3239 (predecessor code of EC3123).",
+  "Cover header reads 'Resit Examination January 2019' while the exam date is 16 December 2019; recorded as printed.",
+  "Question 4 labels both the directory tree and the ls -l listing as 'Figure 1'; preserved as printed.",
+  "In 4(c) the permission string for classwork.sh is printed as '-rw------' (9 characters)."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Explain the responsibilities of following operating system managers:",
+   "items": [
+    "Device manager",
+    "Processor manager"
+   ],
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 4,
+   "text": "Describe the following types of operating system:",
+   "items": [
+    "Real-time systems",
+    "Embedded systems"
+   ],
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 4,
+   "text": "Explain the shared memory model in inter-process communication.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)(i)",
+   "marks": 5,
+   "text": "Consider the information in Table 1: Show the Gantt chart to illustrate the execution of the processes in Table 1 using Round Robin Scheduling algorithm with the time quantum = 10.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process Name",
+     "Burst Time"
+    ],
+    "rows": [
+     [
+      "P1",
+      "12"
+     ],
+     [
+      "P2",
+      "15"
+     ],
+     [
+      "P3",
+      "22"
+     ],
+     [
+      "P4",
+      "12"
+     ]
+    ]
+   },
+   "qid": "1(d)(i)"
+  },
+  {
+   "n": "1(d)(ii)",
+   "marks": 2,
+   "text": "Write the turnaround time of the processes in Table 1 using Round Robin scheduling algorithm.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process Name",
+     "Burst Time"
+    ],
+    "rows": [
+     [
+      "P1",
+      "12"
+     ],
+     [
+      "P2",
+      "15"
+     ],
+     [
+      "P3",
+      "22"
+     ],
+     [
+      "P4",
+      "12"
+     ]
+    ]
+   },
+   "qid": "1(d)(ii)"
+  },
+  {
+   "n": "1(e)",
+   "marks": 4,
+   "text": "Explain the deadlocks situation in dedicated device allocation.",
+   "qid": "1(e)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 6,
+   "text": "Explain fix memory partition and variable memory partition.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 6,
+   "text": "Assume that the main memory has the following five fixed partitions with the following sizes: 50KB, 250KB, 150KB, 450KB and 750KB (in order). Show how the First-fit algorithm would place the processes 210KB, 400KB, 140KB and 650KB (in order).",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 8,
+   "text": "Describe file system in operating system. Include file concept, file attributes and file operations in your description.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "Explain the central processing unit issue in operating system.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 10,
+   "text": "Model the relationship of non-network operating system with its resources category.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 6,
+   "text": "The distributed systems work in Wide Area Network (WAN) that involved more communication between nodes as compared to computation. The users have an impression that they are working on single machine. Explain the communication in distributed systems.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 9,
+   "text": "Differentiate THREE (3) issues in distributed operating systems.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 5,
+   "text": "Consider the following file structure (Figure 1): Write an appropriate Linux command for the following statements:",
+   "figure": "Figure 1 (directory tree): / contains /home and /etc. /home contains simon, rita and zulin. /etc contains default. simon contains activity; activity contains FRun2019. rita contains timetable; timetable contains Jan2019 and May2019. zulin contains club.",
+   "items": [
+    "i) View all files in directory timetable from directory /etc.",
+    "ii) Change directory from directory /etc to directory /FRun2019.",
+    "iii) Change directory from directory /FRun2019 to directory activity.",
+    "iv) View content of file default from directory activity",
+    "v) Change directory from /etc to directory zulin."
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 12,
+   "text": "Write an appropriate Linux command for the following statements:",
+   "items": [
+    "i) Adira has a file called /home/adira/exercise and she wants to copy it to /tmp with the file name, class_exercise.",
+    "ii) Nabilla wants to move a file named resource.txt from syura's home directory to the next lower directory, my_agenda.",
+    "iii) Naveen wants to remove a file called EC3239_NameList.",
+    "iv) Misbun wants to create the directories Sport, Healthy_info and Fans in the home directory.",
+    "v) You have a file called member.conf and you want to create a hard link called hardlinkmember.conf.",
+    "vi) You would like to add a new group called RecreationClub.",
+    "vii) Jasmine wants to a new user called Mawar from system.",
+    "viii) Jessica wants to modify a user ID of user Brown from 1223 to 1443.",
+    "ix) Marvin wants to switch account to Farid's user account.",
+    "x) You want to display all files in directory /sbin from your current working directory, EC2301.",
+    "xi) Juita wants to move file ingredients from directory /home/juita to directory /tmp."
+   ],
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 8,
+   "text": "Consider the information given in Figure 1: Write a single Linux command you would use to accomplish each of the following goals, in a minimal fashion. There should be no other rights granted. Assume the commands will be entered in the current working directory whose contents are shown above:",
+   "code": "[SuSE tmp 1298]$ ls -l\ntotal 32\n-rw-rw----  1 firdaus 1201  1523 2019-04-11 11:56 assignment1.txt\n-rwxrw----  1 firdaus 1201  2121 2019-03-12 11:56 quiz\n-rw-r--r--  1 firdaus 1201  2345 2019-03-10 11:56 convertNumber.c\n-rw-------  1 firdaus 1201 10760 2019-03-01 11:50 conf.\n-rw------   1 firdaus 1201  1020 2019-03-01 10:50 classwork.sh",
+   "items": [
+    "i) Allow the owner to execute the file assignment1.txt.",
+    "ii) Prevent all users except the owner from view and modify file quiz.",
+    "iii) Allow all members of group 1201 to modify the contents of file convertNumber.c.",
+    "iv) Base on permission in (iii), allow other members to modify and execute the file converNumber.c.",
+    "v) Allow the owner to execute, group and others to read the file conf.",
+    "vi) Base on permission in (v), allow the group members to modify the group and other users have no access to file conf.",
+    "vii) Change ownership of file classwork.sh from firdaus to janna.",
+    "viii) Allow all members of group 1201 to view the contents of file classwork.sh."
+   ],
+   "qid": "4(c)"
+  }
+ ]
+}

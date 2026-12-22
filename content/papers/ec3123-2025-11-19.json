@@ -1,0 +1,253 @@
+{
+ "id": "ec3123-2025-11-19",
+ "subject": "ec3123",
+ "file": "EC3123 (OSP).PDF",
+ "siteLabel": "19 November 2025",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, June 2025",
+ "course": "EC3123 (Operating Systems Principles)",
+ "date": "2025-11-19",
+ "time": "8.00AM – 11.00AM",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 2025' while the exam date is 19 November 2025; recorded as printed.",
+  "The marks for 1(a) are faint in the scan; 6 is consistent with Question 1 totalling 25 and with the identical question in the 13 May 2024 paper.",
+  "Sub-parts are numbered with capital Roman numerals (I, II, III) in this paper; normalised to (i), (ii), (iii).",
+  "Questions are almost identical to the 13 May 2024 paper; wording differences are kept as printed here."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Identify THREE (3) types of Dynamic Memory Allocation.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 10,
+   "text": "Draw a single and multiple partitions in memory for contiguous memory allocation.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 9,
+   "text": "Draw a Memory Compaction in a block diagram",
+   "qid": "1(c)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 8,
+   "text": "Identify the steps involved in SRTF (Shortest Remaining Time First) scheduling.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)(i)",
+   "marks": 11,
+   "text": "Based on Table 1, answers the following questions: Draw the Gantt chart for P1, P2 and P3.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process",
+     "Arrival Time",
+     "Burst Time"
+    ],
+    "rows": [
+     [
+      "P1",
+      "0",
+      "3"
+     ],
+     [
+      "P2",
+      "1",
+      "5"
+     ],
+     [
+      "P3",
+      "2",
+      "2"
+     ]
+    ]
+   },
+   "qid": "2(b)(i)"
+  },
+  {
+   "n": "2(b)(ii)",
+   "marks": 6,
+   "text": "Based on the Gantt chart from question 2b(I), write the average turnaround time and average waiting time.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process",
+     "Arrival Time",
+     "Burst Time"
+    ],
+    "rows": [
+     [
+      "P1",
+      "0",
+      "3"
+     ],
+     [
+      "P2",
+      "1",
+      "5"
+     ],
+     [
+      "P3",
+      "2",
+      "2"
+     ]
+    ]
+   },
+   "qid": "2(b)(ii)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 4,
+   "text": "Explain deadlock in computer systems and how it happens.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 12,
+   "text": "Describe the FOUR (4) necessary conditions for a deadlock to occur in a system.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 9,
+   "text": "Describe the THREE (3) strategies to handle the deadlock.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)(i)",
+   "marks": 2,
+   "text": "Write a Linux command based on the instructions below: Create a folder named \"University.\"",
+   "qid": "4(a)(i)"
+  },
+  {
+   "n": "4(a)(ii)",
+   "marks": 2,
+   "text": "Write a Linux command based on the instructions below: Remove the non-empty folder named \"Student\".",
+   "qid": "4(a)(ii)"
+  },
+  {
+   "n": "4(b)(i)",
+   "marks": 6,
+   "text": "Based on Table 2, answer the following questions: Show Linux commands for creating all the groups.",
+   "table": {
+    "caption": "Table 2",
+    "headers": [
+     "No.",
+     "Group Name",
+     "Group ID",
+     "Username",
+     "User ID"
+    ],
+    "rows": [
+     [
+      "1",
+      "UIUX",
+      "3000",
+      "David",
+      "3001"
+     ],
+     [
+      "2",
+      "Programmer",
+      "4000",
+      "Lim",
+      "4001"
+     ],
+     [
+      "3",
+      "Marketing",
+      "5000",
+      "Husin",
+      "5001"
+     ],
+     [
+      "4",
+      "Marketing",
+      "5000",
+      "Edry",
+      "5002"
+     ]
+    ]
+   },
+   "qid": "4(b)(i)"
+  },
+  {
+   "n": "4(b)(ii)",
+   "marks": 8,
+   "text": "Based on Table 2: Show Linux commands for creating all the usernames.",
+   "table": {
+    "caption": "Table 2",
+    "headers": [
+     "No.",
+     "Group Name",
+     "Group ID",
+     "Username",
+     "User ID"
+    ],
+    "rows": [
+     [
+      "1",
+      "UIUX",
+      "3000",
+      "David",
+      "3001"
+     ],
+     [
+      "2",
+      "Programmer",
+      "4000",
+      "Lim",
+      "4001"
+     ],
+     [
+      "3",
+      "Marketing",
+      "5000",
+      "Husin",
+      "5001"
+     ],
+     [
+      "4",
+      "Marketing",
+      "5000",
+      "Edry",
+      "5002"
+     ]
+    ]
+   },
+   "qid": "4(b)(ii)"
+  },
+  {
+   "n": "4(c)(i)",
+   "marks": 1,
+   "text": "Figure 1 shows the permission of a file named \"library\". Provide the command based on the instructions given: Identify the permission for the file named \"library\".",
+   "code": "drwxr-xr-x 2 root root   96 Mar 18 15:44 NU\n-rwxrwxrwx 1 root root    0 Mar 18 15:31 afternoon\ndrwxr-xr-x 2 root root   48 Jun 16  2006 bin\n-rw-r--r-- 1 root root    0 Apr  7 09:29 library\nlinux-w2dk:~ #",
+   "figure": "Figure 1: a terminal (Shell - Konsole) screenshot of a directory listing.",
+   "qid": "4(c)(i)"
+  },
+  {
+   "n": "4(c)(ii)",
+   "marks": 3,
+   "text": "Modify the file permissions so that all users and groups can read and write.",
+   "qid": "4(c)(ii)"
+  },
+  {
+   "n": "4(c)(iii)",
+   "marks": 3,
+   "text": "Modify the owner of the file to John.",
+   "qid": "4(c)(iii)"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "ec3122-2025-11-21",
+ "subject": "ec3122",
+ "file": "EC3122 (WD).PDF",
+ "siteLabel": "21 November 2025",
+ "header": "Bachelor in Information Technology (Honours) — Final Examination, June 2025",
+ "course": "EC3122 (Web Development)",
+ "date": "2025-11-21",
+ "time": "2.00 pm – 5.00 pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 2025' while the exam date is 21 November 2025; recorded as printed.",
+  "The PDF contains printed page 2 twice (PDF pages 3 and 5); the duplicate was ignored."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 10,
+   "text": "Briefly explain the following multimedia elements.",
+   "items": [
+    "i. Animation (2 marks)",
+    "ii. Audio (2 marks)",
+    "iii. Images (2 marks)",
+    "iv. Text (2 marks)",
+    "v. Video (2 marks)"
+   ],
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 6,
+   "text": "Briefly describe the following components related to web development.",
+   "items": [
+    "i. Hyperlink (2 marks)",
+    "ii. Client (2 marks)",
+    "iii. Server (2 marks)"
+   ],
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 9,
+   "text": "Briefly discuss at least THREE (3) main website designs used in web development.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 4,
+   "text": "Briefly explain each of the following HTML semantic elements.",
+   "items": [
+    "i. <head> tag (2 marks)",
+    "ii. <footer> tag (2 marks)"
+   ],
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 15,
+   "text": "Write a HTML code to create the table given above.",
+   "table": {
+    "caption": "Table 1: Ordering Table",
+    "headers": [
+     "Order Num.",
+     "Item",
+     "Amount"
+    ],
+    "rows": [
+     [
+      "001",
+      "Smartphone",
+      "35"
+     ],
+     [
+      "002",
+      "Laptop",
+      "22"
+     ],
+     [
+      "004",
+      "Tablet",
+      "1"
+     ]
+    ]
+   },
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 6,
+   "text": "Write a HTML code that describe the menu above in description list format.",
+   "table": {
+    "caption": "Table 2: Café Menu",
+    "headers": [
+     "Menu Num.",
+     "Menu",
+     "Description"
+    ],
+    "rows": [
+     [
+      "11",
+      "Cappuccino",
+      "Hot espresso with steamed milk foam"
+     ],
+     [
+      "32",
+      "Chicken Sandwich",
+      "Grilled chicken with lettuce and mayo on toasted bread"
+     ],
+     [
+      "74",
+      "Blueberry Muffin",
+      "Freshly baked muffin with blueberries"
+     ]
+    ]
+   },
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 9,
+   "text": "Explain THREE (3) data types of variables for JavaScript. Give at least ONE (1) example of the data types.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 6,
+   "text": "Rewrite the following switch case statement into an if...else statement.",
+   "code": "switch (true) {\n  case (marks >= 90):\n    grade = \"A+\";\n    break;\n  case (marks >= 80):\n    grade = \"A\";\n    break;\n  case (marks >= 70):\n    grade = \"B\";\n    break;\n  case (marks >= 60):\n    grade = \"C\";\n    break;\n  case (marks >= 50):\n    grade = \"D\";\n    break;\n  default:\n    grade = \"Fail\";\n}",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 6,
+   "text": "Write the output of the nested for loop statement below.",
+   "code": "const places = [\"Kathmandu\", \"Pokhara\", \"Lumbini\", \"Chitwan\"];\n\n// Nested for loop to display pairs of places\nfor (let i = 0; i < places.length; i++) {\n  for (let j = i + 1; j < places.length; j++) {\n    console.log(`${places[i]} and ${places[j]}`);\n  }\n}",
+   "qid": "3(c)"
+  },
+  {
+   "n": "3(d)",
+   "marks": 4,
+   "text": "Write all the values of i of the do...while statement.",
+   "code": "let i = 0;\n\ndo {\n  console.log (\"Current value of i:\", i);\n  i++;\n} while (i < 6);",
+   "qid": "3(d)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 6,
+   "text": "Briefly explain the following types of CSS selectors.",
+   "items": [
+    "i. Class selector. (2 marks)",
+    "ii. Element selector. (2 marks)",
+    "iii. ID selector. (2 marks)"
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 15,
+   "text": "A website requirement requires a programmer to code a specific styling: blue background colour, red text and green heading. Write a CSS code for each of the given way of inserting CSS into a HTML file.",
+   "items": [
+    "i. Inline (5 marks)",
+    "ii. Internal (5 marks)",
+    "iii. External (5 marks)"
+   ],
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 4,
+   "text": "Write the animation output from the given CSS animation code.",
+   "code": "<style>\n  /* Define the animation */\n  @keyframes moveBox {\n    from { transform: translateX(0px); }\n    to { transform: translateX(200px); }\n  }\n\n  /* Apply the animation to an element */\n  .box {\n    width: 100px;\n    height: 100px;\n    background-color: orange;\n    animation: moveBox 2s infinite alternate;\n  }\n</style>",
+   "qid": "4(c)"
+  }
+ ]
+}

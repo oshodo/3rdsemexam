@@ -1,0 +1,255 @@
+{
+ "id": "ec3123-2023-09-26",
+ "subject": "ec3123",
+ "file": "EC3123(EC3239)-SEPT_2023.pdf",
+ "siteLabel": "26 September 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, June 2023",
+ "course": "EC3123 & EC3239 (Operating Systems Principles)",
+ "date": "2023-09-26",
+ "time": "8.00am – 11.00am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 2023' while the exam date is 26 September 2023; recorded as printed.",
+  "The '(4 MARKS)' for 2(c) is printed at the foot of page 1, separated from the question text on page 2.",
+  "Both the scheduling table (Q2) and the permissions table (Q3) are captioned 'Table 1' in the paper.",
+  "In 4(b) some permission strings use typographic dashes (e.g. 'rwx r—r—'); shown with the standard form in brackets, which is an interpretation."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Define how the operating system works.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 5,
+   "text": "List any FIVE (5) resources of networked operating system.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 6,
+   "text": "Explain THREE (3) tasks that performed by the operating system to support the system components.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 8,
+   "text": "Given the model of non-networks operating system in Figure 1: Describe FOUR (4) tasks that each of the sub-system has to perform.",
+   "figure": "Figure 1: A pyramid model with 'User Command Interface' at the apex, connected to Processor Manager, Memory Manager, Device Manager and File Manager at the base, with the four managers also interconnected (dashed lines).",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 9,
+   "text": "Explain THREE (3) types of scheduler in operating system.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)(i)",
+   "marks": 2,
+   "text": "Given the following processes and burst time in Table 1. Draw a Gantt Chart for Priority scheduling algorithm.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process",
+     "Burst Time",
+     "Priority"
+    ],
+    "rows": [
+     [
+      "P1",
+      "10",
+      "2"
+     ],
+     [
+      "P2",
+      "15",
+      "1"
+     ],
+     [
+      "P3",
+      "20",
+      "3"
+     ],
+     [
+      "P4",
+      "25",
+      "4"
+     ]
+    ]
+   },
+   "qid": "2(b)(i)"
+  },
+  {
+   "n": "2(b)(ii)",
+   "marks": 2,
+   "text": "Draw a Gantt Chart for Round Robin scheduling algorithm with the Time Quantum = 8.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process",
+     "Burst Time",
+     "Priority"
+    ],
+    "rows": [
+     [
+      "P1",
+      "10",
+      "2"
+     ],
+     [
+      "P2",
+      "15",
+      "1"
+     ],
+     [
+      "P3",
+      "20",
+      "3"
+     ],
+     [
+      "P4",
+      "25",
+      "4"
+     ]
+    ]
+   },
+   "qid": "2(b)(ii)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 4,
+   "text": "Write the Turnaround Time of the scheduling algorithms in Question 2(b)(i) and Question 2(b)(ii).",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 4,
+   "text": "Discuss any TWO (2) benefits of multithreading in operating system.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "2(e)",
+   "marks": 4,
+   "text": "Discuss the Starvation Philosophy shown in Figure 2.",
+   "figure": "Figure 2: Five philosophers (P1–P5) seated around a bowl of spaghetti with five forks (F1–F5) between them; P2 is labelled 'Waiting for F1'.",
+   "qid": "2(e)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 6,
+   "text": "Write about the concept of paging and it's implementation in the memory.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 7,
+   "text": "Illustrate a figure that show the shared pages for three processes; P1, P2 and P3 in memory management.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 12,
+   "text": "Given the following information on users, files and permission modes in Table 1: The user's home directory as follows: /home/Sonia, /home/Jaya, /home/Nisa. Based on the information given Table 1, draw the hierarchical/ tress structure including the user's home directories, directories and files.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "User",
+     "Directory Name",
+     "File_1",
+     "File_2",
+     "File_3",
+     "File_4",
+     "File_5"
+    ],
+    "rows": [
+     [
+      "Sonia",
+      "EC3122",
+      "Read",
+      "Read Write",
+      "Read Write",
+      "Owner Read Write Execute",
+      "Read Write"
+     ],
+     [
+      "Jaya",
+      "EC3127",
+      "Read Write",
+      "Owner Read Write Execute",
+      "Read Write",
+      "Read",
+      "Read Write"
+     ],
+     [
+      "Nisa",
+      "EC3120",
+      "Owner Read Write Execute",
+      "Read",
+      "Owner Read Write Execute",
+      "Read",
+      "Read Write"
+     ]
+    ]
+   },
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 5,
+   "text": "Define the function of following commands of Ubuntu Linux operating system:",
+   "items": [
+    "pwd",
+    "whoami",
+    "man login",
+    "sudo su –",
+    "rm -r"
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 8,
+   "text": "Write a single Ubuntu Linux command in octal form to set the following permissions for the file name assignment:",
+   "items": [
+    "rwx rwx rwx",
+    "rwx r—r— [rwx r-- r--]",
+    "rw- rw- rw-",
+    "rw- --- ---",
+    "rwx r-w ---",
+    "rwx --- ---",
+    "rwx rw—r— [rwx rw- r--]",
+    "rw- rw- r--"
+   ],
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 12,
+   "text": "Assume that the current working directory is /home/wanashekin. Write a single Linux commands for the following statements:",
+   "items": [
+    "i. User Wanashekin wants to remove two empty directories called EC2339_Final Examination and EC3123_Lab. (1 mark)",
+    "ii. User Wanashekin wants to create a directory called MyDiary. (1 mark)",
+    "iii. User Wanashekin wants to create a file called Monthly_Activity in directory MyDiary. (1 mark)",
+    "iv. User Wanashekin wants to create a file called My_Assignment with some data in directory /home/wanashekin. (1 mark)",
+    "v. User Wanashekin wants to view the list of files and file permissions in directory /home/wanashekin. (1 mark)",
+    "vi. User Wanashekin wants to add a new user with user's home directory called Maria in the system. (1 mark)",
+    "vii. User Wanashekin wants to remove user Maria from the system. (1 mark)",
+    "viii. User Wanashekin wants to add a new group called Junior with primary group ID 2100. (1 mark)",
+    "ix. User Wanashekin wants to create a text file called Event.txt. (1 mark)",
+    "x. User Wanashekin wants to view the list of files in directory /tmp from home directory. (1 mark)",
+    "xi. User Wanashekin wants to move house3 and house4 to the $HOME/projects/houses/doors directory. (1 mark)",
+    "xii. User Wanashekin want to create nine empty files (house1 to house9) in directory projects (1 mark)"
+   ],
+   "qid": "4(c)"
+  }
+ ]
+}

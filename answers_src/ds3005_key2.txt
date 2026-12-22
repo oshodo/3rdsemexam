@@ -1,0 +1,76 @@
+2025-05-27#A4|C|m|Statistics provide numerical evidence and detail (the idea kept as the answer in other versions of this question).
+2025-05-27#A5|D|m|A full declarative sentence stating what will be explained; A and B are titles, C is persuasive.
+2025-05-27#A7|C|h|An audience analysis.
+2025-05-27#A8|D|h|Grabbing attention is a function of the introduction.
+2025-05-27#A9|A|h|Facts, statistics and expert testimony.
+2025-05-27#A10|A|h|Layers from crust to core are arranged by physical position - spatial.
+2025-05-27#A11|C|h|Development through centuries - chronological.
+2025-05-27#A12|A|h|Teaching how to write a resume is informative.
+2025-05-27#A13|B|h|Patchwork plagiarism.
+2025-05-27#A14|C|h|Frame of reference.
+2025-05-27#A16|A|h|Empathic listening.
+2025-05-27#A18|A|h|Cartoons, real fruit and picture cards suit young children; a detailed nutrition chart is too complex.
+2025-05-27#A20|A|h|"Technology" is too broad.
+2025-05-27#A21|D|m|"Impact of X on Y" naturally divides into causes and effects - cause-effect order (topical is also defensible).
+2025-05-27#A22|C|h|Presenting neutral facts is informative, not persuasive.
+2025-05-27#A24|D|h|A rhetorical question.
+2025-05-27#A25|B|h|Egocentrism.
+2025-05-27#A26|A|h|Pathos = appeal to emotion.
+2025-05-27#A27|A|h|Credibility, trust and showing knowledge are ethos; arguments from reasons and facts are logos.
+2025-05-27#A28|B|h|Slippery slope.
+2025-05-27#A29|A|h|False cause.
+2025-05-27#A30|B|h|Reasoning from principle (general rule applied to a specific case).
+2025-11-27#A1|D|m|A declarative sentence the speaker can explain; A and C are titles, B is persuasive.
+2025-11-27#A2|C|h|An audience analysis.
+2025-11-27#A3|B|h|Influencing the audience to act is persuasive.
+2025-11-27#A4|B|h|Personal opinion without evidence is the weakest support.
+2025-11-27#A6|D|m|People think faster than speakers talk; the gap between thoughts while listening is "spare brain time", which a good listener uses to review the message instead of wandering.
+2025-11-27#A7|A|h|Claiming one's own culture is superior is ethnocentrism.
+2025-11-27#A8|A|m|To provide numerical evidence.
+2025-11-27#A9|B|h|Visualization.
+2025-11-27#A10|D|h|Emotional support for a friend - empathic listening.
+2025-11-27#A12|C|h|Frame of reference.
+2025-11-27#A13|D|h|Grabbing attention belongs to the introduction.
+2025-11-27#A14|A|h|Prepare questions, record accurately and listen actively; never invent information.
+2025-11-27#A15|D|h|A question offering fixed choices (yes/no) is a fixed-alternative question.
+2025-11-27#A17|D|h|Evolution through decades - chronological.
+2025-11-27#A18|A|h|Claiming men are financially better than women is gender-biased.
+2025-11-27#A19|A|h|North to south through a city - spatial.
+2025-11-27#A23|A|h|Empathic listening.
+2025-11-27#A24|B|h|A transition.
+2025-11-27#A25|B|h|Choosing photos to get more views is not about the negative impact of social media.
+2025-11-27#A26|A|h|Cartoon, real food and picture cards suit kindergarten children; a detailed calorie chart does not.
+2025-11-27#A27|C|h|To form a sense of authority and expertise.
+2025-11-27#A28|A|h|"Animals" is too broad.
+2025-11-27#A31|C|h|Logos = logical explanation.
+2025-11-27#A32|A|h|I, II and III are ethos; IV is logos.
+2025-11-27#A34|D|h|Attention, Need, Satisfaction, Visualization, Action.
+2025-11-27#A36|D|h|A rhetorical question.
+2025-11-27#A37|A|h|Pathos = appeal to emotion.
+2025-11-27#A39|B|h|Attacking Dr. Hassan's appearance instead of his suggestion is ad hominem.
+2025-11-27#A40|B|h|Reasoning from principle.
+2026-02-27#A1|B|h|To share knowledge and ideas.
+2026-02-27#A2|C|m|The only declarative sentence that states what will be explained; A is a title, B and D are questions.
+2026-02-27#A3|D|h|Frame of reference.
+2026-02-27#A4|C|h|An audience analysis.
+2026-02-27#A5|D|h|All four.
+2026-02-27#A7|D|m|Every option includes hobbies, so the intended answer is all four. Strictly, age, gender and cultural background matter most for this topic.
+2026-02-27#A9|A|h|Architectural features described by location - spatial.
+2026-02-27#A10|B|h|Steps in order - sequential.
+2026-02-27#A12|B|h|Statistics, expert testimony and specific examples.
+2026-02-27#A15|B|h|"Picture waking up..." - visualization.
+2026-02-27#A16|A|h|Quoting Nelson Mandela - quotation.
+2026-02-27#A17|C|h|Empathic listening.
+2026-02-27#A20|D|h|History from early experiments to modern - chronological.
+2026-02-27#A21|A|h|Asking for support for an initiative is persuasive.
+2026-02-27#A22|A|h|Do not invent missing details; I, II and III are correct practice.
+2026-02-27#A23|A|h|A 1-5 agreement scale is a Likert (scale) question.
+2026-02-27#A25|A|h|"Are Men Smarter than Women?" invites gender bias.
+2026-02-27#A26|A|h|North to south across a country - spatial.
+2026-02-27#A28|A|h|Empathic listening.
+2026-02-27#A31|A|h|A cartoon, a real toothbrush and picture cards suit young children; an enamel microstructure schematic does not.
+2026-02-27#A33|C|h|Citing a qualified expert - expert statement (testimony).
+2026-02-27#A36|A|h|I, II and III.
+2026-02-27#A38|B|h|Satisfaction explains the solution to the problem.
+2026-02-27#A39|B|h|Slippery slope.
+2026-02-27#A40|D|h|Appeal to tradition.

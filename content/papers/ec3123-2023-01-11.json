@@ -1,0 +1,279 @@
+{
+ "id": "ec3123-2023-01-11",
+ "subject": "ec3123",
+ "file": "EC3123(EC3239)-JAN_2023.PDF",
+ "siteLabel": "11 January 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, July 2022",
+ "course": "EC3123/EC3239 (Operating Systems Principles)",
+ "date": "2023-01-11",
+ "time": "2.00pm – 5.00pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination July 2022' while the exam date is 11 January 2023; recorded as printed.",
+  "This paper has FIVE questions of 20 marks each.",
+  "In 5(c) the printed permission strings use typographic dashes (e.g. 'r—r—r—', 'rwx——', 'rw-r——'); they are shown with the standard 9-character form in brackets, which is an interpretation."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "What is operating system?",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 6,
+   "text": "Discuss THREE (3) aims of operating system in providing supports for the system components.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 4,
+   "text": "Describe any TWO (2) tasks that the subsystem manager must perform in operating system.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 4,
+   "text": "Network manager provides a convenient way for users to share resources while controlling users' access to it. Explain with examples TWO (2) categories of network manager resources.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 6,
+   "text": "Explain TWO (2) communication models in operating system.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)(i)",
+   "marks": 1,
+   "text": "Table 1 contains the process ID, arrival time, CPU time and priority. Based on the information in Table 1, draw the Gantt Chart for the following process scheduling: Priority Scheduling.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process ID",
+     "Arrival Time",
+     "CPU Time",
+     "Priority"
+    ],
+    "rows": [
+     [
+      "P1",
+      "0",
+      "20",
+      "3"
+     ],
+     [
+      "P2",
+      "1",
+      "15",
+      "2"
+     ],
+     [
+      "P3",
+      "2",
+      "25",
+      "1"
+     ],
+     [
+      "P4",
+      "3",
+      "10",
+      "4"
+     ],
+     [
+      "P5",
+      "4",
+      "5",
+      "5"
+     ]
+    ]
+   },
+   "qid": "2(b)(i)"
+  },
+  {
+   "n": "2(b)(ii)",
+   "marks": 2,
+   "text": "Based on the information in Table 1, draw the Gantt Chart for the following process scheduling: Round Robin Scheduling with Time Quantum = 20 ms.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process ID",
+     "Arrival Time",
+     "CPU Time",
+     "Priority"
+    ],
+    "rows": [
+     [
+      "P1",
+      "0",
+      "20",
+      "3"
+     ],
+     [
+      "P2",
+      "1",
+      "15",
+      "2"
+     ],
+     [
+      "P3",
+      "2",
+      "25",
+      "1"
+     ],
+     [
+      "P4",
+      "3",
+      "10",
+      "4"
+     ],
+     [
+      "P5",
+      "4",
+      "5",
+      "5"
+     ]
+    ]
+   },
+   "qid": "2(b)(ii)"
+  },
+  {
+   "n": "2(b)(iii)",
+   "marks": 5,
+   "text": "Based on the information in Table 1 and Gantt Chart in Question 2b(i) and 2b(ii), write the Waiting Time for Priority Scheduling and Round Robin Scheduling.",
+   "table": {
+    "caption": "Table 1",
+    "headers": [
+     "Process ID",
+     "Arrival Time",
+     "CPU Time",
+     "Priority"
+    ],
+    "rows": [
+     [
+      "P1",
+      "0",
+      "20",
+      "3"
+     ],
+     [
+      "P2",
+      "1",
+      "15",
+      "2"
+     ],
+     [
+      "P3",
+      "2",
+      "25",
+      "1"
+     ],
+     [
+      "P4",
+      "3",
+      "10",
+      "4"
+     ],
+     [
+      "P5",
+      "4",
+      "5",
+      "5"
+     ]
+    ]
+   },
+   "qid": "2(b)(iii)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 6,
+   "text": "Explain any THREE (3) conditions of deadlocks in operating system.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 2,
+   "text": "Describe the concept of swapping in memory.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 8,
+   "text": "Explain TWO (2) types of fragmentations in memory with example of figure.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 10,
+   "text": "Discuss TWO (2) problems in memory paging and TWO (2) solutions for each problem.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 8,
+   "text": "Explain the following types of file access in operating system:",
+   "items": [
+    "i. Sequential File",
+    "ii. Indexed Sequential File"
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 6,
+   "text": "Describe with an example, the character-oriented device and block-oriented device.",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 6,
+   "text": "Discuss SIX (6) typical duties of a clock driver in in device management.",
+   "qid": "4(c)"
+  },
+  {
+   "n": "5(a)",
+   "marks": 4,
+   "text": "List any FOUR (4) system files in Ubuntu Linux operating system.",
+   "qid": "5(a)"
+  },
+  {
+   "n": "5(b)",
+   "marks": 10,
+   "text": "Assume that the current working directory is /home/ricky. Write an appropriate Linux commands for the following statements:",
+   "items": [
+    "i. Ricky wants to create two empty directories called EC3123_Exercise and EC3123_Assignment.",
+    "ii. Ricky changes to directory EC3123_Exercise and wants to create two files called Exercise1 and Exercise 2.",
+    "iii. Ricky wants to remove file Exercise 1 from the system.",
+    "iv. Ricky wants to remove directory EC3123_Exercise and any files and subdirectories it contains.",
+    "v. Ricky wants to view the list of files and file permissions in directory EC3123_Assignment.",
+    "vi. Ricky wants to add a new user with user's home directory called Yusma in the system.",
+    "vii. Ricky wants to set a password for user Yusma.",
+    "viii. Ricky wants to add a new group called SeniorGroup with primary group ID 5100.",
+    "ix. Ricky wants to create a text file called Reports.txt and insert some texts in the file.",
+    "x. Ricky wants to view the list of files in directory /etc from home directory."
+   ],
+   "qid": "5(b)"
+  },
+  {
+   "n": "5(c)",
+   "marks": 6,
+   "text": "Write a single Ubuntu Linux command in octal form to set the following permissions for the file name assignment:",
+   "items": [
+    "i. rwxrwxrwx :",
+    "ii. r-xr-xr-x :",
+    "iii. r—r—r— : [r--r--r--]",
+    "iv. rwx—— : [rwx------]",
+    "v. rw-r—— : [rw-r-----]",
+    "vi. rwxrw-rw- :"
+   ],
+   "qid": "5(c)"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "ec3103-2026-02-18",
+ "subject": "ec3103",
+ "file": "EC3103 IS.PDF",
+ "siteLabel": "18 February 2026",
+ "header": "Bachelor in Information Technology (Hons) — Final Examination, December 2025",
+ "course": "EC3103 (Introduction to Information Systems)",
+ "date": "2026-02-18",
+ "time": "2.00 pm – 5.00 pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination December 2025' while the exam date is 18 February 2026; recorded as printed.",
+  "The PDF contains printed page 2 twice; the duplicate was ignored.",
+  "The last page ends with '-END OF MARKING SCHEME-' although the document is a question paper (no answers are included); preserved as printed.",
+  "1(c): the introductory paragraph is about agile companies, but the actual task asks to differentiate the old and new marketplace; wording preserved as printed."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Briefly describe TWO (2) types of transaction process.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 4,
+   "text": "Briefly discuss the advantages of IT careers.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 6,
+   "text": "Becoming an agile company is essential in IT because it helps organizations keep pace with fast-moving technology and shifting customer needs. By emphasizing iterative delivery, regular customer feedback, and cross-functional teamwork, agile ways of working enable teams to ship high-quality, innovative solutions faster. This flexibility helps businesses remain competitive, seize market opportunities quickly, and consistently deliver value in a constantly changing environment. Differentiate the old marketplace and the new marketplace of the Information Technology.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 9,
+   "text": "A remote-first IT advisory firm, NovaBridge Consulting, delivers DevOps optimization and data privacy services to clients worldwide. When a critical zero-day vulnerability triggers widespread system outages across several customer environments, NovaBridge quickly mobilizes its distributed rapid-response squad. Using agile sprints, real-time collaboration channels, and automated deployment pipelines, the team rolls out patches, mitigations, and monitoring enhancements within the same day. By combining a virtual operating model with adaptive execution, NovaBridge restores stability fast, deepens client confidence, and earns new engagements through strong referrals.\n\nAnalyze the scenario above and explain the basic business strategies that the virtual company can use in their operation.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 6,
+   "text": "Briefly explain the THREE (3) basic functions of a system.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 4,
+   "text": "Briefly discuss the term 'data' and 'information'.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 8,
+   "text": "The business use of IT refers to applying technology to strengthen day-to-day operations, support better decision-making, and deliver greater value to customers. By automating and improving processes, IT helps organizations use resources more effectively, boost efficiency, reduce costs, and gain a competitive edge. It also fuels innovation by enabling new products, services, and business models, while improving customer interactions and supporting data-driven strategies.\n\nDifferentiate at least FOUR (4) ways to implement the basic strategies in the business use in Information Technology.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 7,
+   "text": "GlowFit, an online fitness subscription platform, introduced an AI-powered personalization engine that tailors workout plans and nutrition suggestions based on each user's goals, activity patterns, and in-app behavior. By leveraging IT and analytics, GlowFit made it easier for members to find relevant programs, improved engagement, and lifted upgrade conversions—raising average revenue per user by 18%. This smart use of technology enhanced convenience and results for customers while strengthening retention and driving overall growth.\n\nAnalyze the given scenario and discuss the best practices a company can apply to enhance customer values.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 6,
+   "text": "Briefly explain the importance of understanding the ethics of the Information System profession.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 4,
+   "text": "Briefly describe at least TWO (2) common ethical issues in Information Systems.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 9,
+   "text": "The digital divide is the gap between groups or areas that have reliable access to modern information and communication technologies (like the internet, smartphones, and computers) and those that don't. This imbalance can widen social and economic inequality by limiting people's access to education, employment, government services, and opportunities for growth.\n\nIn a rural district, many households have weak internet coverage and can't afford laptops. When a school shifts to online learning for assignments and exams, students in that area struggle to attend live classes, download materials, or submit work on time. Meanwhile, students in nearby urban neighborhoods with stable broadband and personal devices continue learning smoothly—leading to a growing gap in grades, skills, and future opportunities.\n\nAnalyse the paragraph above and describe the ethical dilemmas of digital divide.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "3(d)",
+   "marks": 6,
+   "text": "Centralized data control means keeping an organization's data storage, management, and access in one primary system or location, usually governed by a single owner or team. This setup streamlines administration, ensures consistent access rules, and promotes uniform data standards across the organization. Tools like Google Drive and enterprise platforms from Salesforce and AWS support centralized control, improving accessibility, collaboration, and oversight.\n\nBased on the given statement, compare the advantages and disadvantages of centralized data control.",
+   "qid": "3(d)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 6,
+   "text": "Briefly describe THREE (3) types of system abuses.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 4,
+   "text": "Briefly discuss the main approaches for minimizing vulnerability.",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 6,
+   "text": "Security controls in risk management are the safeguards an organization puts in place to recognize, reduce, and handle risks affecting its systems and data. They typically fall into three groups—preventive measures to stop issues before they occur, detective measures to spot threats or weaknesses, and corrective measures to respond and recover quickly. By applying these controls, organizations can protect critical assets, meet regulatory requirements, and sustain reliable operations.\n\nBased on the given statements, analyze the business values for a company to invest in security.",
+   "qid": "4(c)"
+  },
+  {
+   "n": "4(d)",
+   "marks": 9,
+   "text": "Fighting cybercrime requires strong safeguards to defend systems, networks, and information from malicious activity. Organizations rely on protections such as firewalls, intrusion detection tools, and encryption to block unauthorized access and reduce risk. Effective efforts also depend on cooperation among governments, businesses, and law enforcement to investigate and prosecute offenders. Training and awareness initiatives help people spot and handle threats like phishing and malware. Ongoing monitoring, timely patching, and well-practiced incident response plans improve an organization's ability to withstand constantly changing attack methods.\n\nAnalyze the paragraph above and discuss FOUR (4) methods for combatting cybercrime. Additionally, identify ONE (1) law or regulation that is used for cybercrime prevention.",
+   "qid": "4(d)"
+  }
+ ]
+}

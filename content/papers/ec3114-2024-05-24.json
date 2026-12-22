@@ -1,0 +1,95 @@
+{
+ "id": "ec3114-2024-05-24",
+ "subject": "ec3114",
+ "file": "EC3114-MAY_2024.PDF",
+ "siteLabel": "24 May 2024",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, January 2024",
+ "course": "EC3114 (Software Modeling and Analysis)",
+ "date": "2024-05-24",
+ "time": "8.00AM – 11.00AM",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination January 2024' while the exam date is 24 May 2024; recorded as printed."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 15,
+   "text": "Draw a state diagram that describes the lifetime of a DVD in a DVD rental store. You can assume that a DVD is purchased, packaged properly (plastic case with identification information on the outside), put in the DVD store database, and is then put up for rental. Customers, who choose to rent it, check it out and return it in 3 days. If a customer fails to return it, the store calls him/her the next day. The call is repeated a second time after 2 more days, and if the DVD is not returned within 2 more days, the store delegates the matter to a collection agency and removes the DVD from its collection. If the DVD is damaged on return, it is removed from the collection database also. Finally, if the DVD is missing during the annual store inventory, it is removed from the collection database as well.\n\nMake sure to define events, conditions, and actions for transitions in your diagram, where appropriate",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 10,
+   "text": "To buy a book electronically from chapters.com, a customer needs to select the book from a list provided by Chapters' ecommerce system, provide credit card information to the system, and then the system gets authorization from the bank for the payment, and if positive confirms the sale. The order is then sent to the orders department and when the book becomes available, it is shipped to the customer. Also, the order department charges the customer's credit card by informing the bank of the amount.\n\nDraw a sequence diagram that models this process. Make sure to model all relevant actors and the interactions between them. Do show explicitly the time intervals when different actors actively participate in the process you are modeling.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 10,
+   "text": "Listed below are some investigation techniques that can be used when analyzing a system. For each, give a scenario situation, or circumstance where that technique may not be suitable or effective even if information is available and you have access to users.",
+   "items": [
+    "I. Document review",
+    "II. Interview",
+    "III. Observation",
+    "IV. Document sampling",
+    "V. Questionnaire"
+   ],
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 3,
+   "text": "Explain the difference between structural modelling, functional modelling and behavioural modelling.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 12,
+   "text": "IT projects may fail for one or more reasons. Give THREE (3) reasons for failure in product quality and THREE (3) reasons for failure in IT team productivity.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 12,
+   "text": "Discuss SIX (6) different types of stakeholders who might be interested in new system development and could help in providing requirements.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 8,
+   "text": "Differentiate between functional and non-functional requirements. Write TWO (2) examples of each requirement.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 5,
+   "text": "List any FIVE (5) Object Oriented Modelling.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 12,
+   "text": "Discuss any SIX (6) roles of members of the software development team who are involved in a new system",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 9,
+   "text": "Discuss THREE (3) types of scenarios in use case analysis",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 4,
+   "text": "Explain FOUR (4) objectives of requirement analysis.",
+   "qid": "4(c)"
+  }
+ ]
+}

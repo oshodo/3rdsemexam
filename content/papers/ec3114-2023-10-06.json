@@ -1,0 +1,123 @@
+{
+ "id": "ec3114-2023-10-06",
+ "subject": "ec3114",
+ "file": "EC3114-OCT_2023.PDF",
+ "siteLabel": "6 October 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, June 2023",
+ "course": "EC3114 (Software Modelling and Analysis)",
+ "date": "2023-10-06",
+ "time": "8.00 am – 11.00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 2023' while the exam date is 6 October 2023; recorded as printed."
+ ],
+ "cases": {
+  "polo": "Polo Travel Agency System (for Question 3 and Question 4)\n\nPolo is a small travel agency based in England. They specialize in organizing and booking air trips to various remote and exotic destinations. They have access to a worldwide database of airlines and the corresponding flights. The main activities of the agency are:\n\ni) Plan a new air trip for a specific customer. Each trip may include a few separate flights and possible excursions between flights.\n\nii) Book a trip. This involves reserving a seat on each flight and a place on any selected excursions. The customer must pay a deposit before the trip booking goes ahead. This booking must be confirmed within one week or cancelled.\n\nIn addition to the above, the agency needs to be able to amend the details of an air trip (including changing any reservations that have been made) or cancel the trip if necessary."
+ },
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 4,
+   "text": "Discuss FOUR (4) purposes of requirement engineering analysis.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 5,
+   "text": "State any FIVE (5) sections commonly found in software requirement specifications (SRS).",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 6,
+   "text": "Explain THREE (3) phases of requirements engineering.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 10,
+   "text": "Discuss FIVE (5) interview fact-finding methods in requirements engineering. Include the criteria used during interviews and the types of information uncovered in interview sessions.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 8,
+   "text": "Explain the advantages of the following techniques for establishing user requirements:",
+   "items": [
+    "i. Interviews.",
+    "ii. Questionnaires.",
+    "iii. Workshops.",
+    "iv. Document Sampling."
+   ],
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 9,
+   "text": "Explain the following terms used in Stakeholder Analysis:",
+   "items": [
+    "i. Primary stakeholders.",
+    "ii. Secondary stakeholders.",
+    "iii. Tertiary stakeholders."
+   ],
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 5,
+   "text": "What does it mean to say that most modern development methods are iterative and incremental?",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 3,
+   "text": "Discuss the difference between structural and behavioural diagrams as used in the Unified Modelling Language (UML).",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 10,
+   "case": "polo",
+   "text": "List the processes, data stores and external entities that you would include on a top-level Data Flow Diagram (DFD) of the Polo Travel Agency. You do not need to draw the DFD.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 10,
+   "case": "polo",
+   "text": "Explain the different roles that Data Flow Diagrams (DFDs) and Entity Relationship Diagrams (ERDs) play in Structured Systems Development.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 5,
+   "case": "polo",
+   "text": "Explain why DFDs are not normally used in Object Oriented Systems Development.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 10,
+   "case": "polo",
+   "text": "Consider the following extra information about the Polo system described above:\n\n\"The management of Polo wants to expand the system by introducing group trips in addition to individual trips. The following data should be stored about every individual trip: Trip No., Start date, End date, and Total cost. Group trips should also have two additional attributes: No of people, Discount.\"\n\nExplain the following relationships between classes, using examples from the Polo system to illustrate your answers:",
+   "items": [
+    "i. Association.",
+    "ii. Generalisation/Inheritance."
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 15,
+   "case": "polo",
+   "text": "Produce a sequence diagram for the use case 'Cancel a trip' in the Polo system described above. A brief description of this use case is given below.\n\n\"The trip's number is entered by an agent. The system searches the trip's details and relevant customer's details and displays both sets of details. Next, the details of all constituent flights are displayed. Finally, the system asks the user to confirm cancellation and the given trip is cancelled\".",
+   "qid": "4(b)"
+  }
+ ]
+}

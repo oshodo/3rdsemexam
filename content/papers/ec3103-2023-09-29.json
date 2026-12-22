@@ -1,0 +1,186 @@
+{
+ "id": "ec3103-2023-09-29",
+ "subject": "ec3103",
+ "file": "EC3103-SEPT_2023.pdf",
+ "siteLabel": "29 September 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, June 23",
+ "course": "EC3103 (Introduction Information Systems)",
+ "date": "2023-09-29",
+ "time": "8.00 am – 11.00 am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 23' while the exam date is 29 September 2023; recorded as printed.",
+  "Question 4 introduces 'Tesla Pharmacy' but Table 1 (the index card) is headed 'Jengka Pharmacy'; preserved as printed.",
+  "In Table 1 the drug name row is low-resolution and could read 'Codeine Maflex' or 'Codeine Maflox'; the card title reads 'Codeine Maflex'.",
+  "Question marks are unequal: Q1 17, Q2 20, Q3 13, Q4 50."
+ ],
+ "cases": {
+  "tesla": "Tesla Pharmacy, a well-established pharmacy serving the residents of Nepal, plays a vital role in providing a wide range of medicines and healthcare products to the community. Alongside over-the-counter (OTC) medications, Tesla Pharmacy also dispenses controlled drugs, in accordance with the regulations set forth by the Ministry of Health. These regulations mandate that a pharmacist maintains a detailed record, following a standardized format, of all controlled drug transactions, including specific buyer information and particulars of the controlled drugs sold. In response to these requirements, the owner of Tesla Pharmacy has approached you, an IT consultant, to develop a database system capable of meeting these obligations.\n\nThe database structure for this project involves several entities. Medications are categorized as either controlled or uncontrolled drugs. Both drug categories share common attributes, including drug ID, drug name, dosage, price, and type. Uncontrolled or OTC drugs have an additional attribute called \"purpose,\" while controlled drugs require details such as prescription status, quantity received, and quantity remaining in stock.\n\nThe pharmacy procures its drugs from registered suppliers, and the necessary supplier information comprises supplier ID, supplier name, address, contact number, and email address. Each drug can be supplied by a maximum of two different suppliers. To facilitate the ordering process, customers must provide order-related information, including order, order description, quantity, date, and time. Customer details required for the system include customer ID, name, identification number, address (comprising street, postcode, town, and state), contact number, and email address. Furthermore, the database structure incorporates a payment entity for each customer order, featuring attributes such as payment ID, description, and payment method."
+ },
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 6,
+   "text": "Differentiate between open, closed, and adaptive systems. Give an example for each type of system.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 5,
+   "text": "Describe what is a system with an example.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 6,
+   "text": "Briefly explain THREE (3) basic functions of a system.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "2(a)(i)",
+   "marks": 3,
+   "text": "Briefly discuss the most suitable system conversion technique to be used in each of the following three case studies. Mr. Adam, the owner of XY Pictures, is in the process of developing a system that will control the money flow in this production.",
+   "qid": "2(a)(i)"
+  },
+  {
+   "n": "2(a)(ii)",
+   "marks": 3,
+   "text": "Briefly discuss the most suitable system conversion technique: SN Security Private Limited, plans to have a system, called SN System that will be used at all branches in Negeri Sembilan.",
+   "qid": "2(a)(ii)"
+  },
+  {
+   "n": "2(a)(iii)",
+   "marks": 3,
+   "text": "Briefly discuss the most suitable system conversion technique: Crackers Private Limited is planning to have a system for her crackers-selling, which integrate all subsystems such as crackers stock, account payable, and account receivable in her company.",
+   "qid": "2(a)(iii)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 6,
+   "text": "Why has prototyping become a popular way to develop business applications?",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 5,
+   "text": "List the steps in the prototyping process.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 3,
+   "text": "What is the purpose of knowledge management?",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 4,
+   "text": "Discuss TWO (2) benefits for an organization by using the knowledge management system.",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 6,
+   "text": "Explain THREE (3) competitive strategies enabled by information technology that firms can pursue. Give an example for each competitive strategy.",
+   "qid": "3(c)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 20,
+   "case": "tesla",
+   "text": "Based on the above case study, represent the data requirements of the Tesla Pharmacy system as a single ER diagram.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 15,
+   "case": "tesla",
+   "text": "By using the Index Card shown in Table 1, describe and illustrate the process of normalizing the attributes to produce a set of well-designed 3NF relations.",
+   "figure": "Table 1 (index card): JENGKA PHARMACY — Controlled Drugs Dispensary — June Report — Codeine Maflex. Drug Details: Drug ID: XCM09801; Drug Name: Codeine Maflex; Brand: Zuelig & Mann; Supplier ID: M1234; Supplier Name: Pharma Niaga.",
+   "table": {
+    "caption": "Table 1 — transactions (Total Sales 170.00)",
+    "headers": [
+     "Cust ID",
+     "Customer Name",
+     "NRIC",
+     "Transaction ID",
+     "Term",
+     "Date",
+     "Time",
+     "Qty",
+     "Total (RM)"
+    ],
+    "rows": [
+     [
+      "1358",
+      "Lina Bt. Abu",
+      "711001011358",
+      "T134",
+      "Cash",
+      "01/06/07",
+      "09.40 am",
+      "2",
+      "20.00"
+     ],
+     [
+      "6247",
+      "Mohd Bin Amin",
+      "841212056247",
+      "T464",
+      "Cheque",
+      "07/06/07",
+      "08.15 pm",
+      "2",
+      "20.00"
+     ],
+     [
+      "3981",
+      "Zamri Bin Ali",
+      "990606033981",
+      "T478",
+      "Cash",
+      "07/06/07",
+      "10.25 am",
+      "6",
+      "60.00"
+     ],
+     [
+      "4372",
+      "Ani Binti Labu",
+      "711012014372",
+      "T333",
+      "Credit Card",
+      "05/06/07",
+      "02.35 pm",
+      "4",
+      "40.00"
+     ],
+     [
+      "1358",
+      "Lina Binti Bakar",
+      "711001011358",
+      "T785",
+      "Cash",
+      "18/06/07",
+      "11.05 am",
+      "3",
+      "30.00"
+     ]
+    ]
+   },
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 15,
+   "text": "The following outlines the process for calculating the total price of all pharmaceutical products purchased at Tesla's pharmacy:\n\nTo establish applicable discounted rates, customers are categorized into two groups: privileged members and non-members. If a privileged member purchases medicines valued at RM400 or higher, they qualify for a 10% discount off the sales price. Conversely, if the medicine's cost falls below RM400, privileged members are entitled to a 5% discount. Non-members who purchase medicines valued at RM400 or more are eligible for a 2.5% discount. In all other cases, no discounts are offered to customers.\n\nDraw a decision tree showing the process described above.",
+   "qid": "4(c)"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "ec3123-2024-09-27",
+ "subject": "ec3123",
+ "file": "EC3123 Sep 2024.pdf",
+ "siteLabel": "27 September 2024 (Resit)",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, June 2024",
+ "course": "EC3123 (Operating Systems Principles)",
+ "date": "2024-09-27",
+ "time": "2.00 pm – 5.00 pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Image-only scan (no text layer); transcribed visually from the page images.",
+  "The site labels this paper as a resit; the cover itself reads 'Final Examination June 2024' with the exam date 27 September 2024.",
+  "Page 2 of the scan carries handwritten pen marks that are not part of the printed paper; they were ignored."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 2,
+   "text": "What is the primary function of an operating system?",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 10,
+   "text": "Create a diagram that illustrates the role of the four essential managers of an Operating System.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 8,
+   "text": "Describe how the essential managers in question Q1(b) interact with each other.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 5,
+   "text": "Identify FIVE (5) types of Operating Systems.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 11,
+   "text": "State transitions refer to the changes in the condition or mode of a system or process. Draw the state transition diagram.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 10,
+   "text": "Explain the transitions between the states in question Q2(a).",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 4,
+   "text": "Process creation is a fundamental operation in operating systems, involving generating a new process from an existing one. Draw the process creation with the correct entities.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 8,
+   "text": "A process can be swapped momentarily from memory to a backup store, and then it can be returned to memory to continue executing. Draw the swapping procedure using the statement as a guide.",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 2,
+   "text": "What is the purpose of paging in memory management?",
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 2,
+   "text": "How does paging divide memory?",
+   "qid": "3(c)"
+  },
+  {
+   "n": "3(d)",
+   "marks": 8,
+   "text": "Draw the paging model of logical and physical memory.",
+   "qid": "3(d)"
+  },
+  {
+   "n": "3(e)",
+   "marks": 5,
+   "text": "Identify FIVE (5) logical units in segmentation.",
+   "qid": "3(e)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 10,
+   "text": "Draw the layers of the I/O system in user-space I/O software.",
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 10,
+   "text": "Explain the function of each layer in question Q4(a).",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 5,
+   "text": "Identify FIVE (5) file attributes in a file system.",
+   "qid": "4(c)"
+  }
+ ]
+}

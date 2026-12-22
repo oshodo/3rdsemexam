@@ -1,0 +1,130 @@
+{
+ "id": "ec3114-2019-12-15",
+ "subject": "ec3114",
+ "file": "EC3114-DEC_2019.PDF",
+ "siteLabel": "15 December 2019 (Resit)",
+ "header": "Bachelor of Information Technology (Hons) — Resit Examination, May 2019",
+ "course": "EC3114 (Software Modeling and Analysis)",
+ "date": "2019-12-15",
+ "time": "1:00pm – 4:00pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Resit Examination May 2019' while the exam date is 15 December 2019; both are recorded as printed."
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A",
+   "marks": 50
+  },
+  {
+   "id": "B",
+   "title": "Section B",
+   "marks": 50,
+   "context": "Case Study: E-Commerce Website for Beautiful Bags\n\nYou are developing an e-commerce website for Beautiful Bags, a small business that sells women bags and wallets. Beautiful Bags has many varieties of collection in brands, designs, and patterns; and the business owner would like to feature all that it has.\n\nThe business owner wants a simple system where the main features are the catalogue and the shopping cart:\n\nThe catalogue:\nThe customer can view all of the items from the catalogue. The catalogue offers the customer an option to search for a specific brand, design or pattern. When viewing an item, the customer can click on the \"buy\" button to make an order.\n\nThe shopping cart:\nThe customer can view all of the ordered items in the shopping cart. The shopping cart offers the customer an option to modify the order and an option to make the payment.\n\nAccording to the business owner, when a customer makes an order, the system should first check the stock to confirm the item's availability before adding the order in the shopping cart. A notification will be displayed should the item is not available. But if the ordered item is available, then the system will reserve the item, and add the order to the shopping cart. The reservation will last for 24 hours or upon payment. Free delivery service is applicable for each single purchase of RM300.00 or more."
+  }
+ ],
+ "questions": [
+  {
+   "n": "1",
+   "section": "A",
+   "marks": 5,
+   "text": "List FIVE (5) methods for fact finding in requirements engineering.",
+   "qid": "A1"
+  },
+  {
+   "n": "2",
+   "section": "A",
+   "marks": 4,
+   "text": "Explain TWO (2) System Analyst's tasks during project initiation and analysis stage.",
+   "qid": "A2"
+  },
+  {
+   "n": "3",
+   "section": "A",
+   "marks": 6,
+   "text": "Explain THREE (3) different types of stakeholders who might be interested in new system development and could help in providing requirements.",
+   "qid": "A3"
+  },
+  {
+   "n": "4",
+   "section": "A",
+   "marks": 6,
+   "text": "Give any TWO (2) examples of the following non-functional requirements categories:",
+   "items": [
+    "Non-functional – performance",
+    "Non-functional – design",
+    "Non-functional – commercial, legal"
+   ],
+   "qid": "A4"
+  },
+  {
+   "n": "5",
+   "section": "A",
+   "marks": 10,
+   "text": "Identify which of the following statements are functional or non-functional requirement:",
+   "items": [
+    "a) The software automatically validates customers against the ABC Contact Management System.",
+    "b) Users must change the initially assigned login password immediately after the first successful login. Moreover, the initial should never be reused.",
+    "c) The Sales system should allow users to record customers sales",
+    "d) Employees never allowed to update their salary information. Such attempt should be reported to the security administrator.",
+    "e) The background color for all windows in the application will be blue and have a hexadecimal RGB color value of 0x0000FF.",
+    "f) Every unsuccessful attempt by a user to access an item of data shall be recorded on an audit trail.",
+    "g) The software system should be integrated with banking API",
+    "h) Only Managerial level employees have the right to view revenue data.",
+    "i) The software should be portable. So, moving from one OS to other OS does not create any problem.",
+    "j) Privacy of information, the export of restricted technologies, intellectual property rights, etc. should be audited."
+   ],
+   "qid": "A5"
+  },
+  {
+   "n": "6",
+   "section": "A",
+   "marks": 11,
+   "text": "The customers of Just a Line are required to fill up an order form (Figure 1) in order to place the items to order from the company. Write the data dictionary notations describing the form.",
+   "figure": "Figure 1: Form — 'Just a Line ORDER FORM' with fields Mr/Mrs/Miss/Ms, Address, Delivery Address, Date Required, Telephone; a table with columns Description, Packet Size, No. Packets, Price, £, p; and footer rows Total Cost, Delivery Charge, Amount Owing.",
+   "qid": "A6"
+  },
+  {
+   "n": "7",
+   "section": "A",
+   "marks": 8,
+   "text": "Explain the data elements in data dictionary.",
+   "qid": "A7"
+  },
+  {
+   "n": "1",
+   "section": "B",
+   "marks": 14,
+   "text": "Draw a use case diagram for e-commerce website for Beautiful Bags.",
+   "qid": "B1"
+  },
+  {
+   "n": "2",
+   "section": "B",
+   "marks": 11,
+   "text": "Draw a generic sequence diagram illustrating the sequence of ordering an item.",
+   "qid": "B2"
+  },
+  {
+   "n": "3",
+   "section": "B",
+   "marks": 15,
+   "text": "Draw an activity diagram when a customer is online-shopping with a swim lane between the user, the system, and the database. The term online-shopping is in this context includes making an order and making a payment.",
+   "qid": "B3"
+  },
+  {
+   "n": "4",
+   "section": "B",
+   "marks": 10,
+   "text": "Draw a class diagram that supports the description for question (2), showing the following notation between classes: association, aggregation, composition and generalization.",
+   "qid": "B4"
+  }
+ ]
+}

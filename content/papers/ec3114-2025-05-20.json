@@ -1,0 +1,77 @@
+{
+ "id": "ec3114-2025-05-20",
+ "subject": "ec3114",
+ "file": "EC3114 MAY 2025.PDF",
+ "siteLabel": "20 May 2025",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, February 2025",
+ "course": "EC3114 (Software Modelling and Analysis)",
+ "date": "2025-05-20",
+ "time": "2.00 pm – 5.00 pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination February 2025' while the exam date is 20 May 2025; recorded as printed.",
+  "Marks for 1(a) are faint in the scan and read as 4; this is consistent with Question 1 totalling 25 marks."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 4,
+   "text": "What is the purpose of using software modeling, and how does it improve the software development process?",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 4,
+   "text": "Explain what functional and non-functional requirements are in software engineering, and highlight how they differ from each other.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 5,
+   "text": "Why is a use case diagram important in software modeling? Provide an example to support your explanation.",
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 12,
+   "text": "Describe the various types of UML diagrams used in software modeling. For each diagram, explain its purpose and give an example of how it could be applied in a real-world situation.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 7,
+   "text": "Explain the steps in the requirements gathering process and discuss why collecting accurate requirements early in software development is essential.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 8,
+   "text": "Define a sequence diagram and explain how it differs from a collaboration diagram. Use an example scenario to support your explanation.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 10,
+   "text": "What is Object-Oriented Analysis and Design (OOAD)? Describe how its principles can be used to create a strong and effective software architecture.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "3",
+   "marks": 25,
+   "text": "You are tasked with designing a class diagram for a simple Online Food Ordering System. The system should include functionalities for managing menus, customers, and orders. Your class diagram should include at least three classes, each with clearly defined attributes, methods, and relationships such as associations and generalizations. Provide explanations for your design choices and any assumptions you make.",
+   "qid": "3"
+  },
+  {
+   "n": "4",
+   "marks": 25,
+   "text": "Create an activity diagram to model the process of online food ordering through a food delivery application. The process should include activities such as browsing the menu, selecting items, placing an order, payment processing, and receiving an order confirmation. Clearly label all activities, decision points, and control flows. Additionally, explain how this activity diagram can assist in evaluating and enhancing the application's workflow.",
+   "qid": "4"
+  }
+ ]
+}

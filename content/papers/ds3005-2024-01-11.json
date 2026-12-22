@@ -1,0 +1,531 @@
+{
+ "id": "ds3005-2024-01-11",
+ "subject": "ds3005",
+ "file": "MPU3233(DS3005)-JAN_2024.PDF",
+ "siteLabel": "January 2024",
+ "header": "BIT / BABHM (Nepal Franchise) — Final Examination, October 2023",
+ "course": "DS3005 / MPU 3233 (Public Speaking)",
+ "date": "2024-01-11",
+ "time": "9:00 am – 12:00 noon",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet.",
+  "Write your answers for Section A in the OMR form.",
+  "This examination paper is confidential. The questions must be answered individually.",
+  "Students are NOT PERMITTED to discuss or consult with other students or individuals."
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "Section A: Multiple Choice Questions — Answer all question. WRITE YOUR ANSWERS IN THE OMR FORM.",
+   "marks": 30
+  },
+  {
+   "id": "B",
+   "title": "Section B: Structured Questions — Answer all questions in this section. Write your answer in the Answer Booklet.",
+   "marks": 40
+  },
+  {
+   "id": "C",
+   "title": "Section C: Essay Question — Answer the question given. Write your answer in the Answer Booklet.",
+   "marks": 30
+  }
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination October 2023' while the exam date is 11 January 2024; recorded as printed.",
+  "The paper's MCQ numbering prints '6' twice and skips '11'; there are 30 MCQs in total. They are numbered A1–A30 here in order, with the printed number kept where it differs.",
+  "Section A: 30 MCQs for 30 marks (1 mark each, inferred)."
+ ],
+ "questions": [
+  {
+   "n": "A1",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The main purpose of an informative speech is to ______",
+   "options": [
+    "share ideas and knowledge",
+    "to argue about debatable issues",
+    "provide resolutions to authentic problems",
+    "exhort audiences to pursue an ethical lifestyle"
+   ],
+   "qid": "A1"
+  },
+  {
+   "n": "A2",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following would make a good thesis statement for an informative speech?",
+   "options": [
+    "Deforestation: To cut or not to cut?",
+    "You can save your money by using three easy strategies.",
+    "Comprehensive sex education should be introduced in the education syllabus.",
+    "I strongly feel that Japan anime and manga are the major cause of violence among children."
+   ],
+   "qid": "A2"
+  },
+  {
+   "n": "A3",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Below are strategies to overcome the fear of public speaking EXCEPT:",
+   "options": [
+    "Visualize a positive outcome.",
+    "Never make eye contact with the audience.",
+    "Rehearse your speech multiple times to build confidence.",
+    "Establish a connection with your audience to create a supportive atmosphere."
+   ],
+   "qid": "A3"
+  },
+  {
+   "n": "A4",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "\"I'll be talking to mostly Asian mothers who work from home and run their own businesses. These women have successfully built their businesses while taking care of their families. Most are in their 30s and 40s, juggling both home responsibilities and their own businesses. They come from different backgrounds and chose to start their own businesses to have a flexible balance between work and family.\"\n\nThe statement above is from Suma before she conducts a speech. This statement is called ______.",
+   "options": [
+    "a specific purpose",
+    "a general purpose",
+    "an audience analysis",
+    "an audience hypothesis"
+   ],
+   "qid": "A4"
+  },
+  {
+   "n": "A5",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "When an idea you wish to present is highly controversial, the audience may not accept it. As a speaker, it would be effective to use ______ to support your points in a speech.",
+   "options": [
+    "hypothetical examples",
+    "facts, statistics, and expert testimony",
+    "expert, prestige, and recommendations",
+    "opinions, inferences, and adjudications"
+   ],
+   "qid": "A5"
+  },
+  {
+   "n": "A6",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following are effective forms of supporting materials?\n\nI. Random claims\nII. Statistics and data\nIII. List of specific examples\nIV. Testimony gathered from experts",
+   "options": [
+    "I, II and III",
+    "I, III and IV",
+    "II, III and IV",
+    "All of the above"
+   ],
+   "qid": "A6"
+  },
+  {
+   "n": "A7",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "James is preparing for his speech on the fascinating architectural features of a famous structure, the Sydney Opera House in Australia. He is going to talk about its unique roof dome, the concert hall and drama theatre.\nThe organisation of the main ideas would mostly be ______.",
+   "options": [
+    "spatial",
+    "historical",
+    "sequential",
+    "chronological"
+   ],
+   "printedN": "6 (second)",
+   "qid": "A7"
+  },
+  {
+   "n": "A8",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Choose the correct function of a conclusion in a speech.",
+   "options": [
+    "To attract the attention of audience.",
+    "To establish the speaker's credibility.",
+    "To summarize the speaker's message.",
+    "To provide thesis statements and preview."
+   ],
+   "printedN": "7",
+   "qid": "A8"
+  },
+  {
+   "n": "A9",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "In his speech, Gaston laughed at an ethnic group's unique culture, calling it strange. He also remarked that his own culture is much better. This makes it hard for him to appreciate and understand different ways of life. The phenomenon in the above statement is related to ______.",
+   "options": [
+    "glossophobia",
+    "ethnocentrism",
+    "frame of reference",
+    "attention deficit disorder"
+   ],
+   "printedN": "8",
+   "qid": "A9"
+  },
+  {
+   "n": "A10",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the examples below is not of persuasive speaking goals?",
+   "options": [
+    "An activist urging the audience to check their health status as soon as possible.",
+    "An environmentalist asking for audience commitment to join a beach cleaning project.",
+    "A promoter from a boutique persuading the audience to buy the latest jacket collection.",
+    "A lecturer teaching students the process of creating a secure password for online banking."
+   ],
+   "printedN": "9",
+   "qid": "A10"
+  },
+  {
+   "n": "A11",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "During a road trip, Sarah shared her favorite music playlist with Alex. As Alex listened, he genuinely loved the beats of the songs and enjoyed the opportunity to discover new artists without any judgment.\n\nWhat type of listening was practiced by Alex in this situation?",
+   "options": [
+    "Critical listening",
+    "Sympathetic listening",
+    "Appreciative listening",
+    "Rapport-building listening"
+   ],
+   "printedN": "10",
+   "qid": "A11"
+  },
+  {
+   "n": "A12",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the following speakers have effectively combined audience analysis with Ethics?",
+   "options": [
+    "Finding the audience strongly disagrees with him on his topic, Lester creates a sad story to make it appear that they all share the same problem.",
+    "Kelvin decides to tell the audience that they are wrong about their views on the topic, because he finds out that his audience strongly disagrees with his explanation.",
+    "Monica notices that the audience has limited knowledge about her topic. She adjusts her approach by incorporating more basic information so that they can understand better.",
+    "Marcus chooses to focus solely on the advantages of Carnitine while intentionally avoiding any discussion about the risks of taking too much because he wants to promote and sell his Carnitine supplement."
+   ],
+   "qid": "A12"
+  },
+  {
+   "n": "A13",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Rahul began the introduction of his speech by saying:\n\n\"As we stand at the crossroads of progress, can we afford to ignore the pressing need for change? Should we continue down the familiar path of complacency, or is it time to embrace the challenges that lie ahead and forge a new, innovative future?\"\n\nWhat type of attention getter did Rahul use?",
+   "options": [
+    "Anecdotes",
+    "Expert testimony",
+    "Rhetorical question",
+    "Interrogative question"
+   ],
+   "qid": "A13"
+  },
+  {
+   "n": "A14",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "\"To inform my audience about the use of nuclear fusion as a clean energy solution.\"\nBelinda was given 6 minutes to give her speech to a group of kindergarten students. However, her specific purpose is too ______ for this group of audience.",
+   "options": [
+    "easy",
+    "broad",
+    "detailed",
+    "technical"
+   ],
+   "qid": "A14"
+  },
+  {
+   "n": "A15",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Audience analysis is important for a speaker as it assists in ______.\n\nI. relevant visual aid selections\nII. selecting suitable supporting material\nIII. avoiding inappropriate sensitive remarks\nIV. choosing appropriate language to be used",
+   "options": [
+    "I, II and III",
+    "II, III and IV",
+    "I, III and IV",
+    "All of the above"
+   ],
+   "qid": "A15"
+  },
+  {
+   "n": "A16",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "All of the following are instances of an informative speech. Which of the followings is NOT an example of an informative speech?",
+   "options": [
+    "An economist talking about current financial trends.",
+    "A teacher demonstrating methods of organising your final speech.",
+    "A lab assistant explaining how to use the apparatus for an experiment.",
+    "A club president urging members to donate to an environmental campaign."
+   ],
+   "qid": "A16"
+  },
+  {
+   "n": "A17",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The following outline structure reflects which basic design strategy?\n\nTOPIC: Evolution of Cloud Computing: From Concept to Global Infrastructure.\n\nBODY:\nI. First Stage: Exploring the beginnings of cloud computing\nII. Second Stage: The increase of cloud services, the rise of major providers, and the adoption of Infrastructure.\nIII. Third Stage: the maturation of cloud computing, the integration of advanced technologies like artificial intelligence and edge computing.",
+   "options": [
+    "Sequential",
+    "Categorical",
+    "Cause - effect",
+    "Problem - solution"
+   ],
+   "qid": "A17"
+  },
+  {
+   "n": "A18",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Stealing ideas or language from two or three sources and passing them off as one's own in a speech is called ______.",
+   "options": [
+    "global plagiarism",
+    "patchwork plagiarism",
+    "admissible plagiarism",
+    "incremental plagiarism"
+   ],
+   "qid": "A18"
+  },
+  {
+   "n": "A19",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which objective of a good speech introduction is fulfilled by the following statement?\n\n\"The insights I'll be presenting today come mostly from my 10-year experience in the Environmental Science program and discussions with my mother, who is an environmental scientist and a prominent researcher at EcoSolutions Innovations, a leading company in sustainable technologies.\"",
+   "options": [
+    "Preview the body",
+    "State the importance of the topic",
+    "Establish the speaker's credibility",
+    "Relate to the audience experience"
+   ],
+   "qid": "A19"
+  },
+  {
+   "n": "A20",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "The speaker and the listener will never interpret a message in exactly the same way because each person has a unique ______ formed from their knowledge, experiences, and values.",
+   "options": [
+    "attitudinal core",
+    "personal screen",
+    "frame of reference",
+    "feedback mechanism"
+   ],
+   "qid": "A20"
+  },
+  {
+   "n": "A21",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which organizational pattern would be most effective for arranging a speech with this central idea:\n\n\"Reducing air pollution requires both individuals and the government to work together and take steps to improve the quality of the air we breathe.\"",
+   "options": [
+    "Spatial order",
+    "Topical order",
+    "Chronological order",
+    "Problem – solution order"
+   ],
+   "qid": "A21"
+  },
+  {
+   "n": "A22",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "If the following statement occurred in the body of a speech, it would be an example of what kind of connective?\n\n\"As I shall explain next, there are two types of online scamming: The first one is Phishing Scam, and the next one is Advanced Fee Fraud.\"",
+   "options": [
+    "Summary",
+    "Paraphrase",
+    "Internal preview",
+    "Rhetorical question"
+   ],
+   "qid": "A22"
+  },
+  {
+   "n": "A23",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "While listening to a presentation on recycling methods, Emily reflected on her time volunteering for a local environmental organization. She concluded that the speaker was well-informed about sustainable waste management practices. Emily was ______.",
+   "options": [
+    "filtering the message through his frame of reference",
+    "sending feedback about the message to the speaker",
+    "missing the message due to the error of ethnocentrism",
+    "empowering the speaker to make a change in the world"
+   ],
+   "qid": "A23"
+  },
+  {
+   "n": "A24",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which objective of a good speech introduction is fulfilled by the following statement?\n\"Today, let's explore three important aspects in gardening. First, we'll discuss the art of crossbreeding plants to create new and improved varieties. Next, we'll look at how soil testing helps us enhance plant growth. Finally, we'll talk about the importance of protecting gardening techniques with patents.\"",
+   "options": [
+    "Preview the body.",
+    "Relate to the audience.",
+    "Establish the speaker's goodwill.",
+    "State the importance of the topic."
+   ],
+   "qid": "A24"
+  },
+  {
+   "n": "A25",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "All of the following are ways that speakers can get feedback, EXCEPT ______.",
+   "options": [
+    "asking colleagues for a critique of the speech",
+    "asking the audience to videotape the presentation",
+    "asking listeners to fill out evaluation forms after the speech",
+    "asking listeners to raise their hands whenever they spot a mistake"
+   ],
+   "qid": "A25"
+  },
+  {
+   "n": "A26",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Logos is one of the components in methods of persuasion. Which one is the function of Logos in persuasive speech?",
+   "options": [
+    "Credibility",
+    "Aesthetic content",
+    "Logical explanation",
+    "Appealing to emotion"
+   ],
+   "qid": "A26"
+  },
+  {
+   "n": "A27",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Which of the statements below are related to Ethos in methods of persuasion?\n\nI. Establishing credibility.\nII. Getting your audience to trust you.\nIII. Arguing based on reasons and facts.\nIV. Getting your audience to think logically.",
+   "options": [
+    "I and II",
+    "II and III",
+    "I, III and IV",
+    "All of the above"
+   ],
+   "qid": "A27"
+  },
+  {
+   "n": "A28",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "Consider the following reasoning:\n\nPremise 1: All cats are mammals.\nPremise 2: My pet Gundu is a cat.\nConclusion: Therefore, Gundu is a mammal.\n\nBased on the above statement, which type of reasoning is being demonstrated?",
+   "options": [
+    "Deductive reasoning",
+    "Inductive reasoning",
+    "Allegorical reasoning",
+    "Analogical reasoning"
+   ],
+   "qid": "A28"
+  },
+  {
+   "n": "A29",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What kind of reasoning is used in the following statement?\n\n\"Working together in an office is similar to rowing a boat with a team. Just as each rower needs to paddle in sync and communicate effectively to reach their destination smoothly, office colleagues must collaborate and communicate to achieve common goals efficiently.\"",
+   "options": [
+    "Colloquial reasoning",
+    "Analogical reasoning",
+    "Reasoning from principle",
+    "Reasoning from generalization"
+   ],
+   "qid": "A29"
+  },
+  {
+   "n": "A30",
+   "section": "A",
+   "marks": 1,
+   "type": "mcq",
+   "text": "What error in reasoning is exemplified in the following statement?\n\n\"We should continue the routine of assigning homework every night because that's the way it's always been done in our school since 15 years ago. It worked for generations, so it must be the best way to teach.\"",
+   "options": [
+    "False cause",
+    "Slippery slope",
+    "Invalid analogy",
+    "Appeal to tradition"
+   ],
+   "qid": "A30"
+  },
+  {
+   "n": "B1(a)",
+   "section": "B",
+   "marks": 4,
+   "text": "Speechmaking becomes more complex as cultural diversity increases. Part of the complexity stems from the differences in language from culture to culture. In public speaking, it is important for us to respect cultural diversity. Hence, ethnocentrism should be avoided when we speak in public. What is ethnocentrism? Give an example of ethnocentrism.",
+   "qid": "B1(a)"
+  },
+  {
+   "n": "B1(b)",
+   "section": "B",
+   "marks": 6,
+   "text": "Speechmaking becomes more complex as cultural diversity increases. ... Hence, ethnocentrism should be avoided when we speak in public. Explain TWO (2) ways to avoid ethnocentrism when addressing audiences with a diverse cultural, racial or ethnic background.",
+   "qid": "B1(b)"
+  },
+  {
+   "n": "B2(a)",
+   "section": "B",
+   "marks": 4,
+   "text": "Stage fright is common among speakers. Some of the greatest public speakers in history have suffered from stage fright. What is stage fright? What is the impact of it on a speaker?",
+   "qid": "B2(a)"
+  },
+  {
+   "n": "B2(b)",
+   "section": "B",
+   "marks": 6,
+   "text": "Stage fright is common among speakers. Discuss a moment when you experienced stage fright. In your discussion, include reasons behind your stage fright and suggest TWO (2) methods to use to help overcome speech anxiety or stage fright.",
+   "qid": "B2(b)"
+  },
+  {
+   "n": "B3(a)",
+   "section": "B",
+   "marks": 4,
+   "text": "An attention getter is a strategy which is usually used in the beginning of a speech. Briefly explain TWO (2) purposes of an attention getter in public speaking.",
+   "qid": "B3(a)"
+  },
+  {
+   "n": "B3(b)",
+   "section": "B",
+   "marks": 6,
+   "text": "You are to give a speech about \"Understanding and Combating Cyberbullying\". Suggest TWO (2) different kinds of attention getters which are relevant to the topic. Explain briefly about the attention getters and what is the impact of including them in your speech.",
+   "qid": "B3(b)"
+  },
+  {
+   "n": "B4(a)",
+   "section": "B",
+   "marks": 4,
+   "text": "Many good speakers have utilized visual aids in their speech as they are necessary in public speaking. These visual aids give a positive impact in our speech. Describe TWO (2) functions or benefits of using visual aids used when you give a speech.",
+   "qid": "B4(a)"
+  },
+  {
+   "n": "B4(b)",
+   "section": "B",
+   "marks": 6,
+   "text": "Provide THREE (3) different kinds of visual aids for a speech about \"The Impact of Social Media on Teenagers\". Explain how these visual aids assist in making your speech effective.",
+   "qid": "B4(b)"
+  },
+  {
+   "n": "C1",
+   "section": "C",
+   "marks": 30,
+   "text": "You are given a task by your faculty to deliver an informative speech for an open day at your campus. The topic of the speech is \"The Impact of Social Media on Teenagers\".\n\nCreate an outline for your speech with numerical points. Use the outline below as your guide.\n\nSPECIFIC PURPOSE : To ________ (1 mark)\n\nINTRODUCTION\nA. Attention getter : (explain how you use the attention getter) (3 marks)\nB. Credibility : ________ (2 marks)\nC. Goodwill : ________ (2 marks)\nD. Thesis statement : ________ (2 marks)\nE. Preview of Main Points : 1. ____ (2 marks)  2. ____ (2 marks)  3. ____ (2 marks)\n\nBODY\nMain Points (note: provide 3 main points) and supporting details: (1 mark for each main point) (3 marks for each supporting detail)\n(Example)\n1. Main Point 1: ____  Supporting details: a. ____ b. ____\n2. Main Point 2: ____  Supporting details: a. ____ b. ____\n3. Main Point 3: ____  Supporting details: a. ____ b. ____\n*(4 marks x 3 for main points and supporting details = 12 marks)\n\nCONCLUSION\nRestatement of thesis statement : ________ (1 mark)\nAdvice, solution or recommendation: ________ (1 mark)",
+   "qid": "C1"
+  }
+ ]
+}

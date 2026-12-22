@@ -1,0 +1,500 @@
+{
+ "ec3123-2019-12-16#1(a)": {
+  "answer": "**Device manager**\n- Monitors every device, channel and control unit in the system.\n- Chooses the most efficient way to allocate devices (printers, ports, disk drives) to processes, using a scheduling policy.\n- Allocates the device, starts its operation (through the device driver) and **de-allocates** it when the job is finished.\n- Handles I/O requests, buffering, interrupts and device errors.\n\n**Processor manager**\n- Decides how to allocate the CPU (processor) among processes/jobs.\n- Keeps track of the status of each process (ready, running, waiting) in process control blocks.\n- The **job scheduler** admits jobs; the **process scheduler** selects which ready process runs next and for how long (e.g. time quantum).\n- Allocates the CPU, performs context switches and reclaims the CPU when a process ends, is interrupted or must wait.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#1(b)": {
+  "answer": "- **Real-time systems** – operating systems that must respond to events **within strict time limits (deadlines)**. A late result is a wrong result. *Hard* real-time systems must never miss a deadline (e.g. aircraft control, car airbag, pacemaker); *soft* real-time systems tolerate an occasional delay (e.g. video streaming).\n- **Embedded systems** – operating systems placed **inside a dedicated device** to perform a specific set of functions, usually with limited memory, CPU and power, and often no general user interface. Examples: OS in washing machines, smart TVs, routers, car engine controllers (e.g. embedded Linux, FreeRTOS).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#1(c)": {
+  "answer": "In the **shared memory model**, the cooperating processes establish a **region of memory that is shared** between them (normally created by one process and attached by the others with system calls).\n\n- Processes exchange information by **reading and writing data directly in the shared region**; the kernel is only involved when the region is set up.\n- It is therefore **fast** – no system call or copying is needed for every message – and suitable for large amounts of data.\n- The processes themselves must **synchronise** access (e.g. using semaphores or mutexes) so that they do not write to the same location at the same time (race conditions).\n\n```\n Process A ──write──►┌──────────────┐◄──read── Process B\n                     │ shared memory│\n                     └──────────────┘\n                         Kernel\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#1(d)(i)": {
+  "answer": "All processes arrive at time 0; time quantum = 10.\n\n```\n| P1 | P2 | P3 | P4 | P1 | P2 | P3 | P4 | P3 |\n0    10   20   30   40   42   47   57   59   61\n```\n- Round 1: each process runs 10 units (P1 left 2, P2 left 5, P3 left 12, P4 left 2).\n- Round 2: P1 runs 2 (ends 42), P2 runs 5 (ends 47), P3 runs 10 (left 2), P4 runs 2 (ends 59).\n- Round 3: P3 runs its last 2 (ends 61).",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2019-12-16#1(d)(ii)": {
+  "answer": "Turnaround time = completion time − arrival time (arrival = 0):\n\n| Process | Completion | Turnaround |\n|---|---|---|\n| P1 | 42 | 42 |\n| P2 | 47 | 47 |\n| P3 | 61 | 61 |\n| P4 | 59 | 59 |\n\nAverage turnaround time = (42 + 47 + 61 + 59) / 4 = 209 / 4 = **52.25**",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2019-12-16#1(e)": {
+  "answer": "**Dedicated devices** (e.g. a printer or tape drive) can be allocated to only **one job at a time** and are kept for the whole time the job is active.\n\nA deadlock occurs when, for example:\n- Job 1 is holding the **printer** and requests the **plotter**;\n- Job 2 is holding the **plotter** and requests the **printer**.\n\nNeither job can continue and neither will release the device it holds, so both wait forever. This is possible because the four deadlock conditions hold: **mutual exclusion** (device dedicated), **hold and wait**, **no preemption** (a printer cannot be taken away in the middle of a job) and **circular wait**.\n\nThe OS can prevent it by, e.g., requiring jobs to request all devices at once, ordering device requests, or using spooling (virtual devices) so a printer is no longer dedicated.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#2(a)": {
+  "answer": "**Fixed memory partitions (static partitions)**\n- Main memory is divided into a number of partitions whose **sizes are set when the system starts** and do not change.\n- Each partition holds one job; a job can only be loaded into a partition that is large enough.\n- Simple to manage (a table records size, address and status of each partition).\n- Disadvantage: **internal fragmentation** – unused space inside a partition is wasted; a job larger than the biggest partition cannot run.\n\n**Variable (dynamic) memory partitions**\n- Partitions are **created at load time to exactly the size each job requests**, so memory is allocated in contiguous blocks of variable size.\n- No internal fragmentation and better initial use of memory.\n- Disadvantage: as jobs finish, free holes of different sizes appear between jobs – **external fragmentation** – which requires allocation strategies (first-fit, best-fit) and **compaction**.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#2(b)": {
+  "answer": "First-fit puts each process in the **first partition (from the start) that is free and large enough**.\n\n| Process | Placed in partition | Unused space (internal fragmentation) |\n|---|---|---|\n| 210 KB | 250 KB | 40 KB |\n| 400 KB | 450 KB | 50 KB |\n| 140 KB | 150 KB | 10 KB |\n| 650 KB | 750 KB | 100 KB |\n\nThe 50 KB partition remains empty (too small for any process). All four processes are placed.\n\n```\n50KB [ free ] | 250KB [210K +40] | 150KB [140K +10] | 450KB [400K +50] | 750KB [650K +100]\n```",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2019-12-16#2(c)": {
+  "answer": "The **file system** is the part of the OS (the file manager) that controls how data is stored, named, organised, retrieved and protected on secondary storage.\n\n**File concept**\n- A file is a **named collection of related information** stored on secondary storage; it is the smallest unit of logical storage seen by the user.\n- Files may contain programs or data (text, binary, executable), and are organised into **directories** (folders) in a hierarchical (tree) structure.\n\n**File attributes** (kept in the directory entry / file control block)\n- Name, identifier (internal number/inode), type, location on the device, size, protection (access permissions, owner/group), and time/date of creation, last modification and last access.\n\n**File operations** (provided as system calls)\n- **Create** – find space and make a directory entry.\n- **Open / Close** – prepare a file for use and release it.\n- **Read / Write** – transfer data using a file pointer.\n- **Reposition (seek)** – move the file pointer.\n- **Delete** – release space and remove the entry.\n- **Truncate, rename, append, copy**.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#2(d)": {
+  "answer": "The **CPU issue** in an operating system is how to share one (or a few) processors among many processes efficiently and fairly. It involves:\n\n- **Process scheduling** – deciding which ready process gets the CPU next and for how long (FCFS, SJF, Priority, Round Robin, SRTF), aiming for high CPU utilisation and throughput and low waiting, turnaround and response time.\n- **Context switching** – saving and restoring process state (PCB) when the CPU changes process; this is overhead and should be minimised.\n- **Multiprogramming / multitasking** – keeping the CPU busy while some processes wait for I/O.\n- **Interrupt handling** and **preemption** – the CPU must respond to interrupts and timer events.\n- **Synchronisation and deadlock** – concurrent processes competing for the CPU and other resources must be coordinated; starvation must be avoided.\n- **Multiprocessor issues** – load balancing and processor affinity when more than one CPU exists.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#3(a)": {
+  "answer": "A non-networked operating system is modelled as a **pyramid**: the **User Command Interface** at the top, and four resource managers at the base. Each manager controls one category of resource, and all managers must work together.\n\n```\n                 ┌──────────────────────┐\n                 │ User Command Interface│\n                 └──────────┬───────────┘\n        ┌──────────────┬────┴─────────┬──────────────┐\n ┌──────┴──────┐ ┌─────┴──────┐ ┌─────┴──────┐ ┌─────┴──────┐\n │  Processor  │ │  Memory    │ │  Device    │ │   File     │\n │  Manager    │ │  Manager   │ │  Manager   │ │  Manager   │\n └──────┬──────┘ └─────┬──────┘ └─────┬──────┘ └─────┬──────┘\n     CPU(s)       Main memory     I/O devices     Files/dirs\n        └──── all managers cooperate and communicate ────┘\n```\n\n| Manager | Resource category | Main tasks |\n|---|---|---|\n| Memory manager | Main memory (RAM) | Allocates/de-allocates memory, protects each job's space, tracks free space |\n| Processor manager | CPU | Creates and schedules processes/jobs, allocates the CPU, handles context switches |\n| Device manager | Printers, disks, ports, terminals | Allocates, starts and releases devices; handles I/O and interrupts |\n| File manager | Files, directories, programs, data | Keeps track of files, enforces access rights, allocates and releases file space |\n\nEach manager must (1) monitor its resources, (2) enforce a policy on who gets what and when, (3) allocate the resource, and (4) de-allocate (reclaim) it. The user interacts only through the command interface, which passes requests to the managers.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#3(b)": {
+  "answer": "In a distributed system, processes on different nodes have **no shared memory**, so all cooperation is done by **exchanging messages across the network**.\n\n- **Message passing** – processes use `send` and `receive` primitives; messages may be blocking (synchronous) or non-blocking (asynchronous).\n- **Remote Procedure Call (RPC)** – a process calls a procedure on a remote machine as if it were local; stubs pack (marshal) parameters into messages and unpack results. Remote Method Invocation (RMI) is the object version.\n- **Client–server communication** – clients send requests to servers, which reply (request/reply protocol).\n- **Group (multicast) communication** – one message is sent to a group of processes (e.g. for replicas).\n- Communication uses **network protocols** (TCP/IP, layered OSI model) and must handle delays, lost messages, ordering and node failure.\n- **Transparency** – the middleware/distributed OS hides location and communication details so users feel they are using a single machine.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#3(c)": {
+  "answer": "1. **Transparency** – the system should hide its distribution so it looks like a single computer: *access* transparency (local and remote resources accessed the same way), *location* transparency (users do not know where resources are), *migration*, *replication*, *concurrency* and *failure* transparency. Full transparency is hard because of network delay and failures.\n\n2. **Reliability / fault tolerance** – with many nodes and links, some parts will fail. The system must detect failures, keep working (redundancy, replication of data and services, checkpoints and recovery) and keep replicas consistent. This differs from a single machine where a failure stops everything.\n\n3. **Performance and scalability** – communication across a WAN is slow compared to computation, so the system must minimise messages, balance load among nodes, use caching, and continue to work well as the number of users and nodes grows (avoid centralised bottlenecks).\n\n*(Other acceptable issues: security – authentication and secure communication over untrusted networks; flexibility; synchronisation – no global clock, so logical clocks and distributed mutual exclusion are needed.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#4(a)": {
+  "answer": "From the tree in Figure 1 (absolute paths shown):\n\n| | Command |\n|---|---|\n| i | `ls /home/rita/timetable` |\n| ii | `cd /home/simon/activity/FRun2019` |\n| iii | `cd ..` *(the parent of FRun2019 is activity; or `cd /home/simon/activity`)* |\n| iv | `cat /etc/default` |\n| v | `cd /home/zulin` |\n\n*Note: in Figure 1 `default` is drawn as a file inside /etc, so `cat` is used to view it.*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#4(b)": {
+  "answer": "| | Command |\n|---|---|\n| i | `cp /home/adira/exercise /tmp/class_exercise` |\n| ii | `mv /home/syura/resource.txt /home/syura/my_agenda/` |\n| iii | `rm EC3239_NameList` |\n| iv | `mkdir ~/Sport ~/Healthy_info ~/Fans` |\n| v | `ln member.conf hardlinkmember.conf` |\n| vi | `groupadd RecreationClub` |\n| vii | `userdel Mawar` *(the question says \"a new user … from system\", which reads as removing the user; if it means add: `useradd Mawar`)* |\n| viii | `usermod -u 1443 Brown` |\n| ix | `su - Farid` |\n| x | `ls /sbin` |\n| xi | `mv /home/juita/ingredients /tmp` |\n\nCommands vi–viii change system accounts and need root (prefix with `sudo` on Ubuntu).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2019-12-16#4(c)": {
+  "answer": "Minimal changes (only the rights asked for), based on the listing:\n\n| | Current | Command | Result |\n|---|---|---|---|\n| i | `-rw-rw----` assignment1.txt | `chmod u+x assignment1.txt` | `-rwxrw----` |\n| ii | `-rwxrw----` quiz | `chmod g-rw quiz` | `-rwx------` |\n| iii | `-rw-r--r--` convertNumber.c | `chmod g+w convertNumber.c` | `-rw-rw-r--` |\n| iv | `-rw-rw-r--` convertNumber.c | `chmod o+wx convertNumber.c` | `-rw-rw-rwx` |\n| v | `-rw-------` conf | `chmod u+x,go+r conf` | `-rwxr--r--` |\n| vi | `-rwxr--r--` conf | `chmod g+w,o-r conf` | `-rwxrw----` |\n| vii | owner firdaus | `chown janna classwork.sh` | owner janna |\n| viii | `-rw-------` classwork.sh | `chmod g+r classwork.sh` | `-rw-r-----` |\n\n*(The listing prints the file name as \"conf.\"; the commands assume the file is named conf. `chown` needs root, e.g. `sudo chown janna classwork.sh`.)*",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-01-11#1(a)": {
+  "answer": "An **operating system (OS)** is the system software that **manages the computer's hardware and software resources** and **acts as an interface between the user and the hardware**.\n\n- It controls and allocates the main resources: **processor (CPU), main memory, I/O devices and files**.\n- It provides services to application programs (system calls) and a user interface (command line or GUI).\n- It makes the computer **convenient** to use and uses resources **efficiently** and **securely**.\n\nExamples: Windows, Linux (Ubuntu), macOS, Android.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#1(b)": {
+  "answer": "1. **Convenience** – make the computer easy to use by hiding hardware details; users and programs use simple commands, files and system calls instead of controlling hardware directly.\n2. **Efficiency (resource management)** – allocate the CPU, memory, devices and files among users and processes so that resources are used efficiently and fairly (scheduling, memory management, spooling).\n3. **Ability to evolve / protection and reliability** – the OS is designed so new hardware and services can be added without disrupting service, and it protects each component and user from others (memory protection, access control, error handling).\n\n*(Each of the four managers – memory, processor, device and file – supports these aims by monitoring, allocating and de-allocating its resource.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#1(c)": {
+  "answer": "Every subsystem manager (memory, processor, device, file) must:\n\n1. **Monitor its resources continuously** – keep track of each resource, its status (free/busy) and who is using it (e.g. memory tables, PCBs, device tables, directories).\n2. **Enforce policies** – decide who gets which resource, when and how much (e.g. scheduling algorithm, allocation strategy, access rights).\n3. **Allocate the resource** when it is appropriate to do so.\n4. **De-allocate (reclaim) the resource** when it is no longer needed and make it available to others.\n\n*(Any two, explained.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#1(d)": {
+  "answer": "The network manager controls two categories of resources so they can be shared safely:\n\n1. **Hardware resources** – physical devices on the network that many users share, such as **network printers, file servers, storage drives, scanners and network links/bandwidth**. Example: several office PCs printing to one shared printer; the network manager queues jobs and checks permission.\n2. **Software resources** – **shared files, folders, databases and application programs** stored on servers. Example: users accessing a shared folder on a file server, where the network manager authenticates users and enforces read/write permissions.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#2(a)": {
+  "answer": "1. **Shared memory model** – the processes set up a common memory region and communicate by reading and writing data in it. It is fast (the kernel is used only to create the region) but the processes must synchronise access, e.g. with semaphores.\n\n2. **Message passing model** – processes exchange messages through the kernel with `send(destination, message)` and `receive(source, message)`. A communication link is established (direct or through mailboxes/ports). Easier to implement for small data and works between computers (distributed systems), but slower because each message needs a system call.\n\n```\nShared memory:   A ─► [ shared region ] ◄─ B\nMessage passing: A ─► kernel (message queue) ─► B\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#2(b)(i)": {
+  "answer": "Assumption: **non-preemptive** priority scheduling and a **smaller number = higher priority**.\n\nP1 is the only process at time 0, so it runs to completion; then all others are waiting and are chosen by priority P3 (1), P2 (2), P4 (4), P5 (5).\n\n```\n|   P1   |     P3     |   P2   |  P4  | P5 |\n0        20           45       60     70   75\n```\n\n*(If preemptive priority is used: P1 0–1, P2 1–2, P3 2–27, P2 27–41, P1 41–60, P4 60–70, P5 70–75.)*",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-01-11#2(b)(ii)": {
+  "answer": "Round Robin, quantum = 20 ms, processes join the ready queue in arrival order (P1, P2, P3, P4, P5).\n\n```\n|  P1  |  P2  |  P3  |  P4  | P5 | P3 |\n0      20     35     55     65   70   75\n```\n- P1 (20) finishes at 20; P2 (15) finishes at 35.\n- P3 runs 20 (5 left); P4 (10) finishes at 65; P5 (5) finishes at 70.\n- P3 runs its last 5 and finishes at 75.",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-01-11#2(b)(iii)": {
+  "answer": "Waiting time = completion − arrival − CPU time.\n\n**Priority (non-preemptive)**\n\n| Process | Completion | Waiting time |\n|---|---|---|\n| P1 | 20 | 20 − 0 − 20 = 0 |\n| P2 | 60 | 60 − 1 − 15 = 44 |\n| P3 | 45 | 45 − 2 − 25 = 18 |\n| P4 | 70 | 70 − 3 − 10 = 57 |\n| P5 | 75 | 75 − 4 − 5 = 66 |\n\nAverage = 185 / 5 = **37 ms**\n\n**Round Robin (q = 20 ms)**\n\n| Process | Completion | Waiting time |\n|---|---|---|\n| P1 | 20 | 0 |\n| P2 | 35 | 35 − 1 − 15 = 19 |\n| P3 | 75 | 75 − 2 − 25 = 48 |\n| P4 | 65 | 65 − 3 − 10 = 52 |\n| P5 | 70 | 70 − 4 − 5 = 61 |\n\nAverage = 180 / 5 = **36 ms**\n\n*(With preemptive priority the waiting times are P1 40, P2 25, P3 0, P4 57, P5 66; average 37.6 ms.)*",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-01-11#2(c)": {
+  "answer": "A deadlock can occur only if these conditions hold at the same time (any three explained):\n\n1. **Mutual exclusion** – at least one resource can be used by only one process at a time (e.g. a printer); other requesting processes must wait.\n2. **Hold and wait** – a process holds at least one resource while waiting to obtain additional resources held by other processes.\n3. **No preemption** – a resource cannot be forcibly taken from a process; it is released only voluntarily when the process finishes with it.\n4. **Circular wait** – a closed chain of processes exists in which each process waits for a resource held by the next process (P1 → P2 → … → Pn → P1).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#3(a)": {
+  "answer": "**Swapping** is a memory-management technique in which a process is **temporarily moved out of main memory to a backing store (disk)** – *swap out* – and later **brought back into memory** – *swap in* – to continue execution. It lets the total memory needed by all processes exceed physical memory and increases the degree of multiprogramming, at the cost of disk transfer time.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#3(b)": {
+  "answer": "**1. Internal fragmentation** – wasted space **inside** an allocated partition/block, because the block given to a process is larger than the process needs (occurs in fixed partitions and paging).\n\n```\nPartition 200 KB\n┌───────────────────────┐\n│ Process A  (170 KB)   │\n├───────────────────────┤\n│ unused 30 KB  ◄── internal fragmentation\n└───────────────────────┘\n```\n\n**2. External fragmentation** – there is enough **total** free memory to satisfy a request, but it is split into small **non-contiguous holes between** allocated blocks, so no single hole is large enough (occurs in variable/dynamic partitions and segmentation).\n\n```\n┌────────┐\n│ OS     │\n├────────┤\n│ P1     │\n├────────┤\n│ free 30K│  ◄┐\n├────────┤    │\n│ P2     │    │ total free = 30+40+20 = 90 KB,\n├────────┤    │ but a new 60 KB process cannot be loaded\n│ free 40K│  ◄┤ because no single hole is 60 KB\n├────────┤    │\n│ P3     │    │\n├────────┤    │\n│ free 20K│  ◄┘\n└────────┘\n```\nSolution to external fragmentation: **compaction** or non-contiguous allocation (paging).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#3(c)": {
+  "answer": "**Problem 1: Slow memory access (every access needs two memory references)** – the page table is kept in main memory, so the CPU must first read the page table entry and then the actual data, doubling access time.\n- *Solution 1:* **Translation Look-aside Buffer (TLB)** – a small, fast associative cache holding recently used page-table entries; on a TLB hit the frame number is found immediately.\n- *Solution 2:* **Page-table base register / hardware registers** for small page tables, and keeping the page table in fast memory; good locality and larger pages also reduce misses.\n\n**Problem 2: Large page tables (memory overhead)** – with a large logical address space (e.g. 32/64-bit) a single-level page table needs millions of entries for each process.\n- *Solution 1:* **Hierarchical (multi-level) paging** – the page table itself is paged, so only the parts in use are kept in memory.\n- *Solution 2:* **Hashed page tables** or **inverted page tables** – one entry per physical frame (inverted) or a hash on the page number, greatly reducing table size.\n\n*(Internal fragmentation in the last page is another accepted problem – solved by choosing a suitable smaller page size or multiple page sizes.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#4(a)": {
+  "answer": "**i. Sequential file (sequential access)**\n- Records are stored and processed **one after another in order** (often sorted by a key field).\n- To reach record *n*, records 1 to *n−1* must be read first; the file pointer moves forward automatically after each read/write (`read next`, `write next`, `rewind`).\n- Simple and efficient for batch processing where all records are processed (e.g. payroll, magnetic tape), but slow for finding a single record and for updates/insertions.\n\n**ii. Indexed sequential file**\n- Records are stored in sequential (key) order **plus an index** that holds key values and pointers to blocks of records.\n- Supports both **sequential processing** and **direct (random) access**: the index is searched to find the block, then the block is searched sequentially.\n- New records that do not fit go into an **overflow area**; the file must be reorganised periodically.\n- Example: student records indexed by matric number – fast lookup of one student and also full listing in order.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#4(b)": {
+  "answer": "- **Character-oriented (character) devices** transfer data **one character (byte) at a time as a stream**; they are not addressable and do not support seek. Examples: **keyboard, mouse, serial port, printer**. When you type on a keyboard, each key press is sent as one character.\n\n- **Block-oriented (block) devices** store and transfer data in **fixed-size blocks** (e.g. 512 bytes or 4 KB), each with its own address, so blocks can be **read or written independently (random access)**. Examples: **hard disk, SSD, USB flash drive, DVD**. The file system reads disk block 1000 directly without reading the earlier blocks.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#4(c)": {
+  "answer": "Typical duties of a clock driver:\n\n1. **Maintain the time of day** – update the real-time clock/counter on every clock tick.\n2. **Prevent processes from running longer than allowed** – decrement the current process's time quantum and trigger the scheduler when it reaches zero (supports Round Robin and preemption).\n3. **Accounting for CPU usage** – record how much CPU time each process has used.\n4. **Handle the `alarm` system call** – deliver signals/wake-ups to processes after a requested time.\n5. **Provide watchdog timers** for parts of the system itself (e.g. to detect hardware that does not respond, or to turn off a disk motor).\n6. **Profiling, monitoring and statistics gathering** – sample the program counter to build execution profiles.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#5(a)": {
+  "answer": "Any four of the following system files/directories:\n1. `/etc/passwd` – user account information.\n2. `/etc/shadow` – encrypted user passwords.\n3. `/etc/group` – group definitions.\n4. `/etc/fstab` – file systems mounted at boot.\n5. `/etc/hosts` – host name to IP address mappings.\n6. `/boot/vmlinuz` – the Linux kernel; also `/etc/sudoers`, `/etc/hostname`, `/var/log/syslog`.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#5(b)": {
+  "answer": "Starting in /home/ricky:\n\n| | Command |\n|---|---|\n| i | `mkdir EC3123_Exercise EC3123_Assignment` |\n| ii | `cd EC3123_Exercise` then `touch Exercise1 Exercise2` |\n| iii | `rm Exercise1` |\n| iv | `cd ..` then `rm -r EC3123_Exercise` |\n| v | `ls -l EC3123_Assignment` |\n| vi | `sudo useradd -m Yusma` |\n| vii | `sudo passwd Yusma` |\n| viii | `sudo groupadd -g 5100 SeniorGroup` |\n| ix | `nano Reports.txt` *(type the text, Ctrl+O to save, Ctrl+X to exit; or `cat > Reports.txt`, type, then Ctrl+D)* |\n| x | `ls /etc` |\n\n*The question writes \"Exercise 2\" and \"Exercise 1\" with spaces; if the names really contain a space, quote them: `touch \"Exercise 1\" \"Exercise 2\"` and `rm \"Exercise 1\"`.*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-01-11#5(c)": {
+  "answer": "Octal digit = read (4) + write (2) + execute (1) for owner, group, others.\n\n| | Permission | Command |\n|---|---|---|\n| i | rwxrwxrwx | `chmod 777 assignment` |\n| ii | r-xr-xr-x | `chmod 555 assignment` |\n| iii | r--r--r-- | `chmod 444 assignment` |\n| iv | rwx------ | `chmod 700 assignment` |\n| v | rw-r----- | `chmod 640 assignment` |\n| vi | rwxrw-rw- | `chmod 766 assignment` |",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-09-26#1(a)": {
+  "answer": "The operating system works as the **manager of the computer's resources and the interface between the user and the hardware**:\n\n1. When the computer starts, the **bootstrap loader** loads the OS kernel into memory.\n2. The user gives commands through the **user interface** (command line or GUI) or programs make **system calls**.\n3. The OS passes each request to the appropriate manager: the **processor manager** schedules processes on the CPU, the **memory manager** allocates memory, the **device manager** controls I/O devices through drivers, and the **file manager** stores and retrieves files.\n4. Each manager **monitors** its resources, applies a **policy**, **allocates** the resource and **de-allocates** it afterwards, cooperating with the other managers.\n5. The OS handles **interrupts** and errors and protects users and programs from each other, then returns results to the user.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#1(b)": {
+  "answer": "Resources of a networked operating system (any five):\n1. Processor (CPU)\n2. Main memory\n3. I/O devices (shared printers, scanners, disks)\n4. Files and data (shared folders, databases)\n5. **Network** – communication links/bandwidth managed by the network manager\n6. Application software shared across the network",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#1(c)": {
+  "answer": "The OS performs these tasks for each system component (memory, processor, devices, files):\n\n1. **Monitoring** – continuously keeps track of every resource and its status (who is using it, whether it is free).\n2. **Enforcing policies / allocation** – decides which process gets the resource, when and for how long, and allocates it.\n3. **De-allocation (reclaiming)** – releases the resource when the process finishes or no longer needs it, so it can be given to another process.\n\n*(Also accepted: protection/security of resources and coordinating with the other managers.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#1(d)": {
+  "answer": "**Memory manager**\n1. Keeps track of which parts of main memory are in use and by whom.\n2. Allocates memory to processes when they request it.\n3. Protects the memory space of each process (and of the OS) from others.\n4. De-allocates (reclaims) memory when a process ends.\n\n**Processor manager**\n1. Creates processes and keeps their status in PCBs.\n2. Decides which job is admitted (job scheduler) and which process gets the CPU (process scheduler).\n3. Allocates the CPU and performs context switches.\n4. Reclaims the CPU when a process finishes, waits or its time slice expires.\n\n**Device manager**\n1. Monitors every device, channel and control unit.\n2. Chooses the most efficient way to allocate devices according to a scheduling policy.\n3. Starts device operation through the device driver and handles interrupts.\n4. De-allocates the device when the job finishes.\n\n**File manager**\n1. Keeps track of every file in the system (directories, location, attributes).\n2. Enforces user access rights (who may read, write, execute).\n3. Allocates the file (opens it) and storage space.\n4. De-allocates the file (closes it) and frees space when deleted.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#2(a)": {
+  "answer": "1. **Long-term scheduler (job scheduler)** – selects jobs from the job pool on disk and **loads them into memory** (ready queue). It controls the **degree of multiprogramming** and tries to keep a good mix of I/O-bound and CPU-bound processes. It runs infrequently.\n\n2. **Short-term scheduler (CPU / process scheduler)** – selects **which ready process will run next on the CPU** and allocates the CPU to it (using FCFS, SJF, priority, Round Robin…). It runs very frequently (every few milliseconds), so it must be fast.\n\n3. **Medium-term scheduler** – temporarily **removes (swaps out) processes from memory** to reduce the degree of multiprogramming or free memory, and later **swaps them back in** to continue. It is used in time-sharing systems to improve the process mix.\n\n```\nJob pool ─(long-term)─► Ready queue ─(short-term)─► CPU\n                 ▲                │\n                 └─(medium-term: swap in / swap out)─┘\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#2(b)(i)": {
+  "answer": "All processes arrive at time 0; smaller number = higher priority.\nOrder: P2 (1), P1 (2), P3 (3), P4 (4).\n\n```\n|   P2   |  P1  |    P3    |     P4     |\n0        15     25         45           70\n```",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-09-26#2(b)(ii)": {
+  "answer": "Round Robin, quantum = 8, order P1, P2, P3, P4.\n\n```\n| P1 | P2 | P3 | P4 | P1 | P2 | P3 | P4 | P3 | P4 | P4 |\n0    8    16   24   32   34   41   49   57   61   69   70\n```\n- After round 1: P1 2 left, P2 7, P3 12, P4 17.\n- Round 2: P1 ends 34, P2 ends 41, P3 → 4 left, P4 → 9 left.\n- Round 3: P3 ends 61, P4 → 1 left (69); P4 ends 70.",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-09-26#2(c)": {
+  "answer": "Turnaround time = completion − arrival (arrival = 0).\n\n| Process | Priority | Round Robin (q = 8) |\n|---|---|---|\n| P1 | 25 | 34 |\n| P2 | 15 | 41 |\n| P3 | 45 | 61 |\n| P4 | 70 | 70 |\n| **Average** | 155/4 = **38.75** | 206/4 = **51.5** |",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-09-26#2(d)": {
+  "answer": "1. **Responsiveness** – if one thread is blocked (e.g. waiting for I/O) or doing a long task, other threads of the same program keep running, so an interactive application (e.g. a web browser loading images while the user scrolls) stays responsive.\n2. **Resource sharing and economy** – threads of a process share its code, data and open files, so they communicate easily and creating/switching threads is much cheaper than creating/switching processes.\n\n*(Also: scalability – threads can run in parallel on multiple CPU cores.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#2(e)": {
+  "answer": "Figure 2 shows the **Dining Philosophers problem**: five philosophers sit around a table with five forks, one fork between each pair. A philosopher needs **both** the left and right forks to eat.\n\n- **Starvation** occurs when a philosopher **waits indefinitely** because their neighbours keep getting the forks first. In the figure, **P2 is waiting for F1**, which is repeatedly used by a neighbour (P1), so P2 may never eat even though the system as a whole keeps working.\n- If every philosopher picks up the left fork at the same time, all wait for the right fork forever – **deadlock**.\n- Solutions: allow at most four philosophers to sit at once, pick up both forks only if both are free (in a critical section), use an asymmetric order (odd philosophers pick left first, even pick right first), or use a fair scheduling/aging rule so a waiting philosopher eventually gets priority.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#3(a)": {
+  "answer": "**Paging** is a non-contiguous memory-management scheme that lets a process's physical memory be scattered, avoiding external fragmentation.\n\n**Implementation**\n- **Physical memory** is divided into fixed-size blocks called **frames**; **logical memory** is divided into blocks of the same size called **pages** (e.g. 4 KB).\n- When a process runs, its pages are loaded into any free frames.\n- A **page table** for each process records which frame holds each page.\n- The CPU generates a logical address = **page number (p) + offset (d)**. The page number indexes the page table to get the frame number (f); physical address = **f + d**.\n- Hardware support: the page-table base register and a **TLB** to speed up translation.\n\n```\nlogical addr [ p | d ] ──► page table [p] = f ──► physical addr [ f | d ]\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#3(b)": {
+  "answer": "Shared pages: a **reentrant (read-only) code** – e.g. a text editor – is shared by three processes. Each process's page table maps the shared code pages to the **same frames**, while each has its own private data page.\n\n```\n Process P1          Page table P1        Physical memory\n ┌────────┐           ┌───┐              frame\n │ ed 1   │──────────►│ 3 │              0 │        │\n │ ed 2   │──────────►│ 4 │              1 │ data 1 │\n │ ed 3   │──────────►│ 6 │              2 │ data 3 │\n │ data 1 │──────────►│ 1 │              3 │ ed 1   │ ◄─ shared\n └────────┘           └───┘              4 │ ed 2   │ ◄─ shared\n Process P2          Page table P2       5 │        │\n ┌────────┐           ┌───┐              6 │ ed 3   │ ◄─ shared\n │ ed 1   │──────────►│ 3 │              7 │ data 2 │\n │ ed 2   │──────────►│ 4 │              8 │        │\n │ ed 3   │──────────►│ 6 │\n │ data 2 │──────────►│ 7 │\n └────────┘           └───┘\n Process P3          Page table P3\n ┌────────┐           ┌───┐\n │ ed 1   │──────────►│ 3 │\n │ ed 2   │──────────►│ 4 │\n │ ed 3   │──────────►│ 6 │\n │ data 3 │──────────►│ 2 │\n └────────┘           └───┘\n```\nOnly one copy of the editor code (frames 3, 4, 6) is kept in memory, saving space; each process keeps its own data page (frames 1, 7, 2).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#3(c)": {
+  "answer": "Hierarchical (tree) structure with each user's directory and files; permissions from Table 1 are shown in brackets (r = read, w = write, x = execute; \"Owner Read Write Execute\" = owner has rwx).\n\n```\n/\n└── home\n    ├── Sonia\n    │   └── EC3122\n    │       ├── File_1   (r)\n    │       ├── File_2   (rw)\n    │       ├── File_3   (rw)\n    │       ├── File_4   (owner rwx)\n    │       └── File_5   (rw)\n    ├── Jaya\n    │   └── EC3127\n    │       ├── File_1   (rw)\n    │       ├── File_2   (owner rwx)\n    │       ├── File_3   (rw)\n    │       ├── File_4   (r)\n    │       └── File_5   (rw)\n    └── Nisa\n        └── EC3120\n            ├── File_1   (owner rwx)\n            ├── File_2   (r)\n            ├── File_3   (owner rwx)\n            ├── File_4   (r)\n            └── File_5   (rw)\n```\nThe root `/` is at the top, `/home` holds the three home directories (/home/Sonia, /home/Jaya, /home/Nisa), each contains one course directory and five files.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#4(a)": {
+  "answer": "- `pwd` – **print working directory**: shows the full path of the current directory.\n- `whoami` – displays the **user name of the currently logged-in user**.\n- `man login` – opens the **manual page** for the `login` command (its description and options).\n- `sudo su –` – switches to the **root (superuser) account** with root's login environment, using sudo privileges.\n- `rm -r` – **removes a directory and all its contents recursively** (files and subdirectories).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2023-09-26#4(b)": {
+  "answer": "| Permission | Octal | Command |\n|---|---|---|\n| rwx rwx rwx | 777 | `chmod 777 assignment` |\n| rwx r-- r-- | 744 | `chmod 744 assignment` |\n| rw- rw- rw- | 666 | `chmod 666 assignment` |\n| rw- --- --- | 600 | `chmod 600 assignment` |\n| rwx r-w --- | 760 | `chmod 760 assignment` |\n| rwx --- --- | 700 | `chmod 700 assignment` |\n| rwx rw- r-- | 764 | `chmod 764 assignment` |\n| rw- rw- r-- | 664 | `chmod 664 assignment` |\n\n*\"r-w\" is not a valid permission triple as printed (w cannot be in the execute position); it is read here as read + write = **rw- (6)**.*",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2023-09-26#4(c)": {
+  "answer": "Current directory /home/wanashekin:\n\n| | Command |\n|---|---|\n| i | `rmdir \"EC2339_Final Examination\" EC3123_Lab` |\n| ii | `mkdir MyDiary` |\n| iii | `touch MyDiary/Monthly_Activity` |\n| iv | `echo \"My assignment data\" > My_Assignment` *(or `cat > My_Assignment`, type, Ctrl+D)* |\n| v | `ls -l /home/wanashekin` |\n| vi | `sudo useradd -m Maria` |\n| vii | `sudo userdel -r Maria` |\n| viii | `sudo groupadd -g 2100 Junior` |\n| ix | `touch Event.txt` |\n| x | `ls /tmp` |\n| xi | `mv house3 house4 $HOME/projects/houses/doors/` |\n| xii | `touch projects/house{1..9}` |\n\n*The first directory name contains a space, so it must be quoted.*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#1(a)": {
+  "answer": "Dynamic memory allocation strategies choose a free hole for a process of size *n*:\n\n1. **First-fit** – allocate the **first hole that is big enough**, searching from the beginning (or from where the last search ended). Fast; may leave small holes at the start of memory.\n2. **Best-fit** – allocate the **smallest hole that is big enough**; the whole list must be searched. Produces the smallest leftover hole.\n3. **Worst-fit** – allocate the **largest hole**; the whole list must be searched. Leaves the largest leftover hole, which may still be useful.\n\n*(Next-fit is a variant of first-fit.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#1(b)": {
+  "answer": "**Single-partition allocation** – memory is divided into two parts: the **operating system** (usually low memory) and **one user process**. A relocation (base) register and a limit register protect the OS. Only one job runs at a time.\n\n```\n┌──────────────────┐ 0\n│ Operating system │\n├──────────────────┤ ◄─ relocation/base register\n│                  │\n│  User process    │\n│                  │\n├──────────────────┤ ◄─ limit\n│  unused          │\n└──────────────────┘ max\n```\n\n**Multiple-partition allocation** – user memory is divided into **several partitions**, each holding one process, so several processes are in memory at once (multiprogramming). Partitions can be **fixed** (equal or unequal sizes set at start-up) or **variable** (created to the exact size of each process, leaving holes when processes leave).\n\n```\n Fixed partitions          Variable partitions\n┌────────────┐            ┌────────────┐\n│ OS         │            │ OS         │\n├────────────┤            ├────────────┤\n│ P1 (100K)  │            │ P1         │\n├────────────┤            ├────────────┤\n│ P2 (200K)  │            │ hole       │\n├────────────┤            ├────────────┤\n│ P3 (300K)  │            │ P2         │\n├────────────┤            ├────────────┤\n│ free(400K) │            │ P3         │\n└────────────┘            ├────────────┤\n                          │ hole       │\n                          └────────────┘\n```\nFixed partitions suffer internal fragmentation; variable partitions suffer external fragmentation.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#1(c)": {
+  "answer": "**Memory compaction** moves allocated processes together (relocates them) so that all the scattered free holes are combined into **one large contiguous free block**, removing external fragmentation. It requires dynamic relocation (addresses adjusted at run time).\n\n```\n   Before compaction            After compaction\n ┌─────────────┐ 0           ┌─────────────┐ 0\n │ OS   (100K) │             │ OS   (100K) │\n ├─────────────┤             ├─────────────┤\n │ P1   (200K) │             │ P1   (200K) │\n ├─────────────┤             ├─────────────┤\n │ free (100K) │   ───►      │ P2   (300K) │\n ├─────────────┤             ├─────────────┤\n │ P2   (300K) │             │ P3   (150K) │\n ├─────────────┤             ├─────────────┤\n │ free (150K) │             │             │\n ├─────────────┤             │ free (350K) │\n │ P3   (150K) │             │  one block  │\n ├─────────────┤             │             │\n │ free (100K) │             └─────────────┘\n └─────────────┘\n free = 100+150+100 = 350K   free = 350K contiguous\n (a 300K job cannot fit)     (a 300K job now fits)\n```\nDisadvantage: compaction costs CPU time because processes must be copied, so the system pauses while it is done.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#2(a)": {
+  "answer": "SRTF is the **preemptive** version of Shortest Job First:\n\n1. Place arriving processes in the ready queue with their burst (remaining) time.\n2. At time 0 (or whenever the CPU is free), select the process with the **shortest remaining burst time** and run it.\n3. **Each time a new process arrives**, compare its burst time with the **remaining time** of the running process.\n4. If the new process's time is shorter, **preempt** the running process (put it back in the ready queue with its remaining time) and run the new one; otherwise continue.\n5. When a process finishes, select the ready process with the shortest remaining time (ties broken by arrival/FCFS).\n6. Repeat until all processes complete, then draw the Gantt chart and calculate completion, turnaround (completion − arrival) and waiting (turnaround − burst) times.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#2(b)(i)": {
+  "answer": "SRTF (shortest remaining time first):\n- t = 0: only P1 (3) → run P1.\n- t = 1: P2 arrives (5); P1 has 2 left → P1 continues.\n- t = 2: P3 arrives (2); P1 has 1 left → P1 continues and finishes at 3.\n- t = 3: P3 (2) is shorter than P2 (5) → P3 runs 3–5.\n- t = 5: P2 runs 5–10.\n\n```\n|   P1   |  P3  |      P2      |\n0        3      5              10\n```",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2024-05-13#2(b)(ii)": {
+  "answer": "| Process | Arrival | Burst | Completion | Turnaround (C − A) | Waiting (TAT − B) |\n|---|---|---|---|---|---|\n| P1 | 0 | 3 | 3 | 3 | 0 |\n| P2 | 1 | 5 | 10 | 9 | 4 |\n| P3 | 2 | 2 | 5 | 3 | 1 |\n\n- Average turnaround time = (3 + 9 + 3) / 3 = 15 / 3 = **5**\n- Average waiting time = (0 + 4 + 1) / 3 = 5 / 3 ≈ **1.67**",
+  "verificationStatus": "ai-generated-self-checked"
+ },
+ "ec3123-2024-05-13#3(a)": {
+  "answer": "A **deadlock** is a situation in which a set of processes are **permanently blocked** because each process is holding a resource and waiting for another resource held by another process in the set; none can proceed.\n\n**How it happens:** processes compete for limited non-sharable resources. For example, P1 holds resource R1 and requests R2, while P2 holds R2 and requests R1. Each waits for the other to release, and since resources cannot be taken away, both wait forever. It happens when mutual exclusion, hold and wait, no preemption and circular wait occur together.\n\n```\n P1 ──holds──► R1      P1 ──waits for──► R2\n P2 ──holds──► R2      P2 ──waits for──► R1   (circular wait)\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#3(b)": {
+  "answer": "All four conditions must hold **simultaneously** for a deadlock (Coffman conditions):\n\n1. **Mutual exclusion** – at least one resource is **non-sharable**: only one process can use it at a time (e.g. a printer, a file being written). Any other process requesting it must wait until it is released.\n\n2. **Hold and wait** – a process is **holding at least one resource** and **waiting to acquire additional resources** that are currently held by other processes.\n\n3. **No preemption** – resources **cannot be forcibly taken away** from a process; a resource is released only voluntarily by the process holding it after it has completed its task.\n\n4. **Circular wait** – there is a **circular chain** of processes {P0, P1, …, Pn} such that P0 waits for a resource held by P1, P1 waits for P2, …, and Pn waits for a resource held by P0.\n\n```\n P0 ──waits for R held by──► P1\n  ▲                           │\n  │                    waits for R held by\n  │                           ▼\n  └──waits for R held by──── P2\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#3(c)": {
+  "answer": "1. **Deadlock prevention** – design the system so that **at least one of the four necessary conditions can never hold**: e.g. make resources sharable (spooling), require a process to request all resources at once (no hold and wait), allow preemption of resources, or impose a total ordering of resource types so requests are made in increasing order (no circular wait). Safe but may reduce resource utilisation.\n\n2. **Deadlock avoidance** – the OS uses advance information about each process's **maximum resource needs** and grants a request only if the system stays in a **safe state**. Example: the **Banker's algorithm** and the resource-allocation-graph algorithm.\n\n3. **Deadlock detection and recovery** – allow deadlocks to occur, **periodically run a detection algorithm** (e.g. wait-for graph) and then **recover** by terminating one or more deadlocked processes, or preempting resources and rolling processes back.\n\n*(A fourth approach, ignoring the problem – the \"ostrich algorithm\" – is used by many general-purpose OSs.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(a)(i)": {
+  "answer": "```\nmkdir University\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(a)(ii)": {
+  "answer": "```\nrm -r Student\n```\n*(`rm -rf Student` also forces removal without prompts. `rmdir` cannot be used because the folder is not empty.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(b)(i)": {
+  "answer": "```\nsudo groupadd -g 3000 UIUX\nsudo groupadd -g 4000 Programmer\nsudo groupadd -g 5000 Marketing\n```\nMarketing appears twice in Table 2 but the group is created only once.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(b)(ii)": {
+  "answer": "`-u` sets the user ID, `-g` the primary group, `-m` creates the home directory:\n\n```\nsudo useradd -m -u 3001 -g UIUX David\nsudo useradd -m -u 4001 -g Programmer Lim\nsudo useradd -m -u 5001 -g Marketing Husin\nsudo useradd -m -u 5002 -g Marketing Edry\n```\n*(The group ID can be given instead of the name, e.g. `-g 3000`. Optionally set passwords with `sudo passwd David`, etc.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(c)(i)": {
+  "answer": "`library` has permission **`-rw-r--r--` (644)**: it is a regular file; the owner (root) can read and write, the group can read, and others can read. It can be viewed with `ls -l library`.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(c)(ii)": {
+  "answer": "```\nchmod 666 library\n```\n*(equivalent: `chmod a+rw library` / `chmod ugo+rw library`) → `-rw-rw-rw-`*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-05-13#4(c)(iii)": {
+  "answer": "```\nsudo chown John library\n```\n*(The file is owned by root, so root privileges are needed.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#1(a)": {
+  "answer": "The primary function of an operating system is to **manage the computer's hardware and software resources (CPU, memory, devices and files) and provide an interface between the user/applications and the hardware**, so the computer is convenient and efficient to use.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#1(b)": {
+  "answer": "```\n                    ┌────────────────────────┐\n                    │ User Command Interface │\n                    └───────────┬────────────┘\n       ┌───────────────┬────────┴───────┬────────────────┐\n┌──────┴───────┐ ┌─────┴──────┐ ┌───────┴─────┐ ┌────────┴─────┐\n│ Memory       │ │ Processor  │ │ Device      │ │ File         │\n│ Manager      │ │ Manager    │ │ Manager     │ │ Manager      │\n├──────────────┤ ├────────────┤ ├─────────────┤ ├──────────────┤\n│ allocates &  │ │ creates &  │ │ allocates,  │ │ tracks files,│\n│ frees main   │ │ schedules  │ │ starts and  │ │ enforces     │\n│ memory,      │ │ processes, │ │ releases    │ │ access rights│\n│ protects     │ │ allocates  │ │ I/O devices │ │ opens/closes │\n│ each job     │ │ the CPU    │ │ via drivers │ │ files        │\n└──────┬───────┘ └─────┬──────┘ └──────┬──────┘ └───────┬──────┘\n       └───────── managers cooperate with each other ───┘\n```\nEach manager **monitors** its resource, **enforces policies**, **allocates** it and **de-allocates** it. The user communicates with all of them through the command interface.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#1(c)": {
+  "answer": "The four managers cannot work alone; every user request involves several of them. For example, when a user runs a program:\n\n1. The **file manager** checks the user's access rights and locates the program file, and the **device manager** reads it from the disk drive.\n2. The **memory manager** checks that there is enough free memory and allocates space, then the program is loaded into memory.\n3. The **processor manager** creates a process (PCB), places it in the ready queue and allocates the CPU to it.\n4. When the program needs I/O (e.g. printing or reading a file), the processor manager moves it to the waiting state; the **device manager** performs the I/O and signals completion with an interrupt; the **file manager** handles file reads/writes.\n5. When the program ends, each manager **de-allocates** its resource: memory is freed, files are closed, devices released and the CPU given to another process.\n\nSo the managers continually **exchange information and requests**, and the OS coordinates them so resources are used safely and efficiently.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#1(d)": {
+  "answer": "1. Batch operating system\n2. Time-sharing (multitasking/interactive) operating system\n3. Real-time operating system\n4. Distributed operating system\n5. Network operating system\n\n*(Also: embedded OS, mobile OS, multiprocessing OS, single-user/multi-user OS.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#2(a)": {
+  "answer": "Five-state process model:\n\n```\n                                    interrupt (time-out)\n   ┌─────┐ admitted ┌───────┐ ◄─────────────────── ┌─────────┐  exit  ┌────────────┐\n   │ New │ ───────► │ Ready │                      │ Running │ ─────► │ Terminated │\n   └─────┘          └───────┘ ───────────────────► └─────────┘        └────────────┘\n                        ▲      scheduler dispatch       │\n                        │                               │ I/O or event wait\n                        │         ┌─────────┐           │\n                        └──────── │ Waiting │ ◄─────────┘\n             I/O or event         │(Blocked)│\n             completion           └─────────┘\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#2(b)": {
+  "answer": "1. **New → Ready (admitted)** – the process has been created (PCB built, memory allocated) and the long-term scheduler admits it into the ready queue.\n2. **Ready → Running (scheduler dispatch)** – the short-term scheduler selects the process and the CPU is allocated to it.\n3. **Running → Ready (interrupt / time-out)** – the process's time quantum expires or a higher-priority process arrives, so it is preempted and returns to the ready queue.\n4. **Running → Waiting (I/O or event wait)** – the process requests I/O or waits for an event (e.g. reading a file, waiting for a signal) and cannot continue until it completes.\n5. **Waiting → Ready (I/O or event completion)** – the I/O finishes or the event occurs (signalled by an interrupt), so the process is ready to run again; it must wait for the CPU.\n6. **Running → Terminated (exit)** – the process finishes execution or is killed; the OS releases its resources and removes its PCB.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#2(c)": {
+  "answer": "A **parent process** creates **child processes**, which can create further children, forming a **process tree**. In UNIX/Linux the parent calls `fork()`; the child may call `exec()` to load a new program; the parent calls `wait()` until the child calls `exit()`.\n\n```\n              ┌────────────────┐\n              │ Parent process │\n              └───────┬────────┘\n                      │ fork()\n          ┌───────────┴────────────┐\n          ▼                        ▼\n ┌─────────────────┐      ┌──────────────────┐\n │ Parent continues│      │  Child process   │\n │ wait()          │      │  exec() new prog │\n └────────┬────────┘      └────────┬─────────┘\n          │                        │ exit()\n          └────── resumes ◄────────┘\n```\nExample tree: `init/systemd` → `login` → `bash` → `ls`.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#3(a)": {
+  "answer": "```\n           Main memory                         Backing store (disk)\n     ┌────────────────────┐\n     │ Operating system   │\n     ├────────────────────┤      (1) swap out     ┌──────────────┐\n     │ Process P1         │ ────────────────────► │  Process P1  │\n     ├────────────────────┤                       │              │\n     │ User space         │      (2) swap in      │  Process P2  │\n     │ (P2 loaded here)   │ ◄──────────────────── │              │\n     └────────────────────┘                       └──────────────┘\n```\nSteps:\n1. Memory is needed (e.g. a higher-priority process arrives or P1 is blocked), so the medium-term scheduler **swaps out** P1 – its memory image is copied to the backing store.\n2. The freed space is used to **swap in** another process, P2, from the backing store.\n3. Later P1 is **swapped back in** (possibly to a different location if dynamic relocation is used) and continues executing from where it stopped.\n\nThe **backing store** is a fast disk large enough to hold copies of all memory images; the main cost of swapping is the **transfer time**.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#3(b)": {
+  "answer": "Paging allows a process's physical address space to be **non-contiguous**, so a process can be loaded into any free frames. This **eliminates external fragmentation**, removes the need for compaction and makes memory allocation simple and efficient.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#3(c)": {
+  "answer": "Paging divides **physical memory into fixed-size blocks called frames** and **logical memory into blocks of the same size called pages** (e.g. 4 KB). Pages of a process are loaded into any available frames, and a page table maps each page number to a frame number.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#3(d)": {
+  "answer": "```\n Logical memory     Page table          Physical memory\n                    page → frame        frame\n ┌────────┐         ┌───┬───┐           0 ┌────────┐\n │ page 0 │ 0       │ 0 │ 1 │           1 │ page 0 │\n ├────────┤         ├───┼───┤           2 │        │\n │ page 1 │ 1       │ 1 │ 4 │           3 │ page 2 │\n ├────────┤         ├───┼───┤           4 │ page 1 │\n │ page 2 │ 2       │ 2 │ 3 │           5 │        │\n ├────────┤         ├───┼───┤           6 │        │\n │ page 3 │ 3       │ 3 │ 7 │           7 │ page 3 │\n └────────┘         └───┴───┘             └────────┘\n\n CPU ─► logical address [ p | d ] ─► page table[p] = f ─► physical address [ f | d ]\n```\nThe page number **p** indexes the page table to find frame **f**; the offset **d** is unchanged. Pages that are adjacent in logical memory can be in non-adjacent frames.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#3(e)": {
+  "answer": "In segmentation a program is divided into logical units (segments), such as:\n1. Main program (code)\n2. Procedures / functions (subroutines)\n3. Global variables / data\n4. Stack\n5. Symbol table\n\n*(Also: local variables, heap, arrays, common blocks, libraries.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#4(a)": {
+  "answer": "Layers of the I/O software system (top to bottom):\n\n```\n ┌───────────────────────────────────────┐\n │ User-level I/O software               │  ◄─ user space\n │ (library calls e.g. printf, spooling) │\n ├───────────────────────────────────────┤\n │ Device-independent OS software        │\n ├───────────────────────────────────────┤  ◄─ kernel\n │ Device drivers                        │\n ├───────────────────────────────────────┤\n │ Interrupt handlers                    │\n ├───────────────────────────────────────┤\n │ Hardware (devices and controllers)    │\n └───────────────────────────────────────┘\n   I/O request flows down ↓   I/O reply flows up ↑\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#4(b)": {
+  "answer": "1. **User-level I/O software** – I/O library procedures linked with user programs (e.g. `printf`, `scanf`, `read`) that format data and make system calls; also **spooling** daemons (e.g. printer spooler) that let users share dedicated devices.\n2. **Device-independent OS software** – performs functions common to all devices: uniform interface for drivers, **device naming**, **protection** (access rights), **buffering**, **error reporting**, allocating and releasing dedicated devices, and providing a device-independent block size.\n3. **Device drivers** – device-specific code that understands one type of device controller; it translates abstract requests (\"read block n\") into controller commands, issues them, checks errors and returns the data.\n4. **Interrupt handlers** – when the I/O completes, the device raises an interrupt; the handler saves state, informs the driver (e.g. unblocks it with a semaphore/signal) and lets the waiting process continue.\n5. **Hardware** – the device controller and device carry out the actual operation and signal completion.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2024-09-27#4(c)": {
+  "answer": "1. **Name** – the human-readable file name.\n2. **Identifier** – a unique number (e.g. inode number) used by the file system.\n3. **Type** – e.g. text, executable, directory.\n4. **Location** – pointer to the device and blocks where the file is stored.\n5. **Size** – current size in bytes/blocks.\n\n*(Also: protection/permissions, owner, time and date of creation/modification/last access.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#1(a)": {
+  "answer": "| Program | Process |\n|---|---|\n| A **passive** entity – a set of instructions stored in a file on disk. | An **active** entity – a program **in execution**. |\n| Has **no resources** allocated while stored; it needs only storage space. | Needs and holds **resources**: CPU time, memory, open files, I/O devices. |\n| Exists permanently until deleted (**long lifetime**). | Has a **limited lifetime** – created when the program starts and ends when it terminates. |\n| Has no state. | Has a **state** (new, ready, running, waiting, terminated) and a **PCB** (program counter, registers). |\n\nOne program can give rise to **several processes** (e.g. two users running the same editor).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#1(b)": {
+  "answer": "1. **New** – the process is being created: the OS builds its PCB and allocates initial resources.\n2. **Ready** – the process is in main memory, has everything it needs, and is **waiting to be assigned the CPU** by the scheduler.\n3. **Running** – the process's instructions are **being executed on the CPU** (one process per CPU core at a time).\n4. **Waiting (Blocked)** – the process cannot continue until some **event occurs**, such as I/O completion or a signal; it does not use the CPU.\n5. **Terminated** – the process has **finished execution** (or been killed); the OS releases its resources and deletes its PCB.\n\n```\nNew ─admit─► Ready ─dispatch─► Running ─exit─► Terminated\n              ▲ ▲                │   │\n              │ └──── time-out ──┘   │ I/O / event wait\n              │                      ▼\n              └──── I/O done ──── Waiting\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#1(c)": {
+  "answer": "Process creation in UNIX/Linux using system calls:\n\n```\n            ┌──────────────────┐\n            │  Parent process  │\n            └────────┬─────────┘\n                     │ 1. fork()\n          ┌──────────┴──────────┐\n          ▼                     ▼\n ┌──────────────────┐   ┌──────────────────┐\n │ Parent           │   │ Child (fork = 0) │\n │ (fork = child's  │   │ copy of parent   │\n │  PID)            │   │ 2. exec()        │\n │ 3. wait()        │   │ loads new program│\n └────────┬─────────┘   └────────┬─────────┘\n          │                      │ 4. exit()\n          │ ◄─── child status ───┘\n          ▼\n ┌──────────────────┐\n │ Parent resumes   │\n └──────────────────┘\n```\n1. **fork()** creates a child that is a duplicate of the parent; it returns the child's PID to the parent and 0 to the child.\n2. **exec()** (e.g. `execlp`) replaces the child's memory image with a new program.\n3. **wait()** makes the parent wait for the child to finish.\n4. **exit()** terminates the child and returns its status to the parent, which then continues.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#1(d)": {
+  "answer": "**Multithreading** is the ability of a process (and the operating system) to have **multiple threads of execution within a single process**. The threads share the process's code, data and resources but each has its own program counter, registers and stack, so tasks can run concurrently (or in parallel on multi-core CPUs).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#2(a)": {
+  "answer": "- **Static memory allocation** – memory is allocated **at compile/load time, before the program runs**; the size is fixed and cannot change during execution, and it is released only when the program ends (e.g. global and static variables, fixed partitions). Simple and fast, but can waste memory.\n- **Dynamic memory allocation** – memory is allocated **at run time, as needed**, and can be released when no longer needed (e.g. `malloc`/`free`, `new`/`delete`, the heap; variable partitions with first-fit/best-fit/worst-fit). Uses memory more flexibly but is more complex and can cause fragmentation.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#2(b)": {
+  "answer": "```\n           Main memory                          Backing store (disk)\n     ┌────────────────────┐\n     │ Operating system   │\n     ├────────────────────┤     (1) swap out      ┌──────────────┐\n     │ Process P1         │ ─────────────────────►│  Process P1  │\n     ├────────────────────┤                       │              │\n     │ User space         │     (2) swap in       │  Process P2  │\n     │                    │ ◄─────────────────────│              │\n     └────────────────────┘                       └──────────────┘\n```\n- **Swap out:** when memory is needed, a process that is blocked or of lower priority (P1) is copied from main memory to the backing store.\n- **Swap in:** another process (P2) is brought from the backing store into the freed memory and executed.\n- P1 is later swapped back in to continue. The backing store must be a fast disk large enough for the swapped images; swapping increases the degree of multiprogramming but costs transfer time (context-switch time rises).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#2(b′)": {
+  "answer": "**Single-partition allocation** – one user process at a time; memory holds the OS and a single user partition protected by relocation and limit registers.\n\n```\n┌──────────────────┐\n│ Operating system │\n├──────────────────┤ ◄─ relocation register\n│ User process     │\n│ (one job only)   │\n├──────────────────┤ ◄─ limit register\n│ unused           │\n└──────────────────┘\n```\n\n**Multiple-partition allocation** – user memory is split into several partitions, one process per partition, allowing multiprogramming. Partitions may be fixed (sizes set at start-up) or variable (sized to each process).\n\n```\n┌──────────────────┐\n│ Operating system │\n├──────────────────┤\n│ Partition 1: P1  │\n├──────────────────┤\n│ Partition 2: P2  │\n├──────────────────┤\n│ Partition 3: free│\n├──────────────────┤\n│ Partition 4: P3  │\n└──────────────────┘\n```\nSingle partition wastes memory when the job is small and allows no multiprogramming; multiple partitions improve CPU and memory use but cause internal (fixed) or external (variable) fragmentation.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#2(c)": {
+  "answer": "Typical segments of a program's logical address space:\n1. Main program (code segment)\n2. Procedures / functions\n3. Global variables (data segment)\n4. Stack\n5. Symbol table\n\n*(Also: heap, local variables, arrays, libraries.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#3(a)": {
+  "answer": "Goals of I/O software:\n1. **Device independence** – programs can access any device (disk, USB, DVD) without being changed for each device type.\n2. **Uniform naming** – files and devices are named in the same way (e.g. a path), independent of the device.\n3. **Error handling** – errors should be handled as close to the hardware as possible (controller, driver) and hidden from users where possible.\n4. **Synchronous vs asynchronous transfers** – most hardware is interrupt-driven (asynchronous), but the OS makes operations look blocking (synchronous) to programs, which is easier to program.\n5. **Buffering** – data is held temporarily to match speeds and sizes between devices and memory.\n6. **Sharable vs dedicated devices** – support shared devices (disks) and dedicated ones (printers) without problems such as deadlock.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#3(b)": {
+  "answer": "Layered structure of I/O software (top to bottom):\n1. User-level I/O software (libraries, spooling)\n2. Device-independent operating system software\n3. Device drivers\n4. Interrupt handlers\n5. Hardware (device controllers and devices)",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#3(c)": {
+  "answer": "In memory-mapped I/O with a **single bus**, the CPU, memory and all device controllers share one bus; device registers are given addresses in the memory address space, so the CPU uses ordinary memory instructions to access them.\n\n```\n ┌───────┐      ┌──────────┐      ┌───────────────┐  ┌───────────────┐\n │  CPU  │      │  Memory  │      │ I/O controller│  │ I/O controller│\n └───┬───┘      └────┬─────┘      │    (disk)     │  │  (keyboard)   │\n     │               │            └──────┬────────┘  └──────┬────────┘\n═════╧═══════════════╧═══════════════════╧══════════════════╧════════\n          Single bus (address + data + control lines)\n   All addresses go on this bus; memory and devices each respond\n   to their own address range.\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#3(d)": {
+  "answer": "In a **dual-bus** memory architecture, a dedicated **high-bandwidth memory bus** connects the CPU and memory, and a separate (slower) **I/O bus** connects the I/O devices. The CPU first sends an address on the memory bus; if memory does not respond, it is tried on the I/O bus (or addresses are filtered by a bridge).\n\n```\n ┌───────┐   high-bandwidth memory bus   ┌──────────┐\n │  CPU  │═══════════════════════════════│  Memory  │\n └───┬───┘                               └──────────┘\n     │ (bridge)\n═════╧════════════════════════════════════════════════\n     I/O bus     │                 │                │\n          ┌──────┴─────┐   ┌───────┴────┐   ┌───────┴────┐\n          │ Disk ctrl  │   │ Keyboard   │   │ Printer    │\n          └────────────┘   └────────────┘   └────────────┘\n```\nAdvantage: memory traffic is not slowed by slow I/O devices.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#3(e)": {
+  "answer": "Human-readable devices (used to communicate with the user):\n1. Keyboard (and mouse)\n2. Monitor / display screen *(also printer)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#4(a)(i)": {
+  "answer": "```\nmkdir Computing\n```",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#4(a)(ii)": {
+  "answer": "```\nrm -r Department\n```\n*(`rm -rf Department` forces removal without prompts; `rmdir` only removes empty directories.)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#4(b)(i)": {
+  "answer": "```\nsudo groupadd -g 3000 Designer\nsudo groupadd -g 4000 Programmer\nsudo groupadd -g 5000 Administrator\nsudo groupadd -g 6000 Finance\n```\nAdministrator and Finance each appear twice in Table 1 but are created once.",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#4(b)(ii)": {
+  "answer": "```\nsudo useradd -m -u 3001 -g Designer Jeff\nsudo useradd -m -u 4001 -g Programmer Lim\nsudo useradd -m -u 5001 -g Administrator Hamse\nsudo useradd -m -u 5002 -g Administrator Remy\nsudo useradd -m -u 6001 -g Finance Mary\nsudo useradd -m -u 6002 -g Finance Nani\n```\n`-m` creates the home directory, `-u` sets the user ID and `-g` the primary group (the group ID, e.g. `-g 3000`, can also be used).",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-06-02#4(c)": {
+  "answer": "```\nnano filename\n```\n*(or `vi filename` / `vim filename`)*",
+  "verificationStatus": "ai-generated-unverified"
+ },
+ "ec3123-2025-11-19#1(a)": {
+  "sameAs": "ec3123-2024-05-13#1(a)"
+ },
+ "ec3123-2025-11-19#1(b)": {
+  "sameAs": "ec3123-2024-05-13#1(b)"
+ },
+ "ec3123-2025-11-19#1(c)": {
+  "sameAs": "ec3123-2024-05-13#1(c)"
+ },
+ "ec3123-2025-11-19#2(a)": {
+  "sameAs": "ec3123-2024-05-13#2(a)"
+ },
+ "ec3123-2025-11-19#2(b)(i)": {
+  "sameAs": "ec3123-2024-05-13#2(b)(i)"
+ },
+ "ec3123-2025-11-19#2(b)(ii)": {
+  "sameAs": "ec3123-2024-05-13#2(b)(ii)"
+ },
+ "ec3123-2025-11-19#3(a)": {
+  "sameAs": "ec3123-2024-05-13#3(a)"
+ },
+ "ec3123-2025-11-19#3(b)": {
+  "sameAs": "ec3123-2024-05-13#3(b)"
+ },
+ "ec3123-2025-11-19#3(c)": {
+  "sameAs": "ec3123-2024-05-13#3(c)"
+ },
+ "ec3123-2025-11-19#4(a)(i)": {
+  "sameAs": "ec3123-2024-05-13#4(a)(i)"
+ },
+ "ec3123-2025-11-19#4(a)(ii)": {
+  "sameAs": "ec3123-2024-05-13#4(a)(ii)"
+ },
+ "ec3123-2025-11-19#4(b)(i)": {
+  "sameAs": "ec3123-2024-05-13#4(b)(i)"
+ },
+ "ec3123-2025-11-19#4(b)(ii)": {
+  "sameAs": "ec3123-2024-05-13#4(b)(ii)"
+ },
+ "ec3123-2025-11-19#4(c)(i)": {
+  "sameAs": "ec3123-2024-05-13#4(c)(i)"
+ },
+ "ec3123-2025-11-19#4(c)(ii)": {
+  "sameAs": "ec3123-2024-05-13#4(c)(ii)"
+ },
+ "ec3123-2025-11-19#4(c)(iii)": {
+  "sameAs": "ec3123-2024-05-13#4(c)(iii)"
+ },
+ "ec3123-2026-02-12#1(a)": {
+  "sameAs": "ec3123-2025-06-02#1(a)"
+ },
+ "ec3123-2026-02-12#1(b)": {
+  "sameAs": "ec3123-2025-06-02#1(b)"
+ },
+ "ec3123-2026-02-12#1(c)": {
+  "sameAs": "ec3123-2025-06-02#1(c)"
+ },
+ "ec3123-2026-02-12#1(d)": {
+  "sameAs": "ec3123-2025-06-02#1(d)"
+ },
+ "ec3123-2026-02-12#2(a)": {
+  "sameAs": "ec3123-2025-06-02#2(a)"
+ },
+ "ec3123-2026-02-12#2(b)": {
+  "sameAs": "ec3123-2025-06-02#2(b)"
+ },
+ "ec3123-2026-02-12#2(c)": {
+  "sameAs": "ec3123-2025-06-02#2(b′)"
+ },
+ "ec3123-2026-02-12#2(d)": {
+  "sameAs": "ec3123-2025-06-02#2(c)"
+ },
+ "ec3123-2026-02-12#3(a)": {
+  "sameAs": "ec3123-2025-06-02#3(a)"
+ },
+ "ec3123-2026-02-12#3(b)": {
+  "sameAs": "ec3123-2025-06-02#3(b)"
+ },
+ "ec3123-2026-02-12#3(c)": {
+  "sameAs": "ec3123-2025-06-02#3(c)"
+ },
+ "ec3123-2026-02-12#3(d)": {
+  "sameAs": "ec3123-2025-06-02#3(d)"
+ },
+ "ec3123-2026-02-12#3(e)": {
+  "sameAs": "ec3123-2025-06-02#3(e)"
+ },
+ "ec3123-2026-02-12#4(a)(i)": {
+  "sameAs": "ec3123-2025-06-02#4(a)(i)"
+ },
+ "ec3123-2026-02-12#4(a)(ii)": {
+  "sameAs": "ec3123-2025-06-02#4(a)(ii)"
+ },
+ "ec3123-2026-02-12#4(b)(i)": {
+  "sameAs": "ec3123-2025-06-02#4(b)(i)"
+ },
+ "ec3123-2026-02-12#4(b)(ii)": {
+  "sameAs": "ec3123-2025-06-02#4(b)(ii)"
+ },
+ "ec3123-2026-02-12#4(c)": {
+  "sameAs": "ec3123-2025-06-02#4(c)"
+ }
+}

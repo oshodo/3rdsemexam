@@ -1,0 +1,159 @@
+{
+ "id": "ec3122-2023-05-28",
+ "subject": "ec3122",
+ "file": "EC3122-MAY_2023.PDF",
+ "siteLabel": "28 May 2023",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, February 2023",
+ "course": "EC3122 (Web Development)",
+ "date": "2023-05-28",
+ "time": "8:00am – 11:00am",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination February 2023' while the exam date is 28 May 2023; recorded as printed."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 3,
+   "text": "Define the term multimedia.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 4,
+   "text": "Describe FOUR (4) basic characteristics of multimedia.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 12,
+   "text": "Discuss how multimedia can be applied in the following fields:",
+   "items": [
+    "Creative industries",
+    "Education",
+    "Industry"
+   ],
+   "qid": "1(c)"
+  },
+  {
+   "n": "1(d)",
+   "marks": 6,
+   "text": "Explain THREE (3) reasons that contribute to the high cost of developing multimedia application.",
+   "qid": "1(d)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 6,
+   "text": "Describe HTML documents.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 8,
+   "text": "Explain FOUR (4) factors to consider by a web designer towards independence browser in web design.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 6,
+   "text": "Discuss the following goals in creating the web contents:",
+   "items": [
+    "Robust",
+    "Accessible",
+    "Compatible"
+   ],
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "Discuss TWO (2) reasons why people use the web.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3(a)",
+   "marks": 7,
+   "text": "Describe the SEVEN (7) HTML elements in Figure 1.",
+   "figure": "Figure 1",
+   "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Page Title</title>\n</head>\n<body>\n\n<h1>My First Heading</h1>\n<p>My first paragraph.</p>\n\n</body>\n</html>",
+   "qid": "3(a)"
+  },
+  {
+   "n": "3(b)",
+   "marks": 8,
+   "text": "Give an example of the following HTML attributes:",
+   "items": [
+    "Width and height attribute",
+    "Style attribute",
+    "Quote attribute",
+    "Src attribute"
+   ],
+   "qid": "3(b)"
+  },
+  {
+   "n": "3(c)",
+   "marks": 6,
+   "text": "Write an example of the following CSS links:",
+   "items": [
+    "Unvisited link",
+    "Visited link",
+    "Mouse hover link"
+   ],
+   "qid": "3(c)"
+  },
+  {
+   "n": "3(d)",
+   "marks": 4,
+   "text": "Write an example of the following CSS properties:",
+   "items": [
+    "color",
+    "font-family",
+    "font-size",
+    "border"
+   ],
+   "qid": "3(d)"
+  },
+  {
+   "n": "4(a)",
+   "marks": 6,
+   "text": "Give an example of the syntax to declare the following JavaScript variables:",
+   "items": [
+    "Single variable",
+    "Multiple variables",
+    "Initializing variable"
+   ],
+   "qid": "4(a)"
+  },
+  {
+   "n": "4(b)",
+   "marks": 7,
+   "text": "Write the JavaScript for the form in Figure 2.",
+   "figure": "Figure 2: a form with a 'First name:' text field, a 'Last name:' text field and a 'Submit' button.",
+   "qid": "4(b)"
+  },
+  {
+   "n": "4(c)",
+   "marks": 4,
+   "text": "Explain the vector and bitmap graphics.",
+   "qid": "4(c)"
+  },
+  {
+   "n": "4(d)",
+   "marks": 8,
+   "text": "Explain the following steps in audio editing:",
+   "items": [
+    "Selection",
+    "Editing",
+    "Processing",
+    "Output"
+   ],
+   "qid": "4(d)"
+  }
+ ]
+}

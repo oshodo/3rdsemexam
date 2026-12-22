@@ -1,0 +1,77 @@
+{
+ "id": "ec3114-2024-10-01",
+ "subject": "ec3114",
+ "file": "EC3114-OCT_2024.PDF",
+ "siteLabel": "1 October 2024",
+ "header": "Bachelor of Information Technology (Hons) — Final Examination, June 2024",
+ "course": "EC3114 (Software Modelling and Analysis)",
+ "date": "2024-10-01",
+ "time": "2.00 pm – 5.00 pm",
+ "duration": "3 hours",
+ "fullMarks": 100,
+ "passMarks": null,
+ "instructions": [
+  "Answer ALL questions in the Answer Booklet provided.",
+  "The maximum number of marks is 100."
+ ],
+ "notes": [
+  "Cover header reads 'Final Examination June 2024' while the exam date is 1 October 2024; recorded as printed.",
+  "Scan is noisy. Marks for 1(c) are partly obscured; read as 12 at higher zoom, which is consistent with Question 1 totalling 25 marks."
+ ],
+ "questions": [
+  {
+   "n": "1(a)",
+   "marks": 8,
+   "text": "Analyse the techniques used for requirements elicitation. Which technique would be most effective for a system that interacts with a wide range of users? Justify your answer.",
+   "qid": "1(a)"
+  },
+  {
+   "n": "1(b)",
+   "marks": 5,
+   "text": "Discuss the differences between functional requirements, non-functional requirements, and constraints. Provide examples of each from a hospital management system.",
+   "qid": "1(b)"
+  },
+  {
+   "n": "1(c)",
+   "marks": 12,
+   "text": "Discuss the deliverables of each phase of the Software Development Life Cycle (SDLC). Which phase do you consider most critical for success and why?",
+   "qid": "1(c)"
+  },
+  {
+   "n": "2(a)",
+   "marks": 5,
+   "text": "Explain how Use Case Diagrams support functional requirement analysis.",
+   "qid": "2(a)"
+  },
+  {
+   "n": "2(b)",
+   "marks": 5,
+   "text": "Define the concept of a Data Dictionary and explain its importance in system design.",
+   "qid": "2(b)"
+  },
+  {
+   "n": "2(c)",
+   "marks": 10,
+   "text": "Explain the concept of Object-Oriented Analysis and Design (OOAD). Discuss how OOAD principles can be applied to develop a robust software architecture.",
+   "qid": "2(c)"
+  },
+  {
+   "n": "2(d)",
+   "marks": 5,
+   "text": "Discuss the role of screen prototypes in validating system design with stakeholders.",
+   "qid": "2(d)"
+  },
+  {
+   "n": "3",
+   "marks": 25,
+   "text": "You are tasked with designing a class diagram for a simple online shopping system. The system should include functionalities for managing products, customers, and orders. Your class diagram should include at least three classes, with attributes, methods, and relationships clearly defined. Provide explanations for your design choices and any assumptions you make.",
+   "qid": "3"
+  },
+  {
+   "n": "4",
+   "marks": 25,
+   "text": "Create an activity diagram to model the process of online food ordering on a restaurant platform. The process should include activities such as browsing the menu, selecting items, adding them to the cart, placing an order, payment processing, and order confirmation. Clearly label all activities, decision points, and control flows. Additionally, explain how this activity diagram can help in optimizing the platform's efficiency and user satisfaction.",
+   "qid": "4"
+  }
+ ]
+}
